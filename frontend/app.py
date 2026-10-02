@@ -41,6 +41,26 @@ def get_monthly_insight(
     return response.json()
 
 
+def get_unusual_spending(
+    customer_id: str,
+    month: str,
+):
+    url = (
+        f"{API_BASE_URL}"
+        f"/customers/{customer_id}"
+        f"/unusual/{month}"
+    )
+
+    response = requests.get(
+        url,
+        timeout=20,
+    )
+
+    response.raise_for_status()
+
+    return response.json()
+
+
 def ask_customer_question(
     customer_id: str,
     month: str,
@@ -144,6 +164,11 @@ if load_dashboard:
             month,
         )
 
+        unusual = get_unusual_spending(
+            customer_id,
+            month,
+        )
+
         previous_customer = (
             st.session_state.get(
                 "customer_id"
@@ -168,6 +193,10 @@ if load_dashboard:
         st.session_state[
             "insight"
         ] = insight
+
+        st.session_state[
+            "unusual"
+        ] = unusual
 
         st.session_state[
             "customer_id"
@@ -206,6 +235,11 @@ if "insight" in st.session_state:
     insight = st.session_state[
         "insight"
     ]
+
+    unusual = st.session_state.get(
+        "unusual",
+        {},
+    )
 
     summary = insight[
         "summary"
@@ -286,9 +320,9 @@ if "insight" in st.session_state:
 
     st.divider()
 
-    # --------------------------------------------------------
+    # ========================================================
     # Monthly Spending Target
-    # --------------------------------------------------------
+    # ========================================================
 
     st.subheader(
         "Monthly Spending Target"
@@ -350,9 +384,9 @@ if "insight" in st.session_state:
 
     st.divider()
 
-    # --------------------------------------------------------
+    # ========================================================
     # Category Changes
-    # --------------------------------------------------------
+    # ========================================================
 
     st.subheader(
         "What Changed?"
@@ -496,9 +530,188 @@ if "insight" in st.session_state:
 
     st.divider()
 
-    # --------------------------------------------------------
+    # ========================================================
+    # Unusual Spending
+    # ========================================================
+
+    st.subheader(
+        "🔎 Unusual Spending"
+    )
+
+    st.caption(
+        "Compares this month's category spending with the "
+        "customer's recent six-month spending pattern. "
+        "These are behavioral spending signals, not fraud classifications."
+    )
+
+    unusual_summary = unusual.get(
+        "summary",
+        {},
+    )
+
+    unusual_categories = unusual.get(
+        "unusual_categories",
+        [],
+    )
+
+    unusual_count = unusual_summary.get(
+        "unusual_category_count",
+        0,
+    )
+
+    unusual_spend = unusual_summary.get(
+        "unusual_category_spend",
+        0,
+    )
+
+    unusual_share = unusual_summary.get(
+        "unusual_spend_share_pct",
+        0,
+    )
+
+    unusual_col1, unusual_col2, unusual_col3 = (
+        st.columns(3)
+    )
+
+    unusual_col1.metric(
+        "Unusual Categories",
+        unusual_count,
+    )
+
+    unusual_col2.metric(
+        "Unusual Category Spend",
+        money(
+            unusual_spend
+        ),
+    )
+
+    unusual_col3.metric(
+        "Share of Monthly Spend",
+        percent(
+            unusual_share
+        ),
+    )
+
+    if unusual_categories:
+
+        unusual_df = pd.DataFrame(
+            unusual_categories
+        )
+
+        display_unusual = unusual_df[
+            [
+                "category",
+                "current_spend",
+                "historical_average",
+                "difference_from_average",
+                "ratio_to_average",
+                "z_score",
+                "category_share_pct",
+            ]
+        ].copy()
+
+        display_unusual.columns = [
+            "Category",
+            "Current Spend",
+            "Historical Avg",
+            "Above Avg",
+            "Ratio to Avg",
+            "Z-Score",
+            "Month Share %",
+        ]
+
+        display_unusual[
+            "Current Spend"
+        ] = display_unusual[
+            "Current Spend"
+        ].apply(money)
+
+        display_unusual[
+            "Historical Avg"
+        ] = display_unusual[
+            "Historical Avg"
+        ].apply(money)
+
+        display_unusual[
+            "Above Avg"
+        ] = display_unusual[
+            "Above Avg"
+        ].apply(money)
+
+        display_unusual[
+            "Ratio to Avg"
+        ] = display_unusual[
+            "Ratio to Avg"
+        ].apply(
+            lambda value: (
+                f"{float(value):.2f}x"
+                if value is not None
+                else "N/A"
+            )
+        )
+
+        display_unusual[
+            "Z-Score"
+        ] = display_unusual[
+            "Z-Score"
+        ].apply(
+            lambda value: (
+                f"{float(value):.2f}"
+                if value is not None
+                else "N/A"
+            )
+        )
+
+        display_unusual[
+            "Month Share %"
+        ] = display_unusual[
+            "Month Share %"
+        ].apply(percent)
+
+        st.dataframe(
+            display_unusual,
+            use_container_width=True,
+            hide_index=True,
+        )
+
+        st.markdown(
+            "#### Current Spend vs Historical Average"
+        )
+
+        unusual_chart = (
+            unusual_df[
+                [
+                    "category",
+                    "current_spend",
+                    "historical_average",
+                ]
+            ]
+            .set_index(
+                "category"
+            )
+        )
+
+        unusual_chart.columns = [
+            "Current Spend",
+            "Historical Average",
+        ]
+
+        st.bar_chart(
+            unusual_chart
+        )
+
+    else:
+
+        st.success(
+            "No materially unusual spending categories "
+            "were identified for this month."
+        )
+
+    st.divider()
+
+    # ========================================================
     # Largest Transactions
-    # --------------------------------------------------------
+    # ========================================================
 
     st.subheader(
         "Largest Transactions"
@@ -559,8 +772,8 @@ if "insight" in st.session_state:
 
     st.caption(
         "Ask questions about your spending. "
-        "Financial calculations come from verified analytics; "
-        "local AI explains the results."
+        "Financial calculations and behavioral signals come "
+        "from verified analytics; local AI explains the results."
     )
 
     # --------------------------------------------------------
@@ -574,6 +787,7 @@ if "insight" in st.session_state:
 - Why did I spend more in August?
 - How much of my monthly spending target have I used?
 - Which categories increased the most?
+- Was anything unusual about my spending this month?
 - Show me my Clothing transactions.
 """
     )
@@ -622,10 +836,6 @@ if "insight" in st.session_state:
                         "content"
                     ]
                 )
-
-            # -----------------------------------------------
-            # Assistant Metadata
-            # -----------------------------------------------
 
             if (
                 message["role"]
@@ -688,10 +898,8 @@ if "insight" in st.session_state:
 
                         if transactions_evidence:
 
-                            evidence_df = (
-                                pd.DataFrame(
-                                    transactions_evidence
-                                )
+                            evidence_df = pd.DataFrame(
+                                transactions_evidence
                             )
 
                             st.dataframe(
@@ -716,10 +924,6 @@ if "insight" in st.session_state:
 
     if user_question:
 
-        # -----------------------------------------------
-        # Save user message
-        # -----------------------------------------------
-
         st.session_state[
             "chat_messages"
         ].append(
@@ -729,10 +933,6 @@ if "insight" in st.session_state:
             }
         )
 
-        # -----------------------------------------------
-        # Display user message
-        # -----------------------------------------------
-
         with st.chat_message(
             "user"
         ):
@@ -740,10 +940,6 @@ if "insight" in st.session_state:
             st.markdown(
                 user_question
             )
-
-        # -----------------------------------------------
-        # Ask FastAPI backend
-        # -----------------------------------------------
 
         with st.chat_message(
             "assistant"
@@ -778,19 +974,11 @@ if "insight" in st.session_state:
                         )
                     )
 
-                    # -----------------------------------
-                    # Display assistant answer safely
-                    # -----------------------------------
-
                     st.markdown(
                         safe_markdown(
                             answer
                         )
                     )
-
-                    # -----------------------------------
-                    # Display answer source
-                    # -----------------------------------
 
                     if (
                         answer_source
@@ -819,10 +1007,6 @@ if "insight" in st.session_state:
                             "Verified rule-based fallback"
                         )
 
-                    # -----------------------------------
-                    # Supporting Evidence
-                    # -----------------------------------
-
                     if evidence:
 
                         with st.expander(
@@ -842,10 +1026,8 @@ if "insight" in st.session_state:
 
                             if transactions_evidence:
 
-                                evidence_df = (
-                                    pd.DataFrame(
-                                        transactions_evidence
-                                    )
+                                evidence_df = pd.DataFrame(
+                                    transactions_evidence
                                 )
 
                                 st.dataframe(
@@ -859,10 +1041,6 @@ if "insight" in st.session_state:
                                 st.json(
                                     evidence
                                 )
-
-                    # -----------------------------------
-                    # Save assistant message
-                    # -----------------------------------
 
                     st.session_state[
                         "chat_messages"
