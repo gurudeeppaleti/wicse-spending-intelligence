@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "seed": 20260916,
+  "transactions": 900000,
+  "customers": 2500,
+  "cards": 4493,
+  "merchants": 800,
+  "categories": 20,
+  "date_start": "2025-03-01 01:41:58",
+  "date_end": "2026-08-31 23:54:22",
+  "purchases": 887313,
+  "refunds": 12687,
+  "international_transactions": 12674,
+  "injected_unusual_spend_events": 13500,
+  "anomaly_rate": 0.015,
+  "purchase_median_usd": 48.95,
+  "purchase_p95_usd": 244.02,
+  "purchase_max_usd": 7500.0,
+  "parquet_created": false
+}

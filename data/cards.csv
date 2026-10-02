@@ -1,0 +1,4494 @@
+card_id,customer_id,card_network,card_product,is_primary
+C00001-CARD1,C00001,Visa,Cash Back,True
+C00002-CARD1,C00002,Mastercard,Rewards,True
+C00002-CARD2,C00002,Mastercard,Cash Back,False
+C00003-CARD1,C00003,Discover,Rewards,True
+C00004-CARD1,C00004,Visa,Rewards,True
+C00004-CARD2,C00004,Visa,Standard,False
+C00005-CARD1,C00005,American Express,Rewards,True
+C00006-CARD1,C00006,Mastercard,Rewards,True
+C00006-CARD2,C00006,Visa,Rewards,False
+C00006-CARD3,C00006,American Express,Standard,False
+C00007-CARD1,C00007,Mastercard,Cash Back,True
+C00008-CARD1,C00008,Visa,Cash Back,True
+C00009-CARD1,C00009,American Express,Rewards,True
+C00009-CARD2,C00009,Visa,Standard,False
+C00010-CARD1,C00010,Visa,Standard,True
+C00011-CARD1,C00011,Mastercard,Rewards,True
+C00012-CARD1,C00012,Discover,Rewards,True
+C00012-CARD2,C00012,Mastercard,Standard,False
+C00013-CARD1,C00013,Mastercard,Standard,True
+C00013-CARD2,C00013,Visa,Rewards,False
+C00014-CARD1,C00014,Mastercard,Rewards,True
+C00014-CARD2,C00014,American Express,Travel,False
+C00015-CARD1,C00015,Mastercard,Standard,True
+C00015-CARD2,C00015,Visa,Rewards,False
+C00015-CARD3,C00015,Mastercard,Cash Back,False
+C00015-CARD4,C00015,Visa,Standard,False
+C00016-CARD1,C00016,Mastercard,Cash Back,True
+C00016-CARD2,C00016,Mastercard,Rewards,False
+C00016-CARD3,C00016,Mastercard,Rewards,False
+C00017-CARD1,C00017,Visa,Standard,True
+C00017-CARD2,C00017,Discover,Rewards,False
+C00018-CARD1,C00018,Visa,Travel,True
+C00018-CARD2,C00018,Visa,Travel,False
+C00018-CARD3,C00018,Mastercard,Rewards,False
+C00018-CARD4,C00018,Mastercard,Travel,False
+C00019-CARD1,C00019,Mastercard,Travel,True
+C00020-CARD1,C00020,American Express,Rewards,True
+C00020-CARD2,C00020,Visa,Cash Back,False
+C00021-CARD1,C00021,Visa,Rewards,True
+C00021-CARD2,C00021,Visa,Standard,False
+C00022-CARD1,C00022,Visa,Travel,True
+C00022-CARD2,C00022,American Express,Rewards,False
+C00023-CARD1,C00023,American Express,Standard,True
+C00024-CARD1,C00024,Visa,Rewards,True
+C00024-CARD2,C00024,Visa,Travel,False
+C00024-CARD3,C00024,Visa,Standard,False
+C00025-CARD1,C00025,Mastercard,Standard,True
+C00025-CARD2,C00025,Mastercard,Rewards,False
+C00026-CARD1,C00026,Mastercard,Rewards,True
+C00026-CARD2,C00026,Mastercard,Cash Back,False
+C00026-CARD3,C00026,Visa,Travel,False
+C00026-CARD4,C00026,Mastercard,Standard,False
+C00027-CARD1,C00027,Visa,Standard,True
+C00027-CARD2,C00027,Mastercard,Standard,False
+C00028-CARD1,C00028,Visa,Standard,True
+C00028-CARD2,C00028,Visa,Standard,False
+C00028-CARD3,C00028,Mastercard,Standard,False
+C00028-CARD4,C00028,Visa,Standard,False
+C00029-CARD1,C00029,Visa,Standard,True
+C00029-CARD2,C00029,Visa,Rewards,False
+C00030-CARD1,C00030,Visa,Rewards,True
+C00031-CARD1,C00031,Discover,Rewards,True
+C00031-CARD2,C00031,Visa,Standard,False
+C00032-CARD1,C00032,Visa,Standard,True
+C00033-CARD1,C00033,Mastercard,Standard,True
+C00033-CARD2,C00033,Mastercard,Travel,False
+C00034-CARD1,C00034,Discover,Standard,True
+C00035-CARD1,C00035,Discover,Cash Back,True
+C00035-CARD2,C00035,Visa,Rewards,False
+C00036-CARD1,C00036,Visa,Rewards,True
+C00037-CARD1,C00037,Visa,Cash Back,True
+C00038-CARD1,C00038,Discover,Cash Back,True
+C00039-CARD1,C00039,Visa,Rewards,True
+C00039-CARD2,C00039,Visa,Rewards,False
+C00040-CARD1,C00040,Visa,Cash Back,True
+C00041-CARD1,C00041,Visa,Rewards,True
+C00041-CARD2,C00041,Visa,Rewards,False
+C00041-CARD3,C00041,Visa,Standard,False
+C00041-CARD4,C00041,Mastercard,Standard,False
+C00042-CARD1,C00042,Visa,Rewards,True
+C00043-CARD1,C00043,Mastercard,Standard,True
+C00044-CARD1,C00044,American Express,Rewards,True
+C00044-CARD2,C00044,Visa,Rewards,False
+C00044-CARD3,C00044,American Express,Cash Back,False
+C00045-CARD1,C00045,Discover,Rewards,True
+C00045-CARD2,C00045,Visa,Rewards,False
+C00045-CARD3,C00045,Visa,Rewards,False
+C00046-CARD1,C00046,Mastercard,Rewards,True
+C00046-CARD2,C00046,Visa,Travel,False
+C00047-CARD1,C00047,American Express,Standard,True
+C00048-CARD1,C00048,American Express,Travel,True
+C00048-CARD2,C00048,American Express,Standard,False
+C00049-CARD1,C00049,Visa,Rewards,True
+C00049-CARD2,C00049,Discover,Rewards,False
+C00050-CARD1,C00050,American Express,Rewards,True
+C00051-CARD1,C00051,Mastercard,Cash Back,True
+C00052-CARD1,C00052,Visa,Rewards,True
+C00053-CARD1,C00053,Visa,Standard,True
+C00053-CARD2,C00053,Mastercard,Rewards,False
+C00054-CARD1,C00054,American Express,Standard,True
+C00054-CARD2,C00054,Visa,Cash Back,False
+C00055-CARD1,C00055,Mastercard,Standard,True
+C00056-CARD1,C00056,Mastercard,Travel,True
+C00057-CARD1,C00057,Discover,Standard,True
+C00057-CARD2,C00057,Mastercard,Standard,False
+C00058-CARD1,C00058,Mastercard,Cash Back,True
+C00058-CARD2,C00058,American Express,Travel,False
+C00059-CARD1,C00059,Visa,Cash Back,True
+C00059-CARD2,C00059,Visa,Cash Back,False
+C00060-CARD1,C00060,Visa,Cash Back,True
+C00060-CARD2,C00060,Visa,Rewards,False
+C00061-CARD1,C00061,Mastercard,Rewards,True
+C00061-CARD2,C00061,Mastercard,Standard,False
+C00061-CARD3,C00061,Visa,Rewards,False
+C00062-CARD1,C00062,Mastercard,Rewards,True
+C00063-CARD1,C00063,American Express,Travel,True
+C00064-CARD1,C00064,Visa,Standard,True
+C00065-CARD1,C00065,Mastercard,Rewards,True
+C00066-CARD1,C00066,Visa,Cash Back,True
+C00066-CARD2,C00066,Mastercard,Cash Back,False
+C00067-CARD1,C00067,Discover,Standard,True
+C00068-CARD1,C00068,Visa,Standard,True
+C00068-CARD2,C00068,Visa,Standard,False
+C00069-CARD1,C00069,Visa,Standard,True
+C00069-CARD2,C00069,American Express,Rewards,False
+C00069-CARD3,C00069,Mastercard,Rewards,False
+C00070-CARD1,C00070,Mastercard,Travel,True
+C00071-CARD1,C00071,American Express,Standard,True
+C00071-CARD2,C00071,Visa,Standard,False
+C00072-CARD1,C00072,Visa,Cash Back,True
+C00072-CARD2,C00072,Discover,Cash Back,False
+C00072-CARD3,C00072,Mastercard,Cash Back,False
+C00073-CARD1,C00073,Mastercard,Cash Back,True
+C00073-CARD2,C00073,Mastercard,Travel,False
+C00074-CARD1,C00074,Visa,Rewards,True
+C00075-CARD1,C00075,Visa,Rewards,True
+C00076-CARD1,C00076,Mastercard,Travel,True
+C00077-CARD1,C00077,American Express,Cash Back,True
+C00077-CARD2,C00077,Visa,Standard,False
+C00078-CARD1,C00078,Mastercard,Cash Back,True
+C00078-CARD2,C00078,American Express,Travel,False
+C00079-CARD1,C00079,American Express,Rewards,True
+C00079-CARD2,C00079,Visa,Standard,False
+C00080-CARD1,C00080,Visa,Cash Back,True
+C00080-CARD2,C00080,Visa,Standard,False
+C00081-CARD1,C00081,American Express,Rewards,True
+C00082-CARD1,C00082,Mastercard,Cash Back,True
+C00082-CARD2,C00082,Visa,Standard,False
+C00082-CARD3,C00082,American Express,Rewards,False
+C00083-CARD1,C00083,Visa,Cash Back,True
+C00084-CARD1,C00084,Discover,Rewards,True
+C00084-CARD2,C00084,Visa,Cash Back,False
+C00085-CARD1,C00085,Visa,Cash Back,True
+C00086-CARD1,C00086,Mastercard,Cash Back,True
+C00086-CARD2,C00086,Mastercard,Rewards,False
+C00087-CARD1,C00087,American Express,Cash Back,True
+C00088-CARD1,C00088,Visa,Rewards,True
+C00088-CARD2,C00088,Visa,Cash Back,False
+C00089-CARD1,C00089,American Express,Cash Back,True
+C00089-CARD2,C00089,Visa,Standard,False
+C00089-CARD3,C00089,Mastercard,Standard,False
+C00089-CARD4,C00089,Visa,Cash Back,False
+C00090-CARD1,C00090,Mastercard,Standard,True
+C00091-CARD1,C00091,Visa,Standard,True
+C00091-CARD2,C00091,American Express,Rewards,False
+C00092-CARD1,C00092,American Express,Standard,True
+C00092-CARD2,C00092,Visa,Cash Back,False
+C00092-CARD3,C00092,Mastercard,Standard,False
+C00093-CARD1,C00093,American Express,Cash Back,True
+C00093-CARD2,C00093,American Express,Cash Back,False
+C00093-CARD3,C00093,Visa,Rewards,False
+C00093-CARD4,C00093,American Express,Rewards,False
+C00094-CARD1,C00094,Discover,Standard,True
+C00095-CARD1,C00095,Visa,Rewards,True
+C00095-CARD2,C00095,American Express,Standard,False
+C00096-CARD1,C00096,Mastercard,Standard,True
+C00097-CARD1,C00097,Mastercard,Standard,True
+C00098-CARD1,C00098,Mastercard,Rewards,True
+C00099-CARD1,C00099,Mastercard,Rewards,True
+C00099-CARD2,C00099,Visa,Standard,False
+C00099-CARD3,C00099,Visa,Rewards,False
+C00099-CARD4,C00099,Visa,Standard,False
+C00100-CARD1,C00100,American Express,Cash Back,True
+C00100-CARD2,C00100,Visa,Rewards,False
+C00101-CARD1,C00101,Mastercard,Rewards,True
+C00102-CARD1,C00102,Mastercard,Travel,True
+C00102-CARD2,C00102,Visa,Cash Back,False
+C00103-CARD1,C00103,Visa,Cash Back,True
+C00104-CARD1,C00104,Mastercard,Travel,True
+C00104-CARD2,C00104,American Express,Rewards,False
+C00105-CARD1,C00105,Visa,Travel,True
+C00106-CARD1,C00106,American Express,Cash Back,True
+C00106-CARD2,C00106,Visa,Travel,False
+C00107-CARD1,C00107,Visa,Standard,True
+C00108-CARD1,C00108,Mastercard,Rewards,True
+C00108-CARD2,C00108,Mastercard,Cash Back,False
+C00108-CARD3,C00108,Visa,Rewards,False
+C00109-CARD1,C00109,Visa,Standard,True
+C00110-CARD1,C00110,Visa,Standard,True
+C00111-CARD1,C00111,Mastercard,Rewards,True
+C00112-CARD1,C00112,Visa,Rewards,True
+C00112-CARD2,C00112,Mastercard,Travel,False
+C00113-CARD1,C00113,Visa,Standard,True
+C00113-CARD2,C00113,Mastercard,Travel,False
+C00114-CARD1,C00114,Mastercard,Rewards,True
+C00114-CARD2,C00114,Discover,Rewards,False
+C00114-CARD3,C00114,American Express,Travel,False
+C00114-CARD4,C00114,Mastercard,Cash Back,False
+C00115-CARD1,C00115,Visa,Standard,True
+C00115-CARD2,C00115,Mastercard,Standard,False
+C00116-CARD1,C00116,Mastercard,Travel,True
+C00116-CARD2,C00116,Visa,Travel,False
+C00116-CARD3,C00116,Visa,Standard,False
+C00116-CARD4,C00116,American Express,Cash Back,False
+C00117-CARD1,C00117,Mastercard,Rewards,True
+C00117-CARD2,C00117,Mastercard,Standard,False
+C00118-CARD1,C00118,Mastercard,Rewards,True
+C00119-CARD1,C00119,Mastercard,Rewards,True
+C00120-CARD1,C00120,American Express,Travel,True
+C00120-CARD2,C00120,Discover,Standard,False
+C00121-CARD1,C00121,Visa,Standard,True
+C00121-CARD2,C00121,Visa,Standard,False
+C00122-CARD1,C00122,Visa,Rewards,True
+C00123-CARD1,C00123,Visa,Cash Back,True
+C00123-CARD2,C00123,Mastercard,Rewards,False
+C00123-CARD3,C00123,American Express,Travel,False
+C00124-CARD1,C00124,Mastercard,Cash Back,True
+C00124-CARD2,C00124,Discover,Travel,False
+C00124-CARD3,C00124,Visa,Rewards,False
+C00125-CARD1,C00125,Visa,Standard,True
+C00125-CARD2,C00125,Mastercard,Rewards,False
+C00126-CARD1,C00126,Mastercard,Cash Back,True
+C00127-CARD1,C00127,Mastercard,Cash Back,True
+C00127-CARD2,C00127,Visa,Standard,False
+C00128-CARD1,C00128,Visa,Cash Back,True
+C00129-CARD1,C00129,Discover,Cash Back,True
+C00129-CARD2,C00129,Mastercard,Rewards,False
+C00130-CARD1,C00130,Visa,Cash Back,True
+C00131-CARD1,C00131,American Express,Rewards,True
+C00132-CARD1,C00132,American Express,Rewards,True
+C00133-CARD1,C00133,Discover,Cash Back,True
+C00133-CARD2,C00133,Mastercard,Standard,False
+C00134-CARD1,C00134,Mastercard,Rewards,True
+C00134-CARD2,C00134,Mastercard,Standard,False
+C00134-CARD3,C00134,American Express,Cash Back,False
+C00135-CARD1,C00135,Visa,Cash Back,True
+C00136-CARD1,C00136,American Express,Standard,True
+C00137-CARD1,C00137,Mastercard,Rewards,True
+C00137-CARD2,C00137,Mastercard,Standard,False
+C00138-CARD1,C00138,Visa,Standard,True
+C00138-CARD2,C00138,Discover,Cash Back,False
+C00139-CARD1,C00139,Mastercard,Rewards,True
+C00139-CARD2,C00139,Mastercard,Rewards,False
+C00139-CARD3,C00139,Mastercard,Travel,False
+C00139-CARD4,C00139,American Express,Rewards,False
+C00140-CARD1,C00140,Visa,Cash Back,True
+C00141-CARD1,C00141,Visa,Travel,True
+C00141-CARD2,C00141,Mastercard,Travel,False
+C00142-CARD1,C00142,Visa,Cash Back,True
+C00142-CARD2,C00142,Discover,Rewards,False
+C00142-CARD3,C00142,American Express,Rewards,False
+C00143-CARD1,C00143,American Express,Cash Back,True
+C00143-CARD2,C00143,American Express,Standard,False
+C00144-CARD1,C00144,Visa,Standard,True
+C00145-CARD1,C00145,Mastercard,Standard,True
+C00146-CARD1,C00146,Visa,Rewards,True
+C00146-CARD2,C00146,Visa,Rewards,False
+C00147-CARD1,C00147,Mastercard,Standard,True
+C00147-CARD2,C00147,Mastercard,Standard,False
+C00148-CARD1,C00148,Mastercard,Cash Back,True
+C00149-CARD1,C00149,Mastercard,Cash Back,True
+C00149-CARD2,C00149,Visa,Standard,False
+C00150-CARD1,C00150,Mastercard,Rewards,True
+C00151-CARD1,C00151,Mastercard,Cash Back,True
+C00151-CARD2,C00151,Visa,Rewards,False
+C00151-CARD3,C00151,Mastercard,Travel,False
+C00152-CARD1,C00152,American Express,Standard,True
+C00153-CARD1,C00153,Visa,Standard,True
+C00153-CARD2,C00153,Mastercard,Cash Back,False
+C00153-CARD3,C00153,Visa,Standard,False
+C00153-CARD4,C00153,Mastercard,Cash Back,False
+C00154-CARD1,C00154,Discover,Rewards,True
+C00155-CARD1,C00155,Visa,Cash Back,True
+C00155-CARD2,C00155,Mastercard,Standard,False
+C00155-CARD3,C00155,Mastercard,Cash Back,False
+C00155-CARD4,C00155,American Express,Standard,False
+C00156-CARD1,C00156,Discover,Standard,True
+C00156-CARD2,C00156,Mastercard,Rewards,False
+C00157-CARD1,C00157,Mastercard,Travel,True
+C00158-CARD1,C00158,Visa,Rewards,True
+C00159-CARD1,C00159,Visa,Rewards,True
+C00159-CARD2,C00159,Mastercard,Rewards,False
+C00160-CARD1,C00160,Visa,Rewards,True
+C00160-CARD2,C00160,Visa,Standard,False
+C00161-CARD1,C00161,Mastercard,Travel,True
+C00161-CARD2,C00161,Visa,Rewards,False
+C00162-CARD1,C00162,Visa,Standard,True
+C00162-CARD2,C00162,American Express,Standard,False
+C00163-CARD1,C00163,American Express,Cash Back,True
+C00164-CARD1,C00164,Visa,Cash Back,True
+C00165-CARD1,C00165,Mastercard,Cash Back,True
+C00166-CARD1,C00166,Mastercard,Rewards,True
+C00167-CARD1,C00167,Visa,Travel,True
+C00168-CARD1,C00168,Visa,Rewards,True
+C00168-CARD2,C00168,Visa,Cash Back,False
+C00169-CARD1,C00169,Visa,Standard,True
+C00169-CARD2,C00169,Discover,Rewards,False
+C00169-CARD3,C00169,Visa,Rewards,False
+C00170-CARD1,C00170,Mastercard,Rewards,True
+C00170-CARD2,C00170,Discover,Travel,False
+C00170-CARD3,C00170,Visa,Rewards,False
+C00170-CARD4,C00170,Mastercard,Standard,False
+C00171-CARD1,C00171,Visa,Rewards,True
+C00172-CARD1,C00172,Visa,Cash Back,True
+C00172-CARD2,C00172,American Express,Standard,False
+C00173-CARD1,C00173,Visa,Rewards,True
+C00173-CARD2,C00173,Visa,Standard,False
+C00174-CARD1,C00174,American Express,Rewards,True
+C00174-CARD2,C00174,Visa,Cash Back,False
+C00174-CARD3,C00174,Mastercard,Cash Back,False
+C00175-CARD1,C00175,Mastercard,Rewards,True
+C00175-CARD2,C00175,Visa,Travel,False
+C00176-CARD1,C00176,Visa,Rewards,True
+C00176-CARD2,C00176,Mastercard,Rewards,False
+C00177-CARD1,C00177,Visa,Standard,True
+C00178-CARD1,C00178,Visa,Cash Back,True
+C00178-CARD2,C00178,Mastercard,Standard,False
+C00178-CARD3,C00178,American Express,Rewards,False
+C00179-CARD1,C00179,Mastercard,Standard,True
+C00179-CARD2,C00179,American Express,Cash Back,False
+C00180-CARD1,C00180,American Express,Standard,True
+C00181-CARD1,C00181,American Express,Travel,True
+C00182-CARD1,C00182,Mastercard,Cash Back,True
+C00183-CARD1,C00183,Visa,Rewards,True
+C00183-CARD2,C00183,American Express,Cash Back,False
+C00183-CARD3,C00183,Visa,Standard,False
+C00184-CARD1,C00184,Visa,Standard,True
+C00184-CARD2,C00184,Visa,Rewards,False
+C00184-CARD3,C00184,Mastercard,Standard,False
+C00185-CARD1,C00185,Visa,Rewards,True
+C00185-CARD2,C00185,Discover,Rewards,False
+C00185-CARD3,C00185,Discover,Cash Back,False
+C00186-CARD1,C00186,Mastercard,Standard,True
+C00187-CARD1,C00187,Visa,Standard,True
+C00187-CARD2,C00187,Visa,Standard,False
+C00187-CARD3,C00187,Visa,Cash Back,False
+C00187-CARD4,C00187,Visa,Standard,False
+C00188-CARD1,C00188,Mastercard,Travel,True
+C00188-CARD2,C00188,Visa,Travel,False
+C00189-CARD1,C00189,Discover,Rewards,True
+C00189-CARD2,C00189,Visa,Rewards,False
+C00190-CARD1,C00190,Visa,Standard,True
+C00190-CARD2,C00190,Visa,Travel,False
+C00191-CARD1,C00191,American Express,Standard,True
+C00192-CARD1,C00192,Visa,Standard,True
+C00193-CARD1,C00193,Visa,Standard,True
+C00193-CARD2,C00193,Visa,Travel,False
+C00194-CARD1,C00194,Visa,Rewards,True
+C00194-CARD2,C00194,Visa,Standard,False
+C00195-CARD1,C00195,Visa,Rewards,True
+C00195-CARD2,C00195,Discover,Cash Back,False
+C00195-CARD3,C00195,Visa,Cash Back,False
+C00195-CARD4,C00195,American Express,Standard,False
+C00196-CARD1,C00196,Visa,Rewards,True
+C00196-CARD2,C00196,Discover,Standard,False
+C00197-CARD1,C00197,Discover,Travel,True
+C00198-CARD1,C00198,Visa,Cash Back,True
+C00198-CARD2,C00198,Discover,Standard,False
+C00199-CARD1,C00199,American Express,Cash Back,True
+C00199-CARD2,C00199,Discover,Rewards,False
+C00199-CARD3,C00199,Mastercard,Standard,False
+C00200-CARD1,C00200,Mastercard,Cash Back,True
+C00200-CARD2,C00200,Visa,Cash Back,False
+C00200-CARD3,C00200,Mastercard,Cash Back,False
+C00201-CARD1,C00201,Visa,Rewards,True
+C00201-CARD2,C00201,American Express,Standard,False
+C00201-CARD3,C00201,Visa,Cash Back,False
+C00201-CARD4,C00201,Mastercard,Cash Back,False
+C00202-CARD1,C00202,Discover,Cash Back,True
+C00202-CARD2,C00202,Visa,Rewards,False
+C00202-CARD3,C00202,Visa,Travel,False
+C00203-CARD1,C00203,Visa,Cash Back,True
+C00204-CARD1,C00204,Visa,Standard,True
+C00205-CARD1,C00205,Visa,Standard,True
+C00205-CARD2,C00205,Visa,Standard,False
+C00206-CARD1,C00206,Discover,Standard,True
+C00207-CARD1,C00207,Visa,Cash Back,True
+C00207-CARD2,C00207,Discover,Rewards,False
+C00207-CARD3,C00207,Mastercard,Standard,False
+C00208-CARD1,C00208,American Express,Standard,True
+C00208-CARD2,C00208,Visa,Cash Back,False
+C00208-CARD3,C00208,Mastercard,Rewards,False
+C00208-CARD4,C00208,Mastercard,Standard,False
+C00209-CARD1,C00209,American Express,Standard,True
+C00209-CARD2,C00209,Mastercard,Standard,False
+C00209-CARD3,C00209,Discover,Cash Back,False
+C00210-CARD1,C00210,Visa,Standard,True
+C00211-CARD1,C00211,American Express,Standard,True
+C00211-CARD2,C00211,Mastercard,Standard,False
+C00212-CARD1,C00212,Visa,Rewards,True
+C00212-CARD2,C00212,Mastercard,Rewards,False
+C00212-CARD3,C00212,American Express,Travel,False
+C00213-CARD1,C00213,Mastercard,Standard,True
+C00213-CARD2,C00213,Mastercard,Standard,False
+C00213-CARD3,C00213,American Express,Cash Back,False
+C00214-CARD1,C00214,Visa,Cash Back,True
+C00215-CARD1,C00215,American Express,Rewards,True
+C00216-CARD1,C00216,Visa,Standard,True
+C00216-CARD2,C00216,Visa,Rewards,False
+C00217-CARD1,C00217,Mastercard,Cash Back,True
+C00217-CARD2,C00217,Visa,Rewards,False
+C00218-CARD1,C00218,Mastercard,Standard,True
+C00218-CARD2,C00218,Visa,Standard,False
+C00219-CARD1,C00219,American Express,Rewards,True
+C00219-CARD2,C00219,Visa,Standard,False
+C00220-CARD1,C00220,Visa,Cash Back,True
+C00221-CARD1,C00221,American Express,Rewards,True
+C00221-CARD2,C00221,Mastercard,Rewards,False
+C00222-CARD1,C00222,Mastercard,Standard,True
+C00223-CARD1,C00223,Visa,Standard,True
+C00223-CARD2,C00223,American Express,Travel,False
+C00224-CARD1,C00224,Mastercard,Travel,True
+C00225-CARD1,C00225,Discover,Rewards,True
+C00225-CARD2,C00225,Visa,Cash Back,False
+C00225-CARD3,C00225,Visa,Rewards,False
+C00226-CARD1,C00226,Visa,Standard,True
+C00226-CARD2,C00226,Discover,Standard,False
+C00226-CARD3,C00226,Mastercard,Rewards,False
+C00227-CARD1,C00227,Visa,Standard,True
+C00228-CARD1,C00228,Mastercard,Rewards,True
+C00229-CARD1,C00229,Mastercard,Standard,True
+C00229-CARD2,C00229,American Express,Standard,False
+C00230-CARD1,C00230,Visa,Rewards,True
+C00231-CARD1,C00231,Mastercard,Cash Back,True
+C00232-CARD1,C00232,Mastercard,Rewards,True
+C00233-CARD1,C00233,Visa,Standard,True
+C00233-CARD2,C00233,Visa,Cash Back,False
+C00234-CARD1,C00234,American Express,Standard,True
+C00235-CARD1,C00235,Mastercard,Rewards,True
+C00236-CARD1,C00236,Visa,Travel,True
+C00236-CARD2,C00236,Visa,Rewards,False
+C00237-CARD1,C00237,Mastercard,Rewards,True
+C00237-CARD2,C00237,Visa,Cash Back,False
+C00238-CARD1,C00238,Mastercard,Standard,True
+C00239-CARD1,C00239,Visa,Standard,True
+C00239-CARD2,C00239,Visa,Standard,False
+C00239-CARD3,C00239,Visa,Rewards,False
+C00240-CARD1,C00240,Mastercard,Rewards,True
+C00241-CARD1,C00241,Visa,Cash Back,True
+C00241-CARD2,C00241,American Express,Standard,False
+C00242-CARD1,C00242,Mastercard,Cash Back,True
+C00243-CARD1,C00243,American Express,Travel,True
+C00244-CARD1,C00244,Mastercard,Standard,True
+C00244-CARD2,C00244,Mastercard,Travel,False
+C00244-CARD3,C00244,American Express,Cash Back,False
+C00244-CARD4,C00244,Visa,Rewards,False
+C00245-CARD1,C00245,Visa,Cash Back,True
+C00245-CARD2,C00245,Visa,Travel,False
+C00246-CARD1,C00246,Visa,Travel,True
+C00246-CARD2,C00246,Visa,Rewards,False
+C00247-CARD1,C00247,Visa,Rewards,True
+C00247-CARD2,C00247,Visa,Rewards,False
+C00248-CARD1,C00248,American Express,Rewards,True
+C00249-CARD1,C00249,Mastercard,Cash Back,True
+C00249-CARD2,C00249,Mastercard,Cash Back,False
+C00250-CARD1,C00250,Mastercard,Standard,True
+C00251-CARD1,C00251,Mastercard,Travel,True
+C00252-CARD1,C00252,American Express,Rewards,True
+C00252-CARD2,C00252,Visa,Rewards,False
+C00253-CARD1,C00253,Mastercard,Standard,True
+C00254-CARD1,C00254,Mastercard,Rewards,True
+C00255-CARD1,C00255,Mastercard,Standard,True
+C00255-CARD2,C00255,Visa,Standard,False
+C00256-CARD1,C00256,Mastercard,Rewards,True
+C00256-CARD2,C00256,Discover,Standard,False
+C00257-CARD1,C00257,Visa,Cash Back,True
+C00257-CARD2,C00257,Visa,Rewards,False
+C00257-CARD3,C00257,American Express,Rewards,False
+C00258-CARD1,C00258,Mastercard,Travel,True
+C00258-CARD2,C00258,Discover,Rewards,False
+C00259-CARD1,C00259,Mastercard,Rewards,True
+C00259-CARD2,C00259,Visa,Rewards,False
+C00260-CARD1,C00260,American Express,Standard,True
+C00261-CARD1,C00261,American Express,Cash Back,True
+C00261-CARD2,C00261,Mastercard,Travel,False
+C00262-CARD1,C00262,American Express,Standard,True
+C00262-CARD2,C00262,American Express,Cash Back,False
+C00263-CARD1,C00263,Mastercard,Rewards,True
+C00263-CARD2,C00263,Visa,Standard,False
+C00263-CARD3,C00263,Visa,Travel,False
+C00264-CARD1,C00264,Visa,Rewards,True
+C00264-CARD2,C00264,Visa,Rewards,False
+C00264-CARD3,C00264,Visa,Cash Back,False
+C00265-CARD1,C00265,Mastercard,Rewards,True
+C00266-CARD1,C00266,Mastercard,Travel,True
+C00267-CARD1,C00267,Mastercard,Travel,True
+C00268-CARD1,C00268,American Express,Rewards,True
+C00269-CARD1,C00269,Visa,Cash Back,True
+C00269-CARD2,C00269,Visa,Travel,False
+C00269-CARD3,C00269,Mastercard,Rewards,False
+C00270-CARD1,C00270,Mastercard,Travel,True
+C00270-CARD2,C00270,Visa,Cash Back,False
+C00271-CARD1,C00271,Visa,Travel,True
+C00271-CARD2,C00271,Visa,Cash Back,False
+C00271-CARD3,C00271,Mastercard,Travel,False
+C00271-CARD4,C00271,Visa,Standard,False
+C00272-CARD1,C00272,Mastercard,Cash Back,True
+C00273-CARD1,C00273,Mastercard,Standard,True
+C00274-CARD1,C00274,Visa,Standard,True
+C00275-CARD1,C00275,Visa,Rewards,True
+C00276-CARD1,C00276,Visa,Standard,True
+C00277-CARD1,C00277,Visa,Rewards,True
+C00278-CARD1,C00278,Mastercard,Cash Back,True
+C00278-CARD2,C00278,Discover,Standard,False
+C00278-CARD3,C00278,Mastercard,Travel,False
+C00279-CARD1,C00279,Visa,Standard,True
+C00280-CARD1,C00280,Mastercard,Cash Back,True
+C00281-CARD1,C00281,Discover,Rewards,True
+C00282-CARD1,C00282,Discover,Rewards,True
+C00282-CARD2,C00282,Visa,Cash Back,False
+C00283-CARD1,C00283,Mastercard,Cash Back,True
+C00283-CARD2,C00283,Visa,Cash Back,False
+C00284-CARD1,C00284,Visa,Cash Back,True
+C00284-CARD2,C00284,Mastercard,Rewards,False
+C00285-CARD1,C00285,Discover,Standard,True
+C00285-CARD2,C00285,Mastercard,Rewards,False
+C00286-CARD1,C00286,American Express,Cash Back,True
+C00287-CARD1,C00287,Mastercard,Standard,True
+C00288-CARD1,C00288,American Express,Rewards,True
+C00288-CARD2,C00288,Visa,Standard,False
+C00289-CARD1,C00289,Discover,Cash Back,True
+C00289-CARD2,C00289,Mastercard,Rewards,False
+C00290-CARD1,C00290,Mastercard,Standard,True
+C00291-CARD1,C00291,Visa,Cash Back,True
+C00292-CARD1,C00292,American Express,Cash Back,True
+C00292-CARD2,C00292,Visa,Travel,False
+C00292-CARD3,C00292,Visa,Rewards,False
+C00292-CARD4,C00292,Discover,Cash Back,False
+C00293-CARD1,C00293,American Express,Standard,True
+C00294-CARD1,C00294,Mastercard,Standard,True
+C00294-CARD2,C00294,Visa,Standard,False
+C00294-CARD3,C00294,Mastercard,Standard,False
+C00295-CARD1,C00295,Visa,Standard,True
+C00295-CARD2,C00295,Mastercard,Cash Back,False
+C00296-CARD1,C00296,Discover,Cash Back,True
+C00296-CARD2,C00296,Visa,Standard,False
+C00297-CARD1,C00297,Visa,Travel,True
+C00297-CARD2,C00297,American Express,Rewards,False
+C00298-CARD1,C00298,Mastercard,Cash Back,True
+C00298-CARD2,C00298,Mastercard,Travel,False
+C00298-CARD3,C00298,Visa,Standard,False
+C00299-CARD1,C00299,Mastercard,Cash Back,True
+C00299-CARD2,C00299,Visa,Cash Back,False
+C00300-CARD1,C00300,Discover,Standard,True
+C00300-CARD2,C00300,Mastercard,Cash Back,False
+C00300-CARD3,C00300,American Express,Travel,False
+C00300-CARD4,C00300,Visa,Standard,False
+C00301-CARD1,C00301,Visa,Standard,True
+C00301-CARD2,C00301,Mastercard,Travel,False
+C00302-CARD1,C00302,Visa,Cash Back,True
+C00303-CARD1,C00303,Visa,Standard,True
+C00303-CARD2,C00303,Mastercard,Cash Back,False
+C00303-CARD3,C00303,Visa,Travel,False
+C00304-CARD1,C00304,Discover,Rewards,True
+C00305-CARD1,C00305,Mastercard,Rewards,True
+C00305-CARD2,C00305,Mastercard,Rewards,False
+C00306-CARD1,C00306,Discover,Rewards,True
+C00306-CARD2,C00306,Mastercard,Rewards,False
+C00307-CARD1,C00307,Mastercard,Cash Back,True
+C00307-CARD2,C00307,Visa,Rewards,False
+C00307-CARD3,C00307,Visa,Rewards,False
+C00308-CARD1,C00308,Visa,Travel,True
+C00309-CARD1,C00309,Mastercard,Rewards,True
+C00309-CARD2,C00309,Mastercard,Standard,False
+C00309-CARD3,C00309,American Express,Travel,False
+C00310-CARD1,C00310,Mastercard,Rewards,True
+C00310-CARD2,C00310,Discover,Rewards,False
+C00311-CARD1,C00311,Visa,Cash Back,True
+C00312-CARD1,C00312,Mastercard,Rewards,True
+C00312-CARD2,C00312,Visa,Rewards,False
+C00313-CARD1,C00313,Mastercard,Cash Back,True
+C00313-CARD2,C00313,Visa,Rewards,False
+C00314-CARD1,C00314,Visa,Standard,True
+C00314-CARD2,C00314,Discover,Travel,False
+C00315-CARD1,C00315,Visa,Standard,True
+C00316-CARD1,C00316,American Express,Cash Back,True
+C00317-CARD1,C00317,Visa,Rewards,True
+C00318-CARD1,C00318,Discover,Cash Back,True
+C00319-CARD1,C00319,Visa,Standard,True
+C00320-CARD1,C00320,American Express,Standard,True
+C00321-CARD1,C00321,Visa,Rewards,True
+C00322-CARD1,C00322,Visa,Rewards,True
+C00322-CARD2,C00322,Mastercard,Travel,False
+C00323-CARD1,C00323,Mastercard,Standard,True
+C00323-CARD2,C00323,Mastercard,Rewards,False
+C00323-CARD3,C00323,Visa,Travel,False
+C00324-CARD1,C00324,Visa,Travel,True
+C00324-CARD2,C00324,American Express,Rewards,False
+C00325-CARD1,C00325,Visa,Travel,True
+C00326-CARD1,C00326,Mastercard,Standard,True
+C00327-CARD1,C00327,Visa,Standard,True
+C00328-CARD1,C00328,Visa,Travel,True
+C00328-CARD2,C00328,American Express,Travel,False
+C00328-CARD3,C00328,Visa,Cash Back,False
+C00329-CARD1,C00329,Mastercard,Rewards,True
+C00329-CARD2,C00329,Visa,Travel,False
+C00330-CARD1,C00330,American Express,Travel,True
+C00331-CARD1,C00331,Visa,Cash Back,True
+C00332-CARD1,C00332,Mastercard,Rewards,True
+C00332-CARD2,C00332,Visa,Cash Back,False
+C00333-CARD1,C00333,American Express,Rewards,True
+C00333-CARD2,C00333,American Express,Cash Back,False
+C00333-CARD3,C00333,American Express,Rewards,False
+C00334-CARD1,C00334,Visa,Rewards,True
+C00335-CARD1,C00335,Visa,Standard,True
+C00335-CARD2,C00335,Visa,Cash Back,False
+C00336-CARD1,C00336,Discover,Standard,True
+C00337-CARD1,C00337,American Express,Standard,True
+C00338-CARD1,C00338,Visa,Cash Back,True
+C00339-CARD1,C00339,Visa,Cash Back,True
+C00339-CARD2,C00339,Mastercard,Cash Back,False
+C00340-CARD1,C00340,Mastercard,Travel,True
+C00341-CARD1,C00341,Mastercard,Rewards,True
+C00341-CARD2,C00341,American Express,Rewards,False
+C00342-CARD1,C00342,Visa,Standard,True
+C00343-CARD1,C00343,Visa,Cash Back,True
+C00344-CARD1,C00344,Visa,Travel,True
+C00345-CARD1,C00345,Mastercard,Travel,True
+C00345-CARD2,C00345,American Express,Travel,False
+C00346-CARD1,C00346,Visa,Standard,True
+C00346-CARD2,C00346,American Express,Travel,False
+C00347-CARD1,C00347,Mastercard,Standard,True
+C00347-CARD2,C00347,Mastercard,Standard,False
+C00348-CARD1,C00348,Visa,Rewards,True
+C00348-CARD2,C00348,Visa,Rewards,False
+C00348-CARD3,C00348,Mastercard,Travel,False
+C00349-CARD1,C00349,Discover,Rewards,True
+C00349-CARD2,C00349,Discover,Standard,False
+C00350-CARD1,C00350,American Express,Standard,True
+C00351-CARD1,C00351,Visa,Rewards,True
+C00351-CARD2,C00351,Mastercard,Standard,False
+C00352-CARD1,C00352,Visa,Standard,True
+C00352-CARD2,C00352,Visa,Standard,False
+C00353-CARD1,C00353,Visa,Rewards,True
+C00353-CARD2,C00353,Visa,Cash Back,False
+C00354-CARD1,C00354,Mastercard,Standard,True
+C00354-CARD2,C00354,American Express,Cash Back,False
+C00355-CARD1,C00355,Mastercard,Standard,True
+C00356-CARD1,C00356,Mastercard,Travel,True
+C00356-CARD2,C00356,American Express,Rewards,False
+C00357-CARD1,C00357,Visa,Rewards,True
+C00357-CARD2,C00357,Discover,Standard,False
+C00358-CARD1,C00358,Mastercard,Standard,True
+C00358-CARD2,C00358,Visa,Rewards,False
+C00358-CARD3,C00358,Discover,Travel,False
+C00359-CARD1,C00359,Discover,Standard,True
+C00359-CARD2,C00359,Visa,Rewards,False
+C00359-CARD3,C00359,American Express,Travel,False
+C00359-CARD4,C00359,Mastercard,Cash Back,False
+C00360-CARD1,C00360,Visa,Rewards,True
+C00361-CARD1,C00361,Visa,Standard,True
+C00362-CARD1,C00362,Mastercard,Cash Back,True
+C00363-CARD1,C00363,Discover,Standard,True
+C00364-CARD1,C00364,Visa,Standard,True
+C00364-CARD2,C00364,Visa,Rewards,False
+C00364-CARD3,C00364,Visa,Rewards,False
+C00365-CARD1,C00365,Visa,Travel,True
+C00366-CARD1,C00366,Mastercard,Rewards,True
+C00367-CARD1,C00367,Mastercard,Cash Back,True
+C00368-CARD1,C00368,Mastercard,Cash Back,True
+C00369-CARD1,C00369,Visa,Rewards,True
+C00370-CARD1,C00370,Visa,Standard,True
+C00370-CARD2,C00370,Visa,Standard,False
+C00371-CARD1,C00371,Visa,Standard,True
+C00371-CARD2,C00371,Visa,Standard,False
+C00371-CARD3,C00371,Mastercard,Cash Back,False
+C00371-CARD4,C00371,Visa,Travel,False
+C00372-CARD1,C00372,Visa,Travel,True
+C00373-CARD1,C00373,Visa,Rewards,True
+C00373-CARD2,C00373,Visa,Travel,False
+C00374-CARD1,C00374,Visa,Travel,True
+C00374-CARD2,C00374,Mastercard,Cash Back,False
+C00375-CARD1,C00375,Visa,Cash Back,True
+C00376-CARD1,C00376,Visa,Travel,True
+C00376-CARD2,C00376,Mastercard,Travel,False
+C00376-CARD3,C00376,Mastercard,Rewards,False
+C00376-CARD4,C00376,Mastercard,Cash Back,False
+C00377-CARD1,C00377,Mastercard,Standard,True
+C00377-CARD2,C00377,Visa,Standard,False
+C00377-CARD3,C00377,Discover,Standard,False
+C00378-CARD1,C00378,Visa,Travel,True
+C00378-CARD2,C00378,Visa,Travel,False
+C00379-CARD1,C00379,Mastercard,Cash Back,True
+C00380-CARD1,C00380,American Express,Cash Back,True
+C00380-CARD2,C00380,Visa,Rewards,False
+C00381-CARD1,C00381,Visa,Travel,True
+C00382-CARD1,C00382,Mastercard,Rewards,True
+C00383-CARD1,C00383,American Express,Rewards,True
+C00384-CARD1,C00384,Mastercard,Rewards,True
+C00384-CARD2,C00384,Visa,Cash Back,False
+C00384-CARD3,C00384,Visa,Standard,False
+C00385-CARD1,C00385,Mastercard,Standard,True
+C00386-CARD1,C00386,American Express,Standard,True
+C00387-CARD1,C00387,Mastercard,Standard,True
+C00387-CARD2,C00387,Visa,Rewards,False
+C00388-CARD1,C00388,Visa,Rewards,True
+C00388-CARD2,C00388,Mastercard,Cash Back,False
+C00389-CARD1,C00389,Visa,Rewards,True
+C00389-CARD2,C00389,Visa,Standard,False
+C00390-CARD1,C00390,American Express,Standard,True
+C00390-CARD2,C00390,Visa,Cash Back,False
+C00390-CARD3,C00390,Visa,Rewards,False
+C00391-CARD1,C00391,Visa,Travel,True
+C00391-CARD2,C00391,Mastercard,Standard,False
+C00392-CARD1,C00392,Mastercard,Standard,True
+C00393-CARD1,C00393,Visa,Cash Back,True
+C00394-CARD1,C00394,Discover,Cash Back,True
+C00394-CARD2,C00394,Visa,Rewards,False
+C00395-CARD1,C00395,Visa,Cash Back,True
+C00396-CARD1,C00396,Visa,Cash Back,True
+C00397-CARD1,C00397,Visa,Rewards,True
+C00398-CARD1,C00398,Visa,Standard,True
+C00399-CARD1,C00399,Mastercard,Standard,True
+C00399-CARD2,C00399,Mastercard,Travel,False
+C00400-CARD1,C00400,Visa,Standard,True
+C00400-CARD2,C00400,American Express,Rewards,False
+C00400-CARD3,C00400,Mastercard,Standard,False
+C00400-CARD4,C00400,Mastercard,Rewards,False
+C00401-CARD1,C00401,Visa,Cash Back,True
+C00402-CARD1,C00402,Mastercard,Standard,True
+C00402-CARD2,C00402,Mastercard,Travel,False
+C00402-CARD3,C00402,Visa,Cash Back,False
+C00403-CARD1,C00403,Visa,Rewards,True
+C00403-CARD2,C00403,Mastercard,Travel,False
+C00403-CARD3,C00403,Visa,Travel,False
+C00404-CARD1,C00404,Discover,Standard,True
+C00405-CARD1,C00405,Visa,Cash Back,True
+C00405-CARD2,C00405,American Express,Standard,False
+C00406-CARD1,C00406,Visa,Rewards,True
+C00406-CARD2,C00406,American Express,Rewards,False
+C00406-CARD3,C00406,Visa,Standard,False
+C00407-CARD1,C00407,Visa,Standard,True
+C00408-CARD1,C00408,Visa,Rewards,True
+C00408-CARD2,C00408,Visa,Standard,False
+C00409-CARD1,C00409,Visa,Standard,True
+C00409-CARD2,C00409,American Express,Standard,False
+C00410-CARD1,C00410,Mastercard,Rewards,True
+C00411-CARD1,C00411,Mastercard,Cash Back,True
+C00411-CARD2,C00411,Mastercard,Standard,False
+C00412-CARD1,C00412,Visa,Rewards,True
+C00412-CARD2,C00412,Mastercard,Cash Back,False
+C00412-CARD3,C00412,Visa,Rewards,False
+C00413-CARD1,C00413,Mastercard,Rewards,True
+C00413-CARD2,C00413,Mastercard,Standard,False
+C00414-CARD1,C00414,Visa,Rewards,True
+C00414-CARD2,C00414,Visa,Rewards,False
+C00415-CARD1,C00415,Mastercard,Cash Back,True
+C00416-CARD1,C00416,Visa,Rewards,True
+C00416-CARD2,C00416,American Express,Travel,False
+C00416-CARD3,C00416,Visa,Standard,False
+C00417-CARD1,C00417,Mastercard,Travel,True
+C00418-CARD1,C00418,American Express,Standard,True
+C00418-CARD2,C00418,Discover,Rewards,False
+C00418-CARD3,C00418,Discover,Standard,False
+C00419-CARD1,C00419,Visa,Cash Back,True
+C00419-CARD2,C00419,Mastercard,Standard,False
+C00420-CARD1,C00420,Mastercard,Cash Back,True
+C00420-CARD2,C00420,American Express,Cash Back,False
+C00420-CARD3,C00420,Mastercard,Rewards,False
+C00420-CARD4,C00420,Visa,Rewards,False
+C00421-CARD1,C00421,American Express,Cash Back,True
+C00422-CARD1,C00422,Visa,Standard,True
+C00422-CARD2,C00422,Visa,Cash Back,False
+C00423-CARD1,C00423,Mastercard,Rewards,True
+C00423-CARD2,C00423,Mastercard,Standard,False
+C00423-CARD3,C00423,Mastercard,Rewards,False
+C00423-CARD4,C00423,Discover,Standard,False
+C00424-CARD1,C00424,American Express,Cash Back,True
+C00425-CARD1,C00425,Mastercard,Cash Back,True
+C00426-CARD1,C00426,Mastercard,Rewards,True
+C00426-CARD2,C00426,Visa,Rewards,False
+C00427-CARD1,C00427,Visa,Standard,True
+C00427-CARD2,C00427,Visa,Travel,False
+C00428-CARD1,C00428,Visa,Standard,True
+C00429-CARD1,C00429,Mastercard,Travel,True
+C00430-CARD1,C00430,Mastercard,Standard,True
+C00431-CARD1,C00431,Mastercard,Standard,True
+C00432-CARD1,C00432,Mastercard,Travel,True
+C00433-CARD1,C00433,Mastercard,Standard,True
+C00433-CARD2,C00433,Visa,Standard,False
+C00434-CARD1,C00434,Visa,Standard,True
+C00435-CARD1,C00435,Mastercard,Travel,True
+C00435-CARD2,C00435,Mastercard,Standard,False
+C00436-CARD1,C00436,Mastercard,Rewards,True
+C00437-CARD1,C00437,American Express,Rewards,True
+C00438-CARD1,C00438,American Express,Rewards,True
+C00439-CARD1,C00439,Visa,Standard,True
+C00439-CARD2,C00439,Visa,Standard,False
+C00439-CARD3,C00439,Mastercard,Standard,False
+C00440-CARD1,C00440,Mastercard,Rewards,True
+C00440-CARD2,C00440,Visa,Cash Back,False
+C00441-CARD1,C00441,Mastercard,Cash Back,True
+C00441-CARD2,C00441,Mastercard,Travel,False
+C00442-CARD1,C00442,Visa,Cash Back,True
+C00442-CARD2,C00442,Visa,Standard,False
+C00443-CARD1,C00443,American Express,Rewards,True
+C00443-CARD2,C00443,American Express,Standard,False
+C00444-CARD1,C00444,Discover,Travel,True
+C00445-CARD1,C00445,Visa,Standard,True
+C00445-CARD2,C00445,Mastercard,Cash Back,False
+C00446-CARD1,C00446,Visa,Standard,True
+C00446-CARD2,C00446,Visa,Travel,False
+C00447-CARD1,C00447,Mastercard,Standard,True
+C00448-CARD1,C00448,Mastercard,Rewards,True
+C00449-CARD1,C00449,Discover,Travel,True
+C00450-CARD1,C00450,American Express,Standard,True
+C00451-CARD1,C00451,Visa,Cash Back,True
+C00451-CARD2,C00451,Visa,Rewards,False
+C00452-CARD1,C00452,Visa,Cash Back,True
+C00452-CARD2,C00452,Visa,Cash Back,False
+C00453-CARD1,C00453,Mastercard,Standard,True
+C00454-CARD1,C00454,Visa,Cash Back,True
+C00455-CARD1,C00455,Mastercard,Cash Back,True
+C00455-CARD2,C00455,Visa,Travel,False
+C00456-CARD1,C00456,American Express,Travel,True
+C00456-CARD2,C00456,Visa,Rewards,False
+C00456-CARD3,C00456,Visa,Standard,False
+C00457-CARD1,C00457,Mastercard,Standard,True
+C00457-CARD2,C00457,Visa,Cash Back,False
+C00458-CARD1,C00458,Visa,Rewards,True
+C00459-CARD1,C00459,American Express,Travel,True
+C00459-CARD2,C00459,Mastercard,Travel,False
+C00460-CARD1,C00460,Visa,Travel,True
+C00460-CARD2,C00460,Mastercard,Travel,False
+C00460-CARD3,C00460,Visa,Cash Back,False
+C00461-CARD1,C00461,American Express,Rewards,True
+C00461-CARD2,C00461,Discover,Cash Back,False
+C00461-CARD3,C00461,Mastercard,Rewards,False
+C00462-CARD1,C00462,Mastercard,Travel,True
+C00462-CARD2,C00462,Visa,Standard,False
+C00462-CARD3,C00462,American Express,Cash Back,False
+C00462-CARD4,C00462,Mastercard,Rewards,False
+C00463-CARD1,C00463,Mastercard,Cash Back,True
+C00463-CARD2,C00463,American Express,Standard,False
+C00464-CARD1,C00464,American Express,Standard,True
+C00465-CARD1,C00465,Visa,Cash Back,True
+C00465-CARD2,C00465,Visa,Cash Back,False
+C00466-CARD1,C00466,American Express,Standard,True
+C00466-CARD2,C00466,Visa,Standard,False
+C00467-CARD1,C00467,Visa,Rewards,True
+C00468-CARD1,C00468,Discover,Standard,True
+C00468-CARD2,C00468,Mastercard,Rewards,False
+C00468-CARD3,C00468,Mastercard,Rewards,False
+C00468-CARD4,C00468,Visa,Rewards,False
+C00469-CARD1,C00469,Visa,Travel,True
+C00470-CARD1,C00470,Visa,Cash Back,True
+C00471-CARD1,C00471,Visa,Rewards,True
+C00471-CARD2,C00471,Discover,Standard,False
+C00471-CARD3,C00471,Mastercard,Rewards,False
+C00472-CARD1,C00472,Visa,Standard,True
+C00473-CARD1,C00473,Mastercard,Cash Back,True
+C00473-CARD2,C00473,Visa,Standard,False
+C00474-CARD1,C00474,Mastercard,Cash Back,True
+C00475-CARD1,C00475,Visa,Cash Back,True
+C00476-CARD1,C00476,Visa,Standard,True
+C00477-CARD1,C00477,Visa,Standard,True
+C00478-CARD1,C00478,Visa,Rewards,True
+C00478-CARD2,C00478,Visa,Standard,False
+C00479-CARD1,C00479,Discover,Standard,True
+C00479-CARD2,C00479,Mastercard,Cash Back,False
+C00479-CARD3,C00479,Visa,Standard,False
+C00480-CARD1,C00480,Mastercard,Travel,True
+C00480-CARD2,C00480,Visa,Standard,False
+C00481-CARD1,C00481,American Express,Standard,True
+C00482-CARD1,C00482,Visa,Cash Back,True
+C00483-CARD1,C00483,Mastercard,Cash Back,True
+C00484-CARD1,C00484,American Express,Rewards,True
+C00485-CARD1,C00485,Visa,Rewards,True
+C00486-CARD1,C00486,Discover,Cash Back,True
+C00486-CARD2,C00486,Visa,Travel,False
+C00487-CARD1,C00487,American Express,Cash Back,True
+C00487-CARD2,C00487,Visa,Rewards,False
+C00488-CARD1,C00488,Mastercard,Rewards,True
+C00488-CARD2,C00488,Visa,Standard,False
+C00489-CARD1,C00489,Mastercard,Rewards,True
+C00489-CARD2,C00489,Visa,Standard,False
+C00490-CARD1,C00490,Visa,Standard,True
+C00491-CARD1,C00491,Visa,Standard,True
+C00491-CARD2,C00491,Visa,Standard,False
+C00492-CARD1,C00492,Discover,Travel,True
+C00492-CARD2,C00492,Mastercard,Rewards,False
+C00492-CARD3,C00492,American Express,Cash Back,False
+C00493-CARD1,C00493,Mastercard,Standard,True
+C00493-CARD2,C00493,Visa,Rewards,False
+C00494-CARD1,C00494,Visa,Standard,True
+C00494-CARD2,C00494,American Express,Rewards,False
+C00495-CARD1,C00495,Discover,Rewards,True
+C00495-CARD2,C00495,Discover,Standard,False
+C00496-CARD1,C00496,Visa,Cash Back,True
+C00496-CARD2,C00496,Visa,Cash Back,False
+C00497-CARD1,C00497,Mastercard,Travel,True
+C00497-CARD2,C00497,Mastercard,Rewards,False
+C00498-CARD1,C00498,Visa,Cash Back,True
+C00499-CARD1,C00499,Visa,Cash Back,True
+C00500-CARD1,C00500,Visa,Standard,True
+C00501-CARD1,C00501,Visa,Travel,True
+C00502-CARD1,C00502,Visa,Standard,True
+C00503-CARD1,C00503,Mastercard,Rewards,True
+C00504-CARD1,C00504,Visa,Travel,True
+C00505-CARD1,C00505,American Express,Standard,True
+C00505-CARD2,C00505,American Express,Rewards,False
+C00506-CARD1,C00506,Mastercard,Rewards,True
+C00506-CARD2,C00506,Visa,Cash Back,False
+C00506-CARD3,C00506,Mastercard,Rewards,False
+C00506-CARD4,C00506,Visa,Rewards,False
+C00507-CARD1,C00507,Discover,Rewards,True
+C00507-CARD2,C00507,Mastercard,Rewards,False
+C00508-CARD1,C00508,Mastercard,Standard,True
+C00509-CARD1,C00509,Mastercard,Travel,True
+C00509-CARD2,C00509,American Express,Rewards,False
+C00509-CARD3,C00509,Mastercard,Travel,False
+C00510-CARD1,C00510,Visa,Rewards,True
+C00510-CARD2,C00510,Visa,Rewards,False
+C00510-CARD3,C00510,Visa,Cash Back,False
+C00511-CARD1,C00511,Visa,Travel,True
+C00512-CARD1,C00512,Visa,Standard,True
+C00513-CARD1,C00513,American Express,Cash Back,True
+C00513-CARD2,C00513,Mastercard,Travel,False
+C00514-CARD1,C00514,Mastercard,Rewards,True
+C00514-CARD2,C00514,Mastercard,Rewards,False
+C00515-CARD1,C00515,Mastercard,Standard,True
+C00516-CARD1,C00516,Visa,Cash Back,True
+C00516-CARD2,C00516,Discover,Cash Back,False
+C00517-CARD1,C00517,Visa,Standard,True
+C00517-CARD2,C00517,Visa,Standard,False
+C00518-CARD1,C00518,Visa,Standard,True
+C00518-CARD2,C00518,American Express,Standard,False
+C00519-CARD1,C00519,Discover,Rewards,True
+C00520-CARD1,C00520,Visa,Rewards,True
+C00520-CARD2,C00520,Mastercard,Cash Back,False
+C00520-CARD3,C00520,Discover,Travel,False
+C00521-CARD1,C00521,Mastercard,Rewards,True
+C00522-CARD1,C00522,American Express,Standard,True
+C00522-CARD2,C00522,Mastercard,Standard,False
+C00523-CARD1,C00523,Discover,Travel,True
+C00524-CARD1,C00524,Discover,Travel,True
+C00524-CARD2,C00524,American Express,Rewards,False
+C00524-CARD3,C00524,Visa,Cash Back,False
+C00525-CARD1,C00525,Visa,Cash Back,True
+C00526-CARD1,C00526,Visa,Standard,True
+C00526-CARD2,C00526,Visa,Rewards,False
+C00526-CARD3,C00526,Visa,Standard,False
+C00526-CARD4,C00526,Mastercard,Standard,False
+C00527-CARD1,C00527,Mastercard,Standard,True
+C00527-CARD2,C00527,Discover,Cash Back,False
+C00528-CARD1,C00528,Mastercard,Rewards,True
+C00529-CARD1,C00529,Visa,Rewards,True
+C00529-CARD2,C00529,Visa,Standard,False
+C00529-CARD3,C00529,Mastercard,Rewards,False
+C00529-CARD4,C00529,Mastercard,Cash Back,False
+C00530-CARD1,C00530,Mastercard,Rewards,True
+C00530-CARD2,C00530,Visa,Standard,False
+C00531-CARD1,C00531,Mastercard,Travel,True
+C00531-CARD2,C00531,American Express,Cash Back,False
+C00532-CARD1,C00532,Visa,Rewards,True
+C00532-CARD2,C00532,Mastercard,Standard,False
+C00533-CARD1,C00533,Mastercard,Cash Back,True
+C00534-CARD1,C00534,Mastercard,Standard,True
+C00534-CARD2,C00534,Mastercard,Rewards,False
+C00535-CARD1,C00535,Mastercard,Cash Back,True
+C00535-CARD2,C00535,Visa,Cash Back,False
+C00536-CARD1,C00536,Mastercard,Travel,True
+C00536-CARD2,C00536,Mastercard,Rewards,False
+C00537-CARD1,C00537,Discover,Cash Back,True
+C00537-CARD2,C00537,Mastercard,Travel,False
+C00537-CARD3,C00537,Mastercard,Rewards,False
+C00538-CARD1,C00538,Mastercard,Cash Back,True
+C00538-CARD2,C00538,Mastercard,Rewards,False
+C00539-CARD1,C00539,Mastercard,Cash Back,True
+C00539-CARD2,C00539,Visa,Rewards,False
+C00539-CARD3,C00539,American Express,Cash Back,False
+C00540-CARD1,C00540,Visa,Rewards,True
+C00540-CARD2,C00540,Visa,Rewards,False
+C00540-CARD3,C00540,Visa,Rewards,False
+C00540-CARD4,C00540,Mastercard,Rewards,False
+C00541-CARD1,C00541,American Express,Cash Back,True
+C00541-CARD2,C00541,Visa,Standard,False
+C00542-CARD1,C00542,Visa,Cash Back,True
+C00542-CARD2,C00542,Visa,Rewards,False
+C00543-CARD1,C00543,Visa,Travel,True
+C00544-CARD1,C00544,Mastercard,Standard,True
+C00544-CARD2,C00544,Mastercard,Standard,False
+C00545-CARD1,C00545,Visa,Cash Back,True
+C00545-CARD2,C00545,Visa,Rewards,False
+C00545-CARD3,C00545,Mastercard,Standard,False
+C00546-CARD1,C00546,Visa,Standard,True
+C00546-CARD2,C00546,American Express,Rewards,False
+C00547-CARD1,C00547,Visa,Standard,True
+C00547-CARD2,C00547,American Express,Cash Back,False
+C00547-CARD3,C00547,Visa,Rewards,False
+C00548-CARD1,C00548,Visa,Rewards,True
+C00548-CARD2,C00548,Discover,Travel,False
+C00549-CARD1,C00549,Visa,Standard,True
+C00549-CARD2,C00549,Visa,Standard,False
+C00550-CARD1,C00550,Mastercard,Rewards,True
+C00551-CARD1,C00551,Visa,Rewards,True
+C00551-CARD2,C00551,Mastercard,Cash Back,False
+C00552-CARD1,C00552,Visa,Travel,True
+C00552-CARD2,C00552,Mastercard,Rewards,False
+C00553-CARD1,C00553,Mastercard,Cash Back,True
+C00553-CARD2,C00553,Mastercard,Rewards,False
+C00554-CARD1,C00554,Visa,Rewards,True
+C00554-CARD2,C00554,Discover,Rewards,False
+C00554-CARD3,C00554,Mastercard,Cash Back,False
+C00555-CARD1,C00555,Visa,Standard,True
+C00556-CARD1,C00556,Visa,Rewards,True
+C00556-CARD2,C00556,American Express,Cash Back,False
+C00557-CARD1,C00557,Visa,Rewards,True
+C00557-CARD2,C00557,Visa,Rewards,False
+C00557-CARD3,C00557,Visa,Cash Back,False
+C00558-CARD1,C00558,Visa,Rewards,True
+C00558-CARD2,C00558,American Express,Standard,False
+C00559-CARD1,C00559,American Express,Cash Back,True
+C00559-CARD2,C00559,American Express,Cash Back,False
+C00560-CARD1,C00560,American Express,Cash Back,True
+C00561-CARD1,C00561,Mastercard,Travel,True
+C00562-CARD1,C00562,Mastercard,Rewards,True
+C00563-CARD1,C00563,American Express,Rewards,True
+C00563-CARD2,C00563,Visa,Travel,False
+C00564-CARD1,C00564,Discover,Cash Back,True
+C00565-CARD1,C00565,Mastercard,Standard,True
+C00566-CARD1,C00566,Mastercard,Rewards,True
+C00566-CARD2,C00566,Mastercard,Standard,False
+C00567-CARD1,C00567,Mastercard,Standard,True
+C00568-CARD1,C00568,Mastercard,Rewards,True
+C00568-CARD2,C00568,Mastercard,Standard,False
+C00568-CARD3,C00568,Visa,Rewards,False
+C00568-CARD4,C00568,Visa,Standard,False
+C00569-CARD1,C00569,American Express,Travel,True
+C00569-CARD2,C00569,Visa,Cash Back,False
+C00569-CARD3,C00569,Mastercard,Travel,False
+C00569-CARD4,C00569,Visa,Standard,False
+C00570-CARD1,C00570,Visa,Rewards,True
+C00571-CARD1,C00571,Visa,Standard,True
+C00571-CARD2,C00571,Mastercard,Standard,False
+C00571-CARD3,C00571,Mastercard,Standard,False
+C00572-CARD1,C00572,Visa,Cash Back,True
+C00572-CARD2,C00572,Visa,Rewards,False
+C00573-CARD1,C00573,Mastercard,Travel,True
+C00574-CARD1,C00574,American Express,Rewards,True
+C00574-CARD2,C00574,Mastercard,Rewards,False
+C00574-CARD3,C00574,American Express,Rewards,False
+C00575-CARD1,C00575,Visa,Rewards,True
+C00576-CARD1,C00576,American Express,Cash Back,True
+C00576-CARD2,C00576,Mastercard,Standard,False
+C00576-CARD3,C00576,Mastercard,Travel,False
+C00577-CARD1,C00577,American Express,Standard,True
+C00577-CARD2,C00577,Mastercard,Cash Back,False
+C00578-CARD1,C00578,Visa,Cash Back,True
+C00579-CARD1,C00579,American Express,Rewards,True
+C00580-CARD1,C00580,Mastercard,Rewards,True
+C00580-CARD2,C00580,Visa,Travel,False
+C00581-CARD1,C00581,Mastercard,Cash Back,True
+C00581-CARD2,C00581,Visa,Cash Back,False
+C00581-CARD3,C00581,American Express,Rewards,False
+C00582-CARD1,C00582,Visa,Cash Back,True
+C00582-CARD2,C00582,Visa,Rewards,False
+C00583-CARD1,C00583,Visa,Standard,True
+C00584-CARD1,C00584,Visa,Standard,True
+C00585-CARD1,C00585,Visa,Standard,True
+C00586-CARD1,C00586,Visa,Cash Back,True
+C00587-CARD1,C00587,Visa,Rewards,True
+C00587-CARD2,C00587,American Express,Rewards,False
+C00587-CARD3,C00587,American Express,Cash Back,False
+C00588-CARD1,C00588,Visa,Rewards,True
+C00589-CARD1,C00589,Mastercard,Cash Back,True
+C00589-CARD2,C00589,American Express,Rewards,False
+C00590-CARD1,C00590,Discover,Travel,True
+C00590-CARD2,C00590,Mastercard,Standard,False
+C00590-CARD3,C00590,Visa,Rewards,False
+C00590-CARD4,C00590,Visa,Cash Back,False
+C00591-CARD1,C00591,Visa,Standard,True
+C00592-CARD1,C00592,Visa,Rewards,True
+C00592-CARD2,C00592,Mastercard,Travel,False
+C00593-CARD1,C00593,Mastercard,Travel,True
+C00594-CARD1,C00594,Mastercard,Standard,True
+C00594-CARD2,C00594,Mastercard,Rewards,False
+C00595-CARD1,C00595,American Express,Rewards,True
+C00595-CARD2,C00595,American Express,Standard,False
+C00596-CARD1,C00596,Visa,Cash Back,True
+C00596-CARD2,C00596,Mastercard,Standard,False
+C00596-CARD3,C00596,Visa,Rewards,False
+C00597-CARD1,C00597,Visa,Cash Back,True
+C00598-CARD1,C00598,Visa,Standard,True
+C00598-CARD2,C00598,Mastercard,Rewards,False
+C00599-CARD1,C00599,Visa,Travel,True
+C00600-CARD1,C00600,Mastercard,Cash Back,True
+C00601-CARD1,C00601,Mastercard,Rewards,True
+C00602-CARD1,C00602,American Express,Cash Back,True
+C00602-CARD2,C00602,Discover,Travel,False
+C00602-CARD3,C00602,Mastercard,Standard,False
+C00603-CARD1,C00603,Visa,Rewards,True
+C00604-CARD1,C00604,Mastercard,Rewards,True
+C00605-CARD1,C00605,Visa,Standard,True
+C00606-CARD1,C00606,Visa,Rewards,True
+C00606-CARD2,C00606,Mastercard,Rewards,False
+C00607-CARD1,C00607,Discover,Rewards,True
+C00607-CARD2,C00607,Visa,Cash Back,False
+C00607-CARD3,C00607,Mastercard,Rewards,False
+C00608-CARD1,C00608,Visa,Rewards,True
+C00609-CARD1,C00609,Visa,Travel,True
+C00609-CARD2,C00609,Mastercard,Cash Back,False
+C00610-CARD1,C00610,American Express,Standard,True
+C00611-CARD1,C00611,Mastercard,Rewards,True
+C00612-CARD1,C00612,Mastercard,Cash Back,True
+C00612-CARD2,C00612,Visa,Rewards,False
+C00613-CARD1,C00613,Mastercard,Rewards,True
+C00613-CARD2,C00613,Mastercard,Standard,False
+C00613-CARD3,C00613,Visa,Travel,False
+C00614-CARD1,C00614,American Express,Rewards,True
+C00614-CARD2,C00614,Mastercard,Standard,False
+C00615-CARD1,C00615,Mastercard,Cash Back,True
+C00615-CARD2,C00615,Visa,Rewards,False
+C00615-CARD3,C00615,Visa,Standard,False
+C00616-CARD1,C00616,Visa,Standard,True
+C00617-CARD1,C00617,American Express,Cash Back,True
+C00618-CARD1,C00618,Discover,Standard,True
+C00619-CARD1,C00619,Visa,Standard,True
+C00620-CARD1,C00620,Visa,Travel,True
+C00621-CARD1,C00621,Visa,Rewards,True
+C00622-CARD1,C00622,Mastercard,Travel,True
+C00623-CARD1,C00623,Visa,Travel,True
+C00624-CARD1,C00624,Mastercard,Standard,True
+C00624-CARD2,C00624,American Express,Standard,False
+C00625-CARD1,C00625,Mastercard,Cash Back,True
+C00626-CARD1,C00626,Visa,Standard,True
+C00626-CARD2,C00626,Mastercard,Rewards,False
+C00627-CARD1,C00627,Visa,Rewards,True
+C00628-CARD1,C00628,Mastercard,Cash Back,True
+C00628-CARD2,C00628,Visa,Rewards,False
+C00629-CARD1,C00629,Visa,Cash Back,True
+C00629-CARD2,C00629,Visa,Standard,False
+C00629-CARD3,C00629,American Express,Cash Back,False
+C00630-CARD1,C00630,Mastercard,Rewards,True
+C00630-CARD2,C00630,Mastercard,Cash Back,False
+C00631-CARD1,C00631,Visa,Travel,True
+C00632-CARD1,C00632,American Express,Travel,True
+C00633-CARD1,C00633,Visa,Standard,True
+C00633-CARD2,C00633,Mastercard,Rewards,False
+C00633-CARD3,C00633,Visa,Cash Back,False
+C00634-CARD1,C00634,Mastercard,Standard,True
+C00635-CARD1,C00635,Mastercard,Travel,True
+C00636-CARD1,C00636,Visa,Travel,True
+C00637-CARD1,C00637,Visa,Cash Back,True
+C00638-CARD1,C00638,American Express,Travel,True
+C00639-CARD1,C00639,Discover,Rewards,True
+C00640-CARD1,C00640,Mastercard,Rewards,True
+C00641-CARD1,C00641,Visa,Cash Back,True
+C00642-CARD1,C00642,Discover,Rewards,True
+C00642-CARD2,C00642,Visa,Rewards,False
+C00643-CARD1,C00643,American Express,Travel,True
+C00644-CARD1,C00644,Discover,Travel,True
+C00644-CARD2,C00644,Mastercard,Travel,False
+C00644-CARD3,C00644,Visa,Rewards,False
+C00645-CARD1,C00645,Mastercard,Standard,True
+C00646-CARD1,C00646,Mastercard,Cash Back,True
+C00646-CARD2,C00646,Mastercard,Travel,False
+C00647-CARD1,C00647,Visa,Cash Back,True
+C00647-CARD2,C00647,Mastercard,Travel,False
+C00648-CARD1,C00648,Mastercard,Rewards,True
+C00649-CARD1,C00649,American Express,Travel,True
+C00649-CARD2,C00649,Visa,Cash Back,False
+C00650-CARD1,C00650,Mastercard,Rewards,True
+C00651-CARD1,C00651,American Express,Rewards,True
+C00651-CARD2,C00651,Visa,Standard,False
+C00651-CARD3,C00651,Mastercard,Rewards,False
+C00652-CARD1,C00652,Visa,Cash Back,True
+C00652-CARD2,C00652,American Express,Standard,False
+C00653-CARD1,C00653,American Express,Standard,True
+C00653-CARD2,C00653,Mastercard,Standard,False
+C00654-CARD1,C00654,American Express,Cash Back,True
+C00655-CARD1,C00655,Visa,Standard,True
+C00656-CARD1,C00656,American Express,Standard,True
+C00656-CARD2,C00656,Mastercard,Rewards,False
+C00657-CARD1,C00657,Mastercard,Rewards,True
+C00657-CARD2,C00657,Visa,Rewards,False
+C00657-CARD3,C00657,Mastercard,Rewards,False
+C00658-CARD1,C00658,Visa,Cash Back,True
+C00658-CARD2,C00658,Visa,Rewards,False
+C00659-CARD1,C00659,Visa,Travel,True
+C00660-CARD1,C00660,Mastercard,Cash Back,True
+C00660-CARD2,C00660,Visa,Rewards,False
+C00660-CARD3,C00660,Visa,Travel,False
+C00661-CARD1,C00661,Visa,Cash Back,True
+C00662-CARD1,C00662,Visa,Rewards,True
+C00662-CARD2,C00662,Mastercard,Travel,False
+C00663-CARD1,C00663,American Express,Rewards,True
+C00663-CARD2,C00663,American Express,Travel,False
+C00664-CARD1,C00664,Mastercard,Rewards,True
+C00664-CARD2,C00664,American Express,Rewards,False
+C00665-CARD1,C00665,Mastercard,Rewards,True
+C00665-CARD2,C00665,Discover,Standard,False
+C00665-CARD3,C00665,American Express,Cash Back,False
+C00665-CARD4,C00665,American Express,Standard,False
+C00666-CARD1,C00666,Visa,Standard,True
+C00666-CARD2,C00666,American Express,Cash Back,False
+C00667-CARD1,C00667,American Express,Rewards,True
+C00667-CARD2,C00667,Mastercard,Cash Back,False
+C00668-CARD1,C00668,Visa,Standard,True
+C00668-CARD2,C00668,American Express,Travel,False
+C00668-CARD3,C00668,Visa,Cash Back,False
+C00669-CARD1,C00669,American Express,Travel,True
+C00670-CARD1,C00670,Mastercard,Travel,True
+C00670-CARD2,C00670,American Express,Cash Back,False
+C00670-CARD3,C00670,Visa,Travel,False
+C00671-CARD1,C00671,Visa,Travel,True
+C00671-CARD2,C00671,Mastercard,Rewards,False
+C00672-CARD1,C00672,Mastercard,Cash Back,True
+C00672-CARD2,C00672,Mastercard,Cash Back,False
+C00672-CARD3,C00672,Visa,Rewards,False
+C00673-CARD1,C00673,Mastercard,Standard,True
+C00673-CARD2,C00673,Visa,Cash Back,False
+C00674-CARD1,C00674,Mastercard,Standard,True
+C00674-CARD2,C00674,Visa,Travel,False
+C00674-CARD3,C00674,Visa,Travel,False
+C00675-CARD1,C00675,Visa,Cash Back,True
+C00676-CARD1,C00676,Visa,Standard,True
+C00676-CARD2,C00676,Mastercard,Standard,False
+C00677-CARD1,C00677,Visa,Travel,True
+C00677-CARD2,C00677,Visa,Travel,False
+C00677-CARD3,C00677,Mastercard,Rewards,False
+C00678-CARD1,C00678,Visa,Standard,True
+C00679-CARD1,C00679,Visa,Rewards,True
+C00679-CARD2,C00679,Mastercard,Cash Back,False
+C00680-CARD1,C00680,Mastercard,Cash Back,True
+C00681-CARD1,C00681,Mastercard,Travel,True
+C00681-CARD2,C00681,Visa,Rewards,False
+C00681-CARD3,C00681,Visa,Standard,False
+C00682-CARD1,C00682,American Express,Rewards,True
+C00683-CARD1,C00683,Discover,Cash Back,True
+C00683-CARD2,C00683,Discover,Rewards,False
+C00684-CARD1,C00684,Visa,Cash Back,True
+C00685-CARD1,C00685,Visa,Cash Back,True
+C00685-CARD2,C00685,Mastercard,Rewards,False
+C00686-CARD1,C00686,Mastercard,Cash Back,True
+C00687-CARD1,C00687,American Express,Cash Back,True
+C00688-CARD1,C00688,Mastercard,Travel,True
+C00689-CARD1,C00689,Visa,Standard,True
+C00689-CARD2,C00689,Mastercard,Rewards,False
+C00690-CARD1,C00690,American Express,Standard,True
+C00690-CARD2,C00690,Discover,Standard,False
+C00691-CARD1,C00691,Mastercard,Rewards,True
+C00692-CARD1,C00692,Visa,Rewards,True
+C00692-CARD2,C00692,Mastercard,Rewards,False
+C00692-CARD3,C00692,Visa,Cash Back,False
+C00692-CARD4,C00692,American Express,Travel,False
+C00693-CARD1,C00693,American Express,Cash Back,True
+C00693-CARD2,C00693,Mastercard,Cash Back,False
+C00693-CARD3,C00693,Visa,Cash Back,False
+C00693-CARD4,C00693,Visa,Standard,False
+C00694-CARD1,C00694,Visa,Rewards,True
+C00694-CARD2,C00694,Visa,Travel,False
+C00694-CARD3,C00694,Visa,Travel,False
+C00694-CARD4,C00694,Mastercard,Travel,False
+C00695-CARD1,C00695,Visa,Standard,True
+C00696-CARD1,C00696,Visa,Standard,True
+C00696-CARD2,C00696,Visa,Rewards,False
+C00697-CARD1,C00697,Visa,Cash Back,True
+C00697-CARD2,C00697,American Express,Rewards,False
+C00698-CARD1,C00698,Mastercard,Rewards,True
+C00698-CARD2,C00698,American Express,Travel,False
+C00699-CARD1,C00699,Visa,Rewards,True
+C00699-CARD2,C00699,Visa,Cash Back,False
+C00700-CARD1,C00700,Visa,Travel,True
+C00701-CARD1,C00701,Mastercard,Cash Back,True
+C00702-CARD1,C00702,Visa,Standard,True
+C00703-CARD1,C00703,Visa,Rewards,True
+C00704-CARD1,C00704,Visa,Cash Back,True
+C00704-CARD2,C00704,Visa,Standard,False
+C00705-CARD1,C00705,Visa,Travel,True
+C00706-CARD1,C00706,American Express,Travel,True
+C00706-CARD2,C00706,Mastercard,Rewards,False
+C00707-CARD1,C00707,Discover,Rewards,True
+C00707-CARD2,C00707,American Express,Standard,False
+C00708-CARD1,C00708,Mastercard,Rewards,True
+C00709-CARD1,C00709,Visa,Rewards,True
+C00709-CARD2,C00709,Visa,Travel,False
+C00709-CARD3,C00709,American Express,Standard,False
+C00709-CARD4,C00709,Visa,Travel,False
+C00710-CARD1,C00710,Mastercard,Travel,True
+C00711-CARD1,C00711,Visa,Rewards,True
+C00711-CARD2,C00711,Mastercard,Travel,False
+C00712-CARD1,C00712,Mastercard,Cash Back,True
+C00712-CARD2,C00712,Mastercard,Standard,False
+C00713-CARD1,C00713,Visa,Cash Back,True
+C00713-CARD2,C00713,Mastercard,Standard,False
+C00713-CARD3,C00713,Mastercard,Standard,False
+C00714-CARD1,C00714,Mastercard,Standard,True
+C00714-CARD2,C00714,Mastercard,Cash Back,False
+C00715-CARD1,C00715,Mastercard,Travel,True
+C00715-CARD2,C00715,Visa,Standard,False
+C00716-CARD1,C00716,Mastercard,Standard,True
+C00717-CARD1,C00717,Visa,Travel,True
+C00718-CARD1,C00718,Mastercard,Rewards,True
+C00718-CARD2,C00718,American Express,Standard,False
+C00719-CARD1,C00719,Mastercard,Cash Back,True
+C00719-CARD2,C00719,Discover,Standard,False
+C00720-CARD1,C00720,Discover,Cash Back,True
+C00721-CARD1,C00721,Visa,Standard,True
+C00722-CARD1,C00722,Visa,Rewards,True
+C00722-CARD2,C00722,Mastercard,Cash Back,False
+C00723-CARD1,C00723,American Express,Rewards,True
+C00724-CARD1,C00724,Mastercard,Cash Back,True
+C00724-CARD2,C00724,Mastercard,Standard,False
+C00725-CARD1,C00725,Mastercard,Travel,True
+C00726-CARD1,C00726,American Express,Standard,True
+C00726-CARD2,C00726,Mastercard,Cash Back,False
+C00726-CARD3,C00726,Discover,Cash Back,False
+C00727-CARD1,C00727,Visa,Cash Back,True
+C00728-CARD1,C00728,Mastercard,Standard,True
+C00729-CARD1,C00729,Mastercard,Cash Back,True
+C00730-CARD1,C00730,Visa,Rewards,True
+C00730-CARD2,C00730,Mastercard,Rewards,False
+C00731-CARD1,C00731,Discover,Cash Back,True
+C00731-CARD2,C00731,Visa,Rewards,False
+C00732-CARD1,C00732,American Express,Cash Back,True
+C00732-CARD2,C00732,Visa,Rewards,False
+C00732-CARD3,C00732,Visa,Cash Back,False
+C00732-CARD4,C00732,Mastercard,Standard,False
+C00733-CARD1,C00733,Visa,Rewards,True
+C00734-CARD1,C00734,American Express,Standard,True
+C00734-CARD2,C00734,Discover,Rewards,False
+C00734-CARD3,C00734,Visa,Standard,False
+C00735-CARD1,C00735,Visa,Rewards,True
+C00735-CARD2,C00735,Mastercard,Standard,False
+C00736-CARD1,C00736,American Express,Travel,True
+C00736-CARD2,C00736,Visa,Cash Back,False
+C00736-CARD3,C00736,Visa,Standard,False
+C00737-CARD1,C00737,American Express,Rewards,True
+C00738-CARD1,C00738,American Express,Standard,True
+C00739-CARD1,C00739,American Express,Rewards,True
+C00740-CARD1,C00740,Discover,Standard,True
+C00741-CARD1,C00741,Mastercard,Standard,True
+C00742-CARD1,C00742,Mastercard,Standard,True
+C00742-CARD2,C00742,American Express,Cash Back,False
+C00742-CARD3,C00742,Mastercard,Rewards,False
+C00743-CARD1,C00743,American Express,Cash Back,True
+C00743-CARD2,C00743,Visa,Cash Back,False
+C00743-CARD3,C00743,Visa,Standard,False
+C00744-CARD1,C00744,Visa,Travel,True
+C00744-CARD2,C00744,Mastercard,Travel,False
+C00745-CARD1,C00745,Visa,Rewards,True
+C00746-CARD1,C00746,Visa,Cash Back,True
+C00746-CARD2,C00746,Mastercard,Standard,False
+C00746-CARD3,C00746,Visa,Rewards,False
+C00747-CARD1,C00747,Visa,Travel,True
+C00747-CARD2,C00747,Mastercard,Rewards,False
+C00748-CARD1,C00748,Mastercard,Cash Back,True
+C00749-CARD1,C00749,Mastercard,Rewards,True
+C00749-CARD2,C00749,Mastercard,Cash Back,False
+C00750-CARD1,C00750,Discover,Rewards,True
+C00751-CARD1,C00751,American Express,Rewards,True
+C00751-CARD2,C00751,Visa,Travel,False
+C00752-CARD1,C00752,Visa,Cash Back,True
+C00752-CARD2,C00752,Mastercard,Rewards,False
+C00752-CARD3,C00752,Mastercard,Travel,False
+C00753-CARD1,C00753,Discover,Standard,True
+C00754-CARD1,C00754,Visa,Cash Back,True
+C00754-CARD2,C00754,Visa,Cash Back,False
+C00754-CARD3,C00754,Mastercard,Standard,False
+C00755-CARD1,C00755,Visa,Cash Back,True
+C00756-CARD1,C00756,Visa,Rewards,True
+C00756-CARD2,C00756,Mastercard,Standard,False
+C00757-CARD1,C00757,Mastercard,Cash Back,True
+C00758-CARD1,C00758,Discover,Travel,True
+C00758-CARD2,C00758,Visa,Cash Back,False
+C00758-CARD3,C00758,American Express,Rewards,False
+C00759-CARD1,C00759,Mastercard,Rewards,True
+C00760-CARD1,C00760,Visa,Standard,True
+C00761-CARD1,C00761,Discover,Standard,True
+C00762-CARD1,C00762,Visa,Standard,True
+C00763-CARD1,C00763,Visa,Standard,True
+C00763-CARD2,C00763,Visa,Rewards,False
+C00764-CARD1,C00764,Mastercard,Standard,True
+C00765-CARD1,C00765,Visa,Standard,True
+C00766-CARD1,C00766,Visa,Standard,True
+C00766-CARD2,C00766,Mastercard,Cash Back,False
+C00767-CARD1,C00767,Mastercard,Cash Back,True
+C00767-CARD2,C00767,Visa,Rewards,False
+C00768-CARD1,C00768,Discover,Travel,True
+C00769-CARD1,C00769,Visa,Cash Back,True
+C00770-CARD1,C00770,Visa,Standard,True
+C00770-CARD2,C00770,Visa,Rewards,False
+C00771-CARD1,C00771,Visa,Travel,True
+C00771-CARD2,C00771,Mastercard,Standard,False
+C00772-CARD1,C00772,Mastercard,Standard,True
+C00772-CARD2,C00772,Visa,Standard,False
+C00773-CARD1,C00773,Mastercard,Standard,True
+C00773-CARD2,C00773,Discover,Standard,False
+C00774-CARD1,C00774,Visa,Rewards,True
+C00774-CARD2,C00774,Mastercard,Standard,False
+C00775-CARD1,C00775,American Express,Standard,True
+C00776-CARD1,C00776,Visa,Rewards,True
+C00777-CARD1,C00777,Visa,Standard,True
+C00777-CARD2,C00777,Visa,Rewards,False
+C00778-CARD1,C00778,Visa,Cash Back,True
+C00779-CARD1,C00779,American Express,Rewards,True
+C00780-CARD1,C00780,Visa,Cash Back,True
+C00780-CARD2,C00780,Visa,Standard,False
+C00781-CARD1,C00781,American Express,Travel,True
+C00781-CARD2,C00781,Mastercard,Travel,False
+C00781-CARD3,C00781,Visa,Rewards,False
+C00782-CARD1,C00782,Visa,Cash Back,True
+C00782-CARD2,C00782,American Express,Travel,False
+C00783-CARD1,C00783,Mastercard,Travel,True
+C00784-CARD1,C00784,Discover,Cash Back,True
+C00785-CARD1,C00785,Visa,Cash Back,True
+C00786-CARD1,C00786,Mastercard,Standard,True
+C00786-CARD2,C00786,Mastercard,Rewards,False
+C00787-CARD1,C00787,Visa,Cash Back,True
+C00788-CARD1,C00788,Mastercard,Rewards,True
+C00788-CARD2,C00788,Visa,Cash Back,False
+C00788-CARD3,C00788,Mastercard,Rewards,False
+C00789-CARD1,C00789,Visa,Rewards,True
+C00790-CARD1,C00790,Visa,Travel,True
+C00790-CARD2,C00790,Visa,Standard,False
+C00791-CARD1,C00791,Mastercard,Standard,True
+C00792-CARD1,C00792,Mastercard,Standard,True
+C00792-CARD2,C00792,Visa,Travel,False
+C00792-CARD3,C00792,Discover,Travel,False
+C00793-CARD1,C00793,American Express,Standard,True
+C00794-CARD1,C00794,American Express,Rewards,True
+C00795-CARD1,C00795,American Express,Travel,True
+C00795-CARD2,C00795,Mastercard,Cash Back,False
+C00796-CARD1,C00796,Mastercard,Rewards,True
+C00797-CARD1,C00797,Visa,Travel,True
+C00797-CARD2,C00797,American Express,Standard,False
+C00798-CARD1,C00798,Mastercard,Rewards,True
+C00798-CARD2,C00798,Mastercard,Rewards,False
+C00798-CARD3,C00798,Visa,Rewards,False
+C00799-CARD1,C00799,Mastercard,Standard,True
+C00800-CARD1,C00800,Visa,Rewards,True
+C00800-CARD2,C00800,Visa,Rewards,False
+C00801-CARD1,C00801,Mastercard,Rewards,True
+C00802-CARD1,C00802,American Express,Cash Back,True
+C00802-CARD2,C00802,Visa,Cash Back,False
+C00802-CARD3,C00802,Visa,Cash Back,False
+C00803-CARD1,C00803,Mastercard,Rewards,True
+C00804-CARD1,C00804,Discover,Rewards,True
+C00804-CARD2,C00804,Mastercard,Standard,False
+C00805-CARD1,C00805,Visa,Standard,True
+C00806-CARD1,C00806,Mastercard,Travel,True
+C00806-CARD2,C00806,Visa,Standard,False
+C00807-CARD1,C00807,Mastercard,Standard,True
+C00807-CARD2,C00807,Visa,Travel,False
+C00808-CARD1,C00808,Visa,Rewards,True
+C00808-CARD2,C00808,Visa,Standard,False
+C00809-CARD1,C00809,Mastercard,Rewards,True
+C00810-CARD1,C00810,Mastercard,Cash Back,True
+C00811-CARD1,C00811,Visa,Standard,True
+C00811-CARD2,C00811,Visa,Travel,False
+C00812-CARD1,C00812,Visa,Rewards,True
+C00812-CARD2,C00812,Mastercard,Travel,False
+C00813-CARD1,C00813,American Express,Standard,True
+C00814-CARD1,C00814,Visa,Rewards,True
+C00814-CARD2,C00814,Mastercard,Rewards,False
+C00815-CARD1,C00815,American Express,Cash Back,True
+C00816-CARD1,C00816,Mastercard,Standard,True
+C00816-CARD2,C00816,Mastercard,Cash Back,False
+C00817-CARD1,C00817,American Express,Travel,True
+C00818-CARD1,C00818,Visa,Standard,True
+C00819-CARD1,C00819,Visa,Rewards,True
+C00820-CARD1,C00820,Mastercard,Standard,True
+C00820-CARD2,C00820,Visa,Standard,False
+C00821-CARD1,C00821,Visa,Standard,True
+C00821-CARD2,C00821,Visa,Rewards,False
+C00822-CARD1,C00822,Visa,Rewards,True
+C00823-CARD1,C00823,Mastercard,Standard,True
+C00823-CARD2,C00823,Mastercard,Rewards,False
+C00823-CARD3,C00823,Mastercard,Standard,False
+C00824-CARD1,C00824,Mastercard,Rewards,True
+C00824-CARD2,C00824,Mastercard,Cash Back,False
+C00825-CARD1,C00825,Mastercard,Standard,True
+C00826-CARD1,C00826,Visa,Travel,True
+C00826-CARD2,C00826,American Express,Cash Back,False
+C00827-CARD1,C00827,Visa,Standard,True
+C00828-CARD1,C00828,Mastercard,Travel,True
+C00829-CARD1,C00829,Visa,Standard,True
+C00830-CARD1,C00830,Mastercard,Standard,True
+C00831-CARD1,C00831,Visa,Rewards,True
+C00831-CARD2,C00831,Visa,Rewards,False
+C00832-CARD1,C00832,American Express,Cash Back,True
+C00832-CARD2,C00832,Mastercard,Standard,False
+C00832-CARD3,C00832,American Express,Cash Back,False
+C00833-CARD1,C00833,Discover,Travel,True
+C00834-CARD1,C00834,Visa,Cash Back,True
+C00835-CARD1,C00835,American Express,Cash Back,True
+C00835-CARD2,C00835,Mastercard,Rewards,False
+C00836-CARD1,C00836,Visa,Travel,True
+C00836-CARD2,C00836,American Express,Rewards,False
+C00837-CARD1,C00837,Mastercard,Cash Back,True
+C00837-CARD2,C00837,Mastercard,Travel,False
+C00837-CARD3,C00837,Visa,Cash Back,False
+C00838-CARD1,C00838,Mastercard,Travel,True
+C00839-CARD1,C00839,Mastercard,Cash Back,True
+C00839-CARD2,C00839,Discover,Standard,False
+C00839-CARD3,C00839,Mastercard,Rewards,False
+C00839-CARD4,C00839,Visa,Standard,False
+C00840-CARD1,C00840,American Express,Cash Back,True
+C00841-CARD1,C00841,Discover,Cash Back,True
+C00842-CARD1,C00842,Visa,Cash Back,True
+C00843-CARD1,C00843,Visa,Standard,True
+C00843-CARD2,C00843,Mastercard,Standard,False
+C00844-CARD1,C00844,Visa,Cash Back,True
+C00844-CARD2,C00844,Visa,Travel,False
+C00844-CARD3,C00844,Visa,Cash Back,False
+C00844-CARD4,C00844,Mastercard,Travel,False
+C00845-CARD1,C00845,Discover,Travel,True
+C00845-CARD2,C00845,Mastercard,Cash Back,False
+C00846-CARD1,C00846,Visa,Standard,True
+C00847-CARD1,C00847,Visa,Cash Back,True
+C00847-CARD2,C00847,American Express,Standard,False
+C00848-CARD1,C00848,Visa,Standard,True
+C00849-CARD1,C00849,Visa,Travel,True
+C00849-CARD2,C00849,Mastercard,Cash Back,False
+C00850-CARD1,C00850,Visa,Cash Back,True
+C00851-CARD1,C00851,Visa,Travel,True
+C00851-CARD2,C00851,Visa,Travel,False
+C00851-CARD3,C00851,Visa,Cash Back,False
+C00851-CARD4,C00851,Visa,Standard,False
+C00852-CARD1,C00852,Visa,Rewards,True
+C00852-CARD2,C00852,Mastercard,Rewards,False
+C00853-CARD1,C00853,American Express,Standard,True
+C00854-CARD1,C00854,Visa,Cash Back,True
+C00855-CARD1,C00855,Mastercard,Rewards,True
+C00856-CARD1,C00856,Visa,Standard,True
+C00857-CARD1,C00857,American Express,Standard,True
+C00857-CARD2,C00857,Visa,Rewards,False
+C00858-CARD1,C00858,Visa,Cash Back,True
+C00859-CARD1,C00859,Visa,Travel,True
+C00859-CARD2,C00859,Mastercard,Travel,False
+C00860-CARD1,C00860,American Express,Rewards,True
+C00860-CARD2,C00860,American Express,Cash Back,False
+C00861-CARD1,C00861,Visa,Standard,True
+C00861-CARD2,C00861,Visa,Rewards,False
+C00862-CARD1,C00862,Visa,Standard,True
+C00862-CARD2,C00862,Visa,Standard,False
+C00863-CARD1,C00863,Mastercard,Standard,True
+C00864-CARD1,C00864,American Express,Cash Back,True
+C00865-CARD1,C00865,American Express,Standard,True
+C00866-CARD1,C00866,Visa,Travel,True
+C00867-CARD1,C00867,Mastercard,Standard,True
+C00867-CARD2,C00867,Mastercard,Rewards,False
+C00867-CARD3,C00867,Visa,Standard,False
+C00868-CARD1,C00868,American Express,Rewards,True
+C00868-CARD2,C00868,American Express,Standard,False
+C00868-CARD3,C00868,Discover,Rewards,False
+C00869-CARD1,C00869,Visa,Standard,True
+C00870-CARD1,C00870,Mastercard,Standard,True
+C00870-CARD2,C00870,Mastercard,Standard,False
+C00871-CARD1,C00871,Visa,Rewards,True
+C00871-CARD2,C00871,American Express,Rewards,False
+C00872-CARD1,C00872,Visa,Rewards,True
+C00872-CARD2,C00872,Visa,Rewards,False
+C00873-CARD1,C00873,Visa,Rewards,True
+C00874-CARD1,C00874,Visa,Travel,True
+C00875-CARD1,C00875,Mastercard,Cash Back,True
+C00875-CARD2,C00875,Discover,Cash Back,False
+C00876-CARD1,C00876,Mastercard,Rewards,True
+C00876-CARD2,C00876,Mastercard,Standard,False
+C00876-CARD3,C00876,American Express,Rewards,False
+C00877-CARD1,C00877,Visa,Cash Back,True
+C00878-CARD1,C00878,Visa,Standard,True
+C00879-CARD1,C00879,Discover,Standard,True
+C00879-CARD2,C00879,Visa,Standard,False
+C00879-CARD3,C00879,American Express,Cash Back,False
+C00880-CARD1,C00880,Visa,Cash Back,True
+C00881-CARD1,C00881,American Express,Standard,True
+C00882-CARD1,C00882,Mastercard,Standard,True
+C00883-CARD1,C00883,Visa,Travel,True
+C00883-CARD2,C00883,Visa,Rewards,False
+C00884-CARD1,C00884,Discover,Rewards,True
+C00884-CARD2,C00884,Mastercard,Standard,False
+C00884-CARD3,C00884,Mastercard,Rewards,False
+C00885-CARD1,C00885,Visa,Cash Back,True
+C00885-CARD2,C00885,Mastercard,Travel,False
+C00885-CARD3,C00885,Visa,Rewards,False
+C00886-CARD1,C00886,Mastercard,Cash Back,True
+C00886-CARD2,C00886,Discover,Rewards,False
+C00887-CARD1,C00887,Mastercard,Cash Back,True
+C00888-CARD1,C00888,American Express,Standard,True
+C00888-CARD2,C00888,American Express,Cash Back,False
+C00889-CARD1,C00889,Visa,Travel,True
+C00890-CARD1,C00890,Visa,Cash Back,True
+C00891-CARD1,C00891,Mastercard,Cash Back,True
+C00892-CARD1,C00892,Visa,Cash Back,True
+C00893-CARD1,C00893,Visa,Standard,True
+C00894-CARD1,C00894,Visa,Standard,True
+C00894-CARD2,C00894,American Express,Standard,False
+C00895-CARD1,C00895,Visa,Rewards,True
+C00896-CARD1,C00896,Visa,Cash Back,True
+C00896-CARD2,C00896,Visa,Standard,False
+C00897-CARD1,C00897,Mastercard,Rewards,True
+C00898-CARD1,C00898,Mastercard,Cash Back,True
+C00899-CARD1,C00899,American Express,Rewards,True
+C00899-CARD2,C00899,Mastercard,Standard,False
+C00899-CARD3,C00899,Visa,Rewards,False
+C00900-CARD1,C00900,American Express,Standard,True
+C00900-CARD2,C00900,Visa,Standard,False
+C00900-CARD3,C00900,Discover,Cash Back,False
+C00900-CARD4,C00900,Visa,Rewards,False
+C00901-CARD1,C00901,Mastercard,Rewards,True
+C00901-CARD2,C00901,Visa,Travel,False
+C00901-CARD3,C00901,Visa,Cash Back,False
+C00902-CARD1,C00902,Visa,Cash Back,True
+C00902-CARD2,C00902,Visa,Standard,False
+C00902-CARD3,C00902,Visa,Cash Back,False
+C00903-CARD1,C00903,Visa,Rewards,True
+C00903-CARD2,C00903,Visa,Cash Back,False
+C00903-CARD3,C00903,Visa,Travel,False
+C00904-CARD1,C00904,Mastercard,Rewards,True
+C00905-CARD1,C00905,Visa,Standard,True
+C00905-CARD2,C00905,Mastercard,Rewards,False
+C00906-CARD1,C00906,Mastercard,Cash Back,True
+C00907-CARD1,C00907,American Express,Standard,True
+C00908-CARD1,C00908,Mastercard,Rewards,True
+C00908-CARD2,C00908,Visa,Rewards,False
+C00908-CARD3,C00908,Mastercard,Rewards,False
+C00909-CARD1,C00909,Visa,Rewards,True
+C00909-CARD2,C00909,Visa,Rewards,False
+C00910-CARD1,C00910,Visa,Rewards,True
+C00910-CARD2,C00910,Mastercard,Standard,False
+C00911-CARD1,C00911,Mastercard,Standard,True
+C00912-CARD1,C00912,American Express,Standard,True
+C00913-CARD1,C00913,Visa,Rewards,True
+C00913-CARD2,C00913,Visa,Cash Back,False
+C00914-CARD1,C00914,Visa,Cash Back,True
+C00914-CARD2,C00914,Visa,Cash Back,False
+C00915-CARD1,C00915,Visa,Cash Back,True
+C00915-CARD2,C00915,Discover,Standard,False
+C00915-CARD3,C00915,American Express,Rewards,False
+C00916-CARD1,C00916,Visa,Cash Back,True
+C00917-CARD1,C00917,Visa,Cash Back,True
+C00917-CARD2,C00917,Visa,Cash Back,False
+C00918-CARD1,C00918,Visa,Standard,True
+C00918-CARD2,C00918,Mastercard,Rewards,False
+C00919-CARD1,C00919,Mastercard,Travel,True
+C00920-CARD1,C00920,American Express,Standard,True
+C00921-CARD1,C00921,American Express,Travel,True
+C00921-CARD2,C00921,Discover,Rewards,False
+C00921-CARD3,C00921,Visa,Standard,False
+C00922-CARD1,C00922,American Express,Standard,True
+C00923-CARD1,C00923,Discover,Rewards,True
+C00923-CARD2,C00923,Visa,Rewards,False
+C00924-CARD1,C00924,Mastercard,Cash Back,True
+C00924-CARD2,C00924,American Express,Travel,False
+C00925-CARD1,C00925,American Express,Standard,True
+C00926-CARD1,C00926,Mastercard,Standard,True
+C00926-CARD2,C00926,Mastercard,Cash Back,False
+C00927-CARD1,C00927,Visa,Travel,True
+C00928-CARD1,C00928,Mastercard,Cash Back,True
+C00929-CARD1,C00929,Mastercard,Rewards,True
+C00929-CARD2,C00929,Discover,Standard,False
+C00930-CARD1,C00930,Mastercard,Cash Back,True
+C00930-CARD2,C00930,Discover,Standard,False
+C00930-CARD3,C00930,Visa,Cash Back,False
+C00931-CARD1,C00931,Mastercard,Cash Back,True
+C00931-CARD2,C00931,American Express,Travel,False
+C00932-CARD1,C00932,Visa,Standard,True
+C00933-CARD1,C00933,Visa,Cash Back,True
+C00934-CARD1,C00934,Mastercard,Rewards,True
+C00934-CARD2,C00934,American Express,Rewards,False
+C00935-CARD1,C00935,Mastercard,Cash Back,True
+C00936-CARD1,C00936,Mastercard,Rewards,True
+C00936-CARD2,C00936,Visa,Rewards,False
+C00937-CARD1,C00937,Mastercard,Cash Back,True
+C00938-CARD1,C00938,Discover,Standard,True
+C00939-CARD1,C00939,American Express,Standard,True
+C00939-CARD2,C00939,Visa,Standard,False
+C00939-CARD3,C00939,Mastercard,Cash Back,False
+C00940-CARD1,C00940,Visa,Rewards,True
+C00940-CARD2,C00940,Visa,Standard,False
+C00940-CARD3,C00940,Mastercard,Standard,False
+C00940-CARD4,C00940,Visa,Rewards,False
+C00941-CARD1,C00941,Visa,Travel,True
+C00941-CARD2,C00941,Discover,Rewards,False
+C00942-CARD1,C00942,American Express,Standard,True
+C00942-CARD2,C00942,Visa,Rewards,False
+C00943-CARD1,C00943,Visa,Standard,True
+C00943-CARD2,C00943,Discover,Travel,False
+C00943-CARD3,C00943,Visa,Travel,False
+C00944-CARD1,C00944,Mastercard,Standard,True
+C00945-CARD1,C00945,Visa,Rewards,True
+C00946-CARD1,C00946,American Express,Standard,True
+C00946-CARD2,C00946,Discover,Rewards,False
+C00946-CARD3,C00946,Visa,Rewards,False
+C00946-CARD4,C00946,Mastercard,Standard,False
+C00947-CARD1,C00947,Visa,Cash Back,True
+C00947-CARD2,C00947,Mastercard,Rewards,False
+C00948-CARD1,C00948,Mastercard,Cash Back,True
+C00949-CARD1,C00949,Visa,Standard,True
+C00950-CARD1,C00950,Visa,Rewards,True
+C00951-CARD1,C00951,Visa,Cash Back,True
+C00952-CARD1,C00952,Visa,Cash Back,True
+C00952-CARD2,C00952,Mastercard,Cash Back,False
+C00952-CARD3,C00952,Mastercard,Rewards,False
+C00953-CARD1,C00953,Visa,Standard,True
+C00953-CARD2,C00953,Discover,Rewards,False
+C00954-CARD1,C00954,Discover,Rewards,True
+C00955-CARD1,C00955,Visa,Standard,True
+C00956-CARD1,C00956,Mastercard,Standard,True
+C00957-CARD1,C00957,American Express,Rewards,True
+C00957-CARD2,C00957,Visa,Rewards,False
+C00958-CARD1,C00958,Discover,Travel,True
+C00958-CARD2,C00958,Visa,Rewards,False
+C00958-CARD3,C00958,Visa,Rewards,False
+C00959-CARD1,C00959,Mastercard,Travel,True
+C00959-CARD2,C00959,Visa,Standard,False
+C00959-CARD3,C00959,Visa,Rewards,False
+C00959-CARD4,C00959,Visa,Travel,False
+C00960-CARD1,C00960,Visa,Standard,True
+C00961-CARD1,C00961,Mastercard,Travel,True
+C00962-CARD1,C00962,Visa,Rewards,True
+C00962-CARD2,C00962,Visa,Standard,False
+C00962-CARD3,C00962,American Express,Cash Back,False
+C00963-CARD1,C00963,Visa,Travel,True
+C00963-CARD2,C00963,Visa,Cash Back,False
+C00964-CARD1,C00964,Visa,Cash Back,True
+C00965-CARD1,C00965,Visa,Rewards,True
+C00965-CARD2,C00965,Mastercard,Cash Back,False
+C00966-CARD1,C00966,American Express,Rewards,True
+C00967-CARD1,C00967,Mastercard,Cash Back,True
+C00967-CARD2,C00967,Mastercard,Standard,False
+C00967-CARD3,C00967,Discover,Rewards,False
+C00968-CARD1,C00968,Visa,Standard,True
+C00968-CARD2,C00968,Visa,Standard,False
+C00968-CARD3,C00968,American Express,Travel,False
+C00969-CARD1,C00969,American Express,Standard,True
+C00970-CARD1,C00970,Visa,Cash Back,True
+C00971-CARD1,C00971,Mastercard,Rewards,True
+C00972-CARD1,C00972,Mastercard,Standard,True
+C00973-CARD1,C00973,Discover,Standard,True
+C00974-CARD1,C00974,Visa,Cash Back,True
+C00975-CARD1,C00975,Mastercard,Travel,True
+C00976-CARD1,C00976,Visa,Cash Back,True
+C00976-CARD2,C00976,Visa,Cash Back,False
+C00977-CARD1,C00977,Mastercard,Cash Back,True
+C00977-CARD2,C00977,Visa,Cash Back,False
+C00978-CARD1,C00978,Visa,Rewards,True
+C00979-CARD1,C00979,Mastercard,Travel,True
+C00979-CARD2,C00979,American Express,Cash Back,False
+C00980-CARD1,C00980,American Express,Travel,True
+C00981-CARD1,C00981,Mastercard,Rewards,True
+C00982-CARD1,C00982,Mastercard,Standard,True
+C00982-CARD2,C00982,Discover,Rewards,False
+C00983-CARD1,C00983,Visa,Cash Back,True
+C00983-CARD2,C00983,American Express,Travel,False
+C00983-CARD3,C00983,Discover,Travel,False
+C00984-CARD1,C00984,American Express,Standard,True
+C00984-CARD2,C00984,Discover,Standard,False
+C00985-CARD1,C00985,Mastercard,Standard,True
+C00986-CARD1,C00986,Visa,Rewards,True
+C00986-CARD2,C00986,American Express,Cash Back,False
+C00987-CARD1,C00987,Visa,Standard,True
+C00987-CARD2,C00987,Mastercard,Travel,False
+C00988-CARD1,C00988,Mastercard,Standard,True
+C00989-CARD1,C00989,Visa,Travel,True
+C00990-CARD1,C00990,Visa,Standard,True
+C00990-CARD2,C00990,American Express,Standard,False
+C00990-CARD3,C00990,American Express,Standard,False
+C00991-CARD1,C00991,Mastercard,Rewards,True
+C00992-CARD1,C00992,Mastercard,Cash Back,True
+C00993-CARD1,C00993,American Express,Rewards,True
+C00993-CARD2,C00993,Mastercard,Rewards,False
+C00993-CARD3,C00993,Visa,Rewards,False
+C00994-CARD1,C00994,American Express,Standard,True
+C00994-CARD2,C00994,American Express,Cash Back,False
+C00995-CARD1,C00995,American Express,Cash Back,True
+C00996-CARD1,C00996,Mastercard,Cash Back,True
+C00996-CARD2,C00996,Visa,Standard,False
+C00997-CARD1,C00997,American Express,Rewards,True
+C00997-CARD2,C00997,Visa,Rewards,False
+C00997-CARD3,C00997,Discover,Travel,False
+C00998-CARD1,C00998,Visa,Standard,True
+C00998-CARD2,C00998,Mastercard,Travel,False
+C00999-CARD1,C00999,Mastercard,Standard,True
+C00999-CARD2,C00999,Mastercard,Cash Back,False
+C01000-CARD1,C01000,Mastercard,Rewards,True
+C01001-CARD1,C01001,Mastercard,Rewards,True
+C01002-CARD1,C01002,Mastercard,Standard,True
+C01003-CARD1,C01003,Visa,Standard,True
+C01003-CARD2,C01003,Mastercard,Standard,False
+C01004-CARD1,C01004,Visa,Rewards,True
+C01004-CARD2,C01004,American Express,Cash Back,False
+C01005-CARD1,C01005,Mastercard,Travel,True
+C01006-CARD1,C01006,Mastercard,Standard,True
+C01007-CARD1,C01007,American Express,Standard,True
+C01007-CARD2,C01007,Mastercard,Cash Back,False
+C01008-CARD1,C01008,Mastercard,Travel,True
+C01008-CARD2,C01008,Visa,Cash Back,False
+C01008-CARD3,C01008,Visa,Rewards,False
+C01009-CARD1,C01009,Visa,Standard,True
+C01010-CARD1,C01010,Discover,Cash Back,True
+C01010-CARD2,C01010,Mastercard,Travel,False
+C01011-CARD1,C01011,Discover,Rewards,True
+C01012-CARD1,C01012,Mastercard,Travel,True
+C01012-CARD2,C01012,Visa,Travel,False
+C01012-CARD3,C01012,Visa,Standard,False
+C01013-CARD1,C01013,Visa,Standard,True
+C01013-CARD2,C01013,Mastercard,Cash Back,False
+C01014-CARD1,C01014,Discover,Rewards,True
+C01015-CARD1,C01015,Mastercard,Cash Back,True
+C01016-CARD1,C01016,American Express,Standard,True
+C01016-CARD2,C01016,Visa,Travel,False
+C01017-CARD1,C01017,Visa,Rewards,True
+C01018-CARD1,C01018,Mastercard,Rewards,True
+C01019-CARD1,C01019,Visa,Standard,True
+C01020-CARD1,C01020,Visa,Travel,True
+C01021-CARD1,C01021,Visa,Standard,True
+C01021-CARD2,C01021,Visa,Travel,False
+C01021-CARD3,C01021,Visa,Rewards,False
+C01022-CARD1,C01022,Visa,Rewards,True
+C01022-CARD2,C01022,Visa,Rewards,False
+C01022-CARD3,C01022,Visa,Rewards,False
+C01022-CARD4,C01022,Visa,Cash Back,False
+C01023-CARD1,C01023,Visa,Standard,True
+C01023-CARD2,C01023,Visa,Cash Back,False
+C01024-CARD1,C01024,Visa,Travel,True
+C01025-CARD1,C01025,American Express,Standard,True
+C01025-CARD2,C01025,Visa,Standard,False
+C01025-CARD3,C01025,Visa,Standard,False
+C01026-CARD1,C01026,Discover,Travel,True
+C01027-CARD1,C01027,Mastercard,Cash Back,True
+C01027-CARD2,C01027,Mastercard,Rewards,False
+C01028-CARD1,C01028,Visa,Rewards,True
+C01029-CARD1,C01029,Visa,Standard,True
+C01030-CARD1,C01030,Discover,Rewards,True
+C01031-CARD1,C01031,Visa,Rewards,True
+C01031-CARD2,C01031,Discover,Rewards,False
+C01031-CARD3,C01031,Visa,Travel,False
+C01032-CARD1,C01032,Mastercard,Standard,True
+C01033-CARD1,C01033,American Express,Standard,True
+C01033-CARD2,C01033,Visa,Rewards,False
+C01034-CARD1,C01034,Visa,Cash Back,True
+C01035-CARD1,C01035,American Express,Standard,True
+C01035-CARD2,C01035,Mastercard,Rewards,False
+C01036-CARD1,C01036,Visa,Rewards,True
+C01037-CARD1,C01037,Visa,Cash Back,True
+C01037-CARD2,C01037,Mastercard,Cash Back,False
+C01038-CARD1,C01038,Visa,Cash Back,True
+C01039-CARD1,C01039,Visa,Travel,True
+C01039-CARD2,C01039,American Express,Standard,False
+C01039-CARD3,C01039,American Express,Cash Back,False
+C01040-CARD1,C01040,American Express,Travel,True
+C01041-CARD1,C01041,Visa,Rewards,True
+C01041-CARD2,C01041,Visa,Cash Back,False
+C01042-CARD1,C01042,American Express,Cash Back,True
+C01043-CARD1,C01043,American Express,Travel,True
+C01043-CARD2,C01043,Mastercard,Cash Back,False
+C01043-CARD3,C01043,Mastercard,Standard,False
+C01044-CARD1,C01044,Visa,Standard,True
+C01044-CARD2,C01044,Mastercard,Cash Back,False
+C01044-CARD3,C01044,Visa,Standard,False
+C01045-CARD1,C01045,Mastercard,Cash Back,True
+C01045-CARD2,C01045,Mastercard,Cash Back,False
+C01046-CARD1,C01046,Visa,Cash Back,True
+C01046-CARD2,C01046,Mastercard,Rewards,False
+C01046-CARD3,C01046,Visa,Rewards,False
+C01046-CARD4,C01046,Discover,Standard,False
+C01047-CARD1,C01047,American Express,Travel,True
+C01047-CARD2,C01047,Mastercard,Cash Back,False
+C01047-CARD3,C01047,Mastercard,Rewards,False
+C01048-CARD1,C01048,Visa,Cash Back,True
+C01049-CARD1,C01049,Mastercard,Cash Back,True
+C01049-CARD2,C01049,Visa,Standard,False
+C01049-CARD3,C01049,Mastercard,Standard,False
+C01049-CARD4,C01049,Mastercard,Standard,False
+C01050-CARD1,C01050,American Express,Standard,True
+C01051-CARD1,C01051,American Express,Rewards,True
+C01051-CARD2,C01051,American Express,Cash Back,False
+C01052-CARD1,C01052,Discover,Rewards,True
+C01052-CARD2,C01052,Visa,Cash Back,False
+C01053-CARD1,C01053,Mastercard,Rewards,True
+C01053-CARD2,C01053,Mastercard,Standard,False
+C01054-CARD1,C01054,Visa,Rewards,True
+C01055-CARD1,C01055,Visa,Standard,True
+C01055-CARD2,C01055,Mastercard,Standard,False
+C01056-CARD1,C01056,Mastercard,Cash Back,True
+C01057-CARD1,C01057,Mastercard,Rewards,True
+C01057-CARD2,C01057,Visa,Rewards,False
+C01058-CARD1,C01058,Mastercard,Cash Back,True
+C01058-CARD2,C01058,American Express,Cash Back,False
+C01059-CARD1,C01059,Mastercard,Rewards,True
+C01060-CARD1,C01060,Discover,Rewards,True
+C01060-CARD2,C01060,Mastercard,Standard,False
+C01061-CARD1,C01061,Visa,Cash Back,True
+C01061-CARD2,C01061,Visa,Standard,False
+C01061-CARD3,C01061,Visa,Rewards,False
+C01061-CARD4,C01061,Visa,Cash Back,False
+C01062-CARD1,C01062,Visa,Rewards,True
+C01063-CARD1,C01063,American Express,Cash Back,True
+C01064-CARD1,C01064,Visa,Cash Back,True
+C01064-CARD2,C01064,Visa,Cash Back,False
+C01064-CARD3,C01064,Visa,Standard,False
+C01065-CARD1,C01065,Discover,Rewards,True
+C01066-CARD1,C01066,Mastercard,Travel,True
+C01066-CARD2,C01066,Visa,Travel,False
+C01066-CARD3,C01066,American Express,Travel,False
+C01067-CARD1,C01067,Visa,Standard,True
+C01068-CARD1,C01068,Mastercard,Standard,True
+C01068-CARD2,C01068,Visa,Travel,False
+C01069-CARD1,C01069,Visa,Standard,True
+C01069-CARD2,C01069,Mastercard,Rewards,False
+C01069-CARD3,C01069,Visa,Cash Back,False
+C01069-CARD4,C01069,Mastercard,Travel,False
+C01070-CARD1,C01070,Mastercard,Standard,True
+C01071-CARD1,C01071,Mastercard,Cash Back,True
+C01072-CARD1,C01072,American Express,Rewards,True
+C01072-CARD2,C01072,Visa,Rewards,False
+C01073-CARD1,C01073,Mastercard,Standard,True
+C01073-CARD2,C01073,Visa,Rewards,False
+C01074-CARD1,C01074,Visa,Rewards,True
+C01074-CARD2,C01074,Mastercard,Cash Back,False
+C01074-CARD3,C01074,Visa,Rewards,False
+C01075-CARD1,C01075,Visa,Standard,True
+C01076-CARD1,C01076,Visa,Cash Back,True
+C01077-CARD1,C01077,Visa,Standard,True
+C01077-CARD2,C01077,Visa,Standard,False
+C01078-CARD1,C01078,Visa,Standard,True
+C01078-CARD2,C01078,Visa,Rewards,False
+C01078-CARD3,C01078,Mastercard,Standard,False
+C01079-CARD1,C01079,Mastercard,Travel,True
+C01080-CARD1,C01080,Visa,Cash Back,True
+C01080-CARD2,C01080,Visa,Rewards,False
+C01080-CARD3,C01080,Mastercard,Standard,False
+C01080-CARD4,C01080,Visa,Travel,False
+C01081-CARD1,C01081,Visa,Cash Back,True
+C01081-CARD2,C01081,Discover,Rewards,False
+C01082-CARD1,C01082,Discover,Standard,True
+C01083-CARD1,C01083,Mastercard,Standard,True
+C01083-CARD2,C01083,Mastercard,Rewards,False
+C01083-CARD3,C01083,Mastercard,Travel,False
+C01083-CARD4,C01083,Mastercard,Travel,False
+C01084-CARD1,C01084,American Express,Cash Back,True
+C01085-CARD1,C01085,Discover,Travel,True
+C01085-CARD2,C01085,Visa,Standard,False
+C01086-CARD1,C01086,Visa,Rewards,True
+C01087-CARD1,C01087,Visa,Rewards,True
+C01087-CARD2,C01087,Mastercard,Standard,False
+C01087-CARD3,C01087,Mastercard,Standard,False
+C01087-CARD4,C01087,Visa,Rewards,False
+C01088-CARD1,C01088,Visa,Travel,True
+C01089-CARD1,C01089,Visa,Standard,True
+C01089-CARD2,C01089,Mastercard,Rewards,False
+C01089-CARD3,C01089,Mastercard,Standard,False
+C01090-CARD1,C01090,Discover,Rewards,True
+C01090-CARD2,C01090,Mastercard,Standard,False
+C01090-CARD3,C01090,Discover,Cash Back,False
+C01091-CARD1,C01091,Mastercard,Cash Back,True
+C01091-CARD2,C01091,Mastercard,Standard,False
+C01092-CARD1,C01092,American Express,Cash Back,True
+C01092-CARD2,C01092,Discover,Cash Back,False
+C01093-CARD1,C01093,Mastercard,Travel,True
+C01093-CARD2,C01093,Mastercard,Standard,False
+C01093-CARD3,C01093,Mastercard,Cash Back,False
+C01094-CARD1,C01094,Discover,Rewards,True
+C01095-CARD1,C01095,Visa,Rewards,True
+C01095-CARD2,C01095,Mastercard,Cash Back,False
+C01096-CARD1,C01096,Mastercard,Cash Back,True
+C01097-CARD1,C01097,Visa,Travel,True
+C01097-CARD2,C01097,Visa,Rewards,False
+C01097-CARD3,C01097,American Express,Travel,False
+C01098-CARD1,C01098,Visa,Standard,True
+C01098-CARD2,C01098,Mastercard,Travel,False
+C01099-CARD1,C01099,Mastercard,Cash Back,True
+C01100-CARD1,C01100,Visa,Cash Back,True
+C01100-CARD2,C01100,Visa,Cash Back,False
+C01101-CARD1,C01101,Visa,Travel,True
+C01101-CARD2,C01101,Mastercard,Standard,False
+C01102-CARD1,C01102,American Express,Standard,True
+C01103-CARD1,C01103,Visa,Cash Back,True
+C01104-CARD1,C01104,Visa,Standard,True
+C01105-CARD1,C01105,Visa,Travel,True
+C01105-CARD2,C01105,Visa,Rewards,False
+C01106-CARD1,C01106,American Express,Rewards,True
+C01107-CARD1,C01107,Discover,Standard,True
+C01108-CARD1,C01108,Mastercard,Travel,True
+C01108-CARD2,C01108,Visa,Standard,False
+C01109-CARD1,C01109,Discover,Standard,True
+C01109-CARD2,C01109,Visa,Standard,False
+C01110-CARD1,C01110,American Express,Travel,True
+C01110-CARD2,C01110,Visa,Rewards,False
+C01110-CARD3,C01110,Visa,Rewards,False
+C01110-CARD4,C01110,Mastercard,Cash Back,False
+C01111-CARD1,C01111,Visa,Rewards,True
+C01112-CARD1,C01112,Mastercard,Travel,True
+C01113-CARD1,C01113,Discover,Standard,True
+C01114-CARD1,C01114,American Express,Travel,True
+C01115-CARD1,C01115,Mastercard,Cash Back,True
+C01116-CARD1,C01116,Visa,Travel,True
+C01117-CARD1,C01117,Visa,Standard,True
+C01118-CARD1,C01118,Mastercard,Travel,True
+C01119-CARD1,C01119,Visa,Travel,True
+C01119-CARD2,C01119,Visa,Cash Back,False
+C01120-CARD1,C01120,American Express,Standard,True
+C01121-CARD1,C01121,American Express,Rewards,True
+C01122-CARD1,C01122,Mastercard,Standard,True
+C01122-CARD2,C01122,Discover,Standard,False
+C01122-CARD3,C01122,Mastercard,Travel,False
+C01123-CARD1,C01123,Mastercard,Rewards,True
+C01123-CARD2,C01123,Visa,Cash Back,False
+C01124-CARD1,C01124,American Express,Standard,True
+C01124-CARD2,C01124,Mastercard,Rewards,False
+C01124-CARD3,C01124,Mastercard,Rewards,False
+C01124-CARD4,C01124,Visa,Standard,False
+C01125-CARD1,C01125,Mastercard,Rewards,True
+C01125-CARD2,C01125,American Express,Rewards,False
+C01125-CARD3,C01125,American Express,Travel,False
+C01126-CARD1,C01126,American Express,Rewards,True
+C01126-CARD2,C01126,Mastercard,Rewards,False
+C01127-CARD1,C01127,Visa,Cash Back,True
+C01127-CARD2,C01127,American Express,Cash Back,False
+C01128-CARD1,C01128,Mastercard,Cash Back,True
+C01129-CARD1,C01129,Visa,Cash Back,True
+C01129-CARD2,C01129,Mastercard,Cash Back,False
+C01130-CARD1,C01130,American Express,Rewards,True
+C01130-CARD2,C01130,Mastercard,Cash Back,False
+C01131-CARD1,C01131,Mastercard,Rewards,True
+C01131-CARD2,C01131,Mastercard,Travel,False
+C01131-CARD3,C01131,Mastercard,Standard,False
+C01131-CARD4,C01131,Mastercard,Standard,False
+C01132-CARD1,C01132,Discover,Rewards,True
+C01132-CARD2,C01132,Visa,Cash Back,False
+C01133-CARD1,C01133,American Express,Rewards,True
+C01134-CARD1,C01134,Mastercard,Rewards,True
+C01135-CARD1,C01135,Visa,Travel,True
+C01135-CARD2,C01135,Visa,Cash Back,False
+C01135-CARD3,C01135,Visa,Standard,False
+C01136-CARD1,C01136,Visa,Standard,True
+C01136-CARD2,C01136,Visa,Standard,False
+C01137-CARD1,C01137,Mastercard,Cash Back,True
+C01137-CARD2,C01137,Mastercard,Cash Back,False
+C01138-CARD1,C01138,Visa,Travel,True
+C01139-CARD1,C01139,Visa,Standard,True
+C01139-CARD2,C01139,Visa,Rewards,False
+C01140-CARD1,C01140,Visa,Standard,True
+C01140-CARD2,C01140,Mastercard,Standard,False
+C01140-CARD3,C01140,Discover,Standard,False
+C01141-CARD1,C01141,American Express,Standard,True
+C01141-CARD2,C01141,Visa,Cash Back,False
+C01142-CARD1,C01142,Mastercard,Rewards,True
+C01142-CARD2,C01142,Mastercard,Standard,False
+C01142-CARD3,C01142,Mastercard,Standard,False
+C01143-CARD1,C01143,Visa,Cash Back,True
+C01144-CARD1,C01144,Discover,Cash Back,True
+C01145-CARD1,C01145,Visa,Travel,True
+C01146-CARD1,C01146,Mastercard,Cash Back,True
+C01146-CARD2,C01146,Discover,Standard,False
+C01147-CARD1,C01147,Mastercard,Rewards,True
+C01147-CARD2,C01147,Visa,Standard,False
+C01147-CARD3,C01147,Visa,Rewards,False
+C01148-CARD1,C01148,Visa,Rewards,True
+C01148-CARD2,C01148,Visa,Rewards,False
+C01148-CARD3,C01148,Visa,Cash Back,False
+C01149-CARD1,C01149,Visa,Travel,True
+C01150-CARD1,C01150,Discover,Travel,True
+C01151-CARD1,C01151,Discover,Cash Back,True
+C01152-CARD1,C01152,Visa,Standard,True
+C01152-CARD2,C01152,Visa,Rewards,False
+C01152-CARD3,C01152,Visa,Rewards,False
+C01153-CARD1,C01153,Visa,Rewards,True
+C01154-CARD1,C01154,Visa,Standard,True
+C01154-CARD2,C01154,Visa,Standard,False
+C01154-CARD3,C01154,American Express,Rewards,False
+C01154-CARD4,C01154,Visa,Rewards,False
+C01155-CARD1,C01155,Visa,Cash Back,True
+C01155-CARD2,C01155,American Express,Rewards,False
+C01155-CARD3,C01155,Visa,Standard,False
+C01156-CARD1,C01156,Mastercard,Standard,True
+C01157-CARD1,C01157,Mastercard,Cash Back,True
+C01157-CARD2,C01157,American Express,Travel,False
+C01157-CARD3,C01157,American Express,Cash Back,False
+C01157-CARD4,C01157,Discover,Rewards,False
+C01158-CARD1,C01158,Mastercard,Standard,True
+C01158-CARD2,C01158,American Express,Rewards,False
+C01158-CARD3,C01158,Discover,Travel,False
+C01158-CARD4,C01158,Mastercard,Rewards,False
+C01159-CARD1,C01159,Visa,Rewards,True
+C01160-CARD1,C01160,Mastercard,Rewards,True
+C01160-CARD2,C01160,Mastercard,Standard,False
+C01161-CARD1,C01161,Visa,Cash Back,True
+C01162-CARD1,C01162,Visa,Rewards,True
+C01162-CARD2,C01162,Visa,Rewards,False
+C01163-CARD1,C01163,Visa,Rewards,True
+C01163-CARD2,C01163,American Express,Standard,False
+C01163-CARD3,C01163,Discover,Standard,False
+C01164-CARD1,C01164,Mastercard,Rewards,True
+C01165-CARD1,C01165,Visa,Standard,True
+C01166-CARD1,C01166,Visa,Standard,True
+C01166-CARD2,C01166,Visa,Rewards,False
+C01167-CARD1,C01167,Visa,Cash Back,True
+C01167-CARD2,C01167,Discover,Rewards,False
+C01168-CARD1,C01168,Visa,Travel,True
+C01169-CARD1,C01169,Mastercard,Travel,True
+C01169-CARD2,C01169,Visa,Rewards,False
+C01170-CARD1,C01170,Visa,Rewards,True
+C01170-CARD2,C01170,Mastercard,Standard,False
+C01171-CARD1,C01171,American Express,Standard,True
+C01172-CARD1,C01172,Visa,Cash Back,True
+C01172-CARD2,C01172,American Express,Travel,False
+C01172-CARD3,C01172,Mastercard,Rewards,False
+C01172-CARD4,C01172,Discover,Standard,False
+C01173-CARD1,C01173,Mastercard,Travel,True
+C01173-CARD2,C01173,American Express,Cash Back,False
+C01174-CARD1,C01174,Visa,Cash Back,True
+C01174-CARD2,C01174,Visa,Rewards,False
+C01175-CARD1,C01175,Mastercard,Cash Back,True
+C01175-CARD2,C01175,Mastercard,Rewards,False
+C01175-CARD3,C01175,Mastercard,Standard,False
+C01176-CARD1,C01176,Visa,Rewards,True
+C01177-CARD1,C01177,Visa,Travel,True
+C01177-CARD2,C01177,American Express,Travel,False
+C01177-CARD3,C01177,American Express,Cash Back,False
+C01178-CARD1,C01178,American Express,Standard,True
+C01179-CARD1,C01179,Visa,Standard,True
+C01180-CARD1,C01180,Visa,Standard,True
+C01181-CARD1,C01181,Mastercard,Rewards,True
+C01181-CARD2,C01181,American Express,Standard,False
+C01181-CARD3,C01181,Visa,Cash Back,False
+C01181-CARD4,C01181,Visa,Travel,False
+C01182-CARD1,C01182,Mastercard,Rewards,True
+C01183-CARD1,C01183,Visa,Cash Back,True
+C01184-CARD1,C01184,Visa,Rewards,True
+C01184-CARD2,C01184,Visa,Standard,False
+C01185-CARD1,C01185,Visa,Rewards,True
+C01186-CARD1,C01186,Mastercard,Rewards,True
+C01187-CARD1,C01187,Visa,Standard,True
+C01188-CARD1,C01188,Mastercard,Cash Back,True
+C01189-CARD1,C01189,Mastercard,Rewards,True
+C01190-CARD1,C01190,Mastercard,Standard,True
+C01190-CARD2,C01190,Mastercard,Cash Back,False
+C01190-CARD3,C01190,Mastercard,Rewards,False
+C01191-CARD1,C01191,Visa,Cash Back,True
+C01192-CARD1,C01192,Discover,Standard,True
+C01192-CARD2,C01192,American Express,Travel,False
+C01192-CARD3,C01192,Mastercard,Standard,False
+C01193-CARD1,C01193,Visa,Rewards,True
+C01193-CARD2,C01193,Mastercard,Standard,False
+C01193-CARD3,C01193,Mastercard,Cash Back,False
+C01194-CARD1,C01194,American Express,Cash Back,True
+C01194-CARD2,C01194,Visa,Standard,False
+C01194-CARD3,C01194,Discover,Rewards,False
+C01194-CARD4,C01194,Visa,Rewards,False
+C01195-CARD1,C01195,Visa,Cash Back,True
+C01196-CARD1,C01196,Mastercard,Standard,True
+C01197-CARD1,C01197,Visa,Standard,True
+C01198-CARD1,C01198,Visa,Cash Back,True
+C01199-CARD1,C01199,Mastercard,Cash Back,True
+C01199-CARD2,C01199,American Express,Rewards,False
+C01199-CARD3,C01199,Mastercard,Cash Back,False
+C01200-CARD1,C01200,Mastercard,Cash Back,True
+C01200-CARD2,C01200,Mastercard,Rewards,False
+C01200-CARD3,C01200,Visa,Standard,False
+C01201-CARD1,C01201,American Express,Rewards,True
+C01202-CARD1,C01202,Visa,Travel,True
+C01203-CARD1,C01203,Mastercard,Standard,True
+C01203-CARD2,C01203,Mastercard,Standard,False
+C01203-CARD3,C01203,Mastercard,Cash Back,False
+C01203-CARD4,C01203,Visa,Travel,False
+C01204-CARD1,C01204,Visa,Travel,True
+C01205-CARD1,C01205,American Express,Rewards,True
+C01205-CARD2,C01205,Discover,Travel,False
+C01205-CARD3,C01205,American Express,Cash Back,False
+C01206-CARD1,C01206,Visa,Standard,True
+C01207-CARD1,C01207,American Express,Rewards,True
+C01208-CARD1,C01208,American Express,Standard,True
+C01209-CARD1,C01209,Visa,Travel,True
+C01209-CARD2,C01209,Mastercard,Rewards,False
+C01210-CARD1,C01210,Visa,Travel,True
+C01211-CARD1,C01211,Visa,Standard,True
+C01211-CARD2,C01211,Visa,Travel,False
+C01212-CARD1,C01212,Mastercard,Rewards,True
+C01212-CARD2,C01212,American Express,Standard,False
+C01213-CARD1,C01213,Visa,Standard,True
+C01213-CARD2,C01213,Visa,Cash Back,False
+C01214-CARD1,C01214,Mastercard,Cash Back,True
+C01214-CARD2,C01214,Visa,Cash Back,False
+C01215-CARD1,C01215,Mastercard,Rewards,True
+C01216-CARD1,C01216,Visa,Rewards,True
+C01216-CARD2,C01216,Visa,Standard,False
+C01217-CARD1,C01217,American Express,Cash Back,True
+C01217-CARD2,C01217,Visa,Standard,False
+C01218-CARD1,C01218,American Express,Cash Back,True
+C01219-CARD1,C01219,Visa,Travel,True
+C01220-CARD1,C01220,Mastercard,Rewards,True
+C01220-CARD2,C01220,Mastercard,Rewards,False
+C01221-CARD1,C01221,American Express,Rewards,True
+C01221-CARD2,C01221,Discover,Rewards,False
+C01222-CARD1,C01222,Discover,Travel,True
+C01222-CARD2,C01222,Discover,Cash Back,False
+C01223-CARD1,C01223,Discover,Standard,True
+C01224-CARD1,C01224,Discover,Rewards,True
+C01224-CARD2,C01224,Visa,Standard,False
+C01224-CARD3,C01224,Visa,Standard,False
+C01225-CARD1,C01225,Visa,Rewards,True
+C01226-CARD1,C01226,Visa,Cash Back,True
+C01226-CARD2,C01226,American Express,Rewards,False
+C01227-CARD1,C01227,Mastercard,Travel,True
+C01228-CARD1,C01228,Visa,Cash Back,True
+C01229-CARD1,C01229,American Express,Rewards,True
+C01229-CARD2,C01229,Mastercard,Travel,False
+C01230-CARD1,C01230,Mastercard,Cash Back,True
+C01231-CARD1,C01231,Visa,Rewards,True
+C01231-CARD2,C01231,American Express,Cash Back,False
+C01232-CARD1,C01232,Mastercard,Rewards,True
+C01232-CARD2,C01232,Visa,Travel,False
+C01232-CARD3,C01232,Mastercard,Standard,False
+C01233-CARD1,C01233,Visa,Cash Back,True
+C01234-CARD1,C01234,Visa,Travel,True
+C01234-CARD2,C01234,Mastercard,Cash Back,False
+C01235-CARD1,C01235,American Express,Rewards,True
+C01235-CARD2,C01235,Discover,Rewards,False
+C01236-CARD1,C01236,Visa,Travel,True
+C01236-CARD2,C01236,Mastercard,Travel,False
+C01237-CARD1,C01237,Visa,Standard,True
+C01238-CARD1,C01238,Mastercard,Standard,True
+C01238-CARD2,C01238,Visa,Cash Back,False
+C01239-CARD1,C01239,Visa,Travel,True
+C01239-CARD2,C01239,Visa,Standard,False
+C01240-CARD1,C01240,Discover,Travel,True
+C01241-CARD1,C01241,Visa,Rewards,True
+C01242-CARD1,C01242,Visa,Cash Back,True
+C01243-CARD1,C01243,Visa,Rewards,True
+C01244-CARD1,C01244,Visa,Standard,True
+C01244-CARD2,C01244,Visa,Standard,False
+C01245-CARD1,C01245,American Express,Rewards,True
+C01245-CARD2,C01245,American Express,Travel,False
+C01246-CARD1,C01246,Mastercard,Rewards,True
+C01246-CARD2,C01246,American Express,Rewards,False
+C01246-CARD3,C01246,Visa,Cash Back,False
+C01247-CARD1,C01247,Visa,Cash Back,True
+C01248-CARD1,C01248,Mastercard,Rewards,True
+C01248-CARD2,C01248,Mastercard,Rewards,False
+C01248-CARD3,C01248,Visa,Standard,False
+C01249-CARD1,C01249,Visa,Rewards,True
+C01249-CARD2,C01249,Mastercard,Cash Back,False
+C01249-CARD3,C01249,Discover,Travel,False
+C01249-CARD4,C01249,Discover,Cash Back,False
+C01250-CARD1,C01250,Visa,Travel,True
+C01251-CARD1,C01251,Mastercard,Standard,True
+C01251-CARD2,C01251,Visa,Travel,False
+C01252-CARD1,C01252,American Express,Travel,True
+C01252-CARD2,C01252,Visa,Travel,False
+C01253-CARD1,C01253,Mastercard,Standard,True
+C01254-CARD1,C01254,Visa,Rewards,True
+C01254-CARD2,C01254,Visa,Cash Back,False
+C01255-CARD1,C01255,Visa,Rewards,True
+C01255-CARD2,C01255,Mastercard,Standard,False
+C01256-CARD1,C01256,American Express,Travel,True
+C01257-CARD1,C01257,Visa,Rewards,True
+C01258-CARD1,C01258,Visa,Rewards,True
+C01258-CARD2,C01258,Mastercard,Travel,False
+C01259-CARD1,C01259,Mastercard,Standard,True
+C01260-CARD1,C01260,Visa,Cash Back,True
+C01261-CARD1,C01261,Mastercard,Travel,True
+C01262-CARD1,C01262,American Express,Rewards,True
+C01262-CARD2,C01262,Visa,Cash Back,False
+C01263-CARD1,C01263,Discover,Standard,True
+C01264-CARD1,C01264,Mastercard,Rewards,True
+C01264-CARD2,C01264,Mastercard,Travel,False
+C01265-CARD1,C01265,Visa,Travel,True
+C01266-CARD1,C01266,Visa,Cash Back,True
+C01266-CARD2,C01266,Discover,Cash Back,False
+C01267-CARD1,C01267,Visa,Rewards,True
+C01267-CARD2,C01267,Visa,Travel,False
+C01267-CARD3,C01267,Visa,Standard,False
+C01268-CARD1,C01268,Visa,Standard,True
+C01268-CARD2,C01268,Visa,Standard,False
+C01268-CARD3,C01268,Discover,Standard,False
+C01269-CARD1,C01269,Mastercard,Standard,True
+C01269-CARD2,C01269,Mastercard,Cash Back,False
+C01270-CARD1,C01270,Visa,Standard,True
+C01270-CARD2,C01270,Mastercard,Travel,False
+C01271-CARD1,C01271,American Express,Standard,True
+C01271-CARD2,C01271,Visa,Standard,False
+C01272-CARD1,C01272,Visa,Travel,True
+C01272-CARD2,C01272,Mastercard,Standard,False
+C01273-CARD1,C01273,Visa,Travel,True
+C01273-CARD2,C01273,Visa,Standard,False
+C01274-CARD1,C01274,Visa,Cash Back,True
+C01275-CARD1,C01275,American Express,Standard,True
+C01276-CARD1,C01276,Mastercard,Rewards,True
+C01277-CARD1,C01277,American Express,Rewards,True
+C01278-CARD1,C01278,Mastercard,Travel,True
+C01278-CARD2,C01278,Visa,Cash Back,False
+C01279-CARD1,C01279,Visa,Standard,True
+C01280-CARD1,C01280,American Express,Cash Back,True
+C01280-CARD2,C01280,Discover,Travel,False
+C01281-CARD1,C01281,Mastercard,Cash Back,True
+C01282-CARD1,C01282,Discover,Rewards,True
+C01283-CARD1,C01283,Visa,Cash Back,True
+C01283-CARD2,C01283,Mastercard,Standard,False
+C01284-CARD1,C01284,Visa,Rewards,True
+C01284-CARD2,C01284,Mastercard,Travel,False
+C01285-CARD1,C01285,Discover,Standard,True
+C01286-CARD1,C01286,Visa,Rewards,True
+C01286-CARD2,C01286,Mastercard,Standard,False
+C01286-CARD3,C01286,Visa,Travel,False
+C01287-CARD1,C01287,Visa,Rewards,True
+C01288-CARD1,C01288,Visa,Standard,True
+C01288-CARD2,C01288,Mastercard,Standard,False
+C01289-CARD1,C01289,Discover,Standard,True
+C01290-CARD1,C01290,Visa,Travel,True
+C01290-CARD2,C01290,American Express,Cash Back,False
+C01291-CARD1,C01291,Mastercard,Cash Back,True
+C01292-CARD1,C01292,American Express,Cash Back,True
+C01293-CARD1,C01293,American Express,Rewards,True
+C01294-CARD1,C01294,American Express,Rewards,True
+C01295-CARD1,C01295,Discover,Standard,True
+C01295-CARD2,C01295,Mastercard,Rewards,False
+C01296-CARD1,C01296,Mastercard,Cash Back,True
+C01297-CARD1,C01297,Visa,Rewards,True
+C01297-CARD2,C01297,Visa,Standard,False
+C01298-CARD1,C01298,Visa,Travel,True
+C01298-CARD2,C01298,Mastercard,Standard,False
+C01298-CARD3,C01298,Mastercard,Cash Back,False
+C01299-CARD1,C01299,Discover,Standard,True
+C01300-CARD1,C01300,Discover,Standard,True
+C01301-CARD1,C01301,Visa,Standard,True
+C01301-CARD2,C01301,Visa,Travel,False
+C01302-CARD1,C01302,Mastercard,Cash Back,True
+C01302-CARD2,C01302,Visa,Rewards,False
+C01303-CARD1,C01303,Discover,Standard,True
+C01303-CARD2,C01303,Mastercard,Standard,False
+C01304-CARD1,C01304,Visa,Travel,True
+C01305-CARD1,C01305,Visa,Cash Back,True
+C01306-CARD1,C01306,Mastercard,Travel,True
+C01307-CARD1,C01307,Discover,Standard,True
+C01307-CARD2,C01307,Mastercard,Cash Back,False
+C01308-CARD1,C01308,Mastercard,Cash Back,True
+C01308-CARD2,C01308,Mastercard,Cash Back,False
+C01309-CARD1,C01309,Visa,Rewards,True
+C01310-CARD1,C01310,American Express,Cash Back,True
+C01310-CARD2,C01310,Mastercard,Travel,False
+C01311-CARD1,C01311,Visa,Standard,True
+C01311-CARD2,C01311,Mastercard,Standard,False
+C01312-CARD1,C01312,Discover,Cash Back,True
+C01313-CARD1,C01313,Discover,Standard,True
+C01313-CARD2,C01313,Mastercard,Standard,False
+C01313-CARD3,C01313,Mastercard,Travel,False
+C01313-CARD4,C01313,Discover,Rewards,False
+C01314-CARD1,C01314,Visa,Standard,True
+C01314-CARD2,C01314,Mastercard,Standard,False
+C01314-CARD3,C01314,Visa,Cash Back,False
+C01314-CARD4,C01314,Visa,Standard,False
+C01315-CARD1,C01315,Mastercard,Rewards,True
+C01315-CARD2,C01315,Mastercard,Standard,False
+C01316-CARD1,C01316,Discover,Rewards,True
+C01317-CARD1,C01317,Mastercard,Rewards,True
+C01317-CARD2,C01317,Mastercard,Standard,False
+C01318-CARD1,C01318,Mastercard,Rewards,True
+C01318-CARD2,C01318,Mastercard,Rewards,False
+C01318-CARD3,C01318,Mastercard,Rewards,False
+C01318-CARD4,C01318,Discover,Cash Back,False
+C01319-CARD1,C01319,Visa,Rewards,True
+C01320-CARD1,C01320,Visa,Standard,True
+C01320-CARD2,C01320,Mastercard,Travel,False
+C01320-CARD3,C01320,Visa,Cash Back,False
+C01321-CARD1,C01321,American Express,Rewards,True
+C01322-CARD1,C01322,Mastercard,Travel,True
+C01323-CARD1,C01323,American Express,Travel,True
+C01323-CARD2,C01323,Visa,Rewards,False
+C01324-CARD1,C01324,Mastercard,Cash Back,True
+C01324-CARD2,C01324,American Express,Rewards,False
+C01325-CARD1,C01325,Mastercard,Rewards,True
+C01325-CARD2,C01325,Mastercard,Travel,False
+C01326-CARD1,C01326,Visa,Travel,True
+C01326-CARD2,C01326,Mastercard,Cash Back,False
+C01327-CARD1,C01327,Mastercard,Standard,True
+C01328-CARD1,C01328,Mastercard,Rewards,True
+C01328-CARD2,C01328,Mastercard,Standard,False
+C01328-CARD3,C01328,Visa,Rewards,False
+C01329-CARD1,C01329,Mastercard,Rewards,True
+C01330-CARD1,C01330,Visa,Travel,True
+C01330-CARD2,C01330,Mastercard,Standard,False
+C01331-CARD1,C01331,Visa,Rewards,True
+C01331-CARD2,C01331,Mastercard,Cash Back,False
+C01332-CARD1,C01332,Visa,Standard,True
+C01332-CARD2,C01332,American Express,Rewards,False
+C01333-CARD1,C01333,American Express,Rewards,True
+C01333-CARD2,C01333,American Express,Rewards,False
+C01334-CARD1,C01334,Mastercard,Rewards,True
+C01335-CARD1,C01335,Visa,Rewards,True
+C01336-CARD1,C01336,American Express,Rewards,True
+C01337-CARD1,C01337,Visa,Cash Back,True
+C01337-CARD2,C01337,Mastercard,Rewards,False
+C01338-CARD1,C01338,Visa,Rewards,True
+C01338-CARD2,C01338,Visa,Cash Back,False
+C01338-CARD3,C01338,Mastercard,Rewards,False
+C01339-CARD1,C01339,Mastercard,Rewards,True
+C01340-CARD1,C01340,Mastercard,Rewards,True
+C01341-CARD1,C01341,Discover,Standard,True
+C01341-CARD2,C01341,Visa,Cash Back,False
+C01342-CARD1,C01342,Mastercard,Standard,True
+C01343-CARD1,C01343,Mastercard,Standard,True
+C01343-CARD2,C01343,Visa,Cash Back,False
+C01343-CARD3,C01343,Mastercard,Travel,False
+C01343-CARD4,C01343,Visa,Cash Back,False
+C01344-CARD1,C01344,Mastercard,Standard,True
+C01344-CARD2,C01344,Mastercard,Cash Back,False
+C01344-CARD3,C01344,Visa,Standard,False
+C01344-CARD4,C01344,Mastercard,Rewards,False
+C01345-CARD1,C01345,Mastercard,Rewards,True
+C01346-CARD1,C01346,Discover,Standard,True
+C01346-CARD2,C01346,Visa,Rewards,False
+C01346-CARD3,C01346,Visa,Cash Back,False
+C01347-CARD1,C01347,Mastercard,Cash Back,True
+C01347-CARD2,C01347,Mastercard,Cash Back,False
+C01347-CARD3,C01347,Visa,Cash Back,False
+C01348-CARD1,C01348,Visa,Travel,True
+C01349-CARD1,C01349,Visa,Rewards,True
+C01349-CARD2,C01349,Mastercard,Travel,False
+C01349-CARD3,C01349,Visa,Rewards,False
+C01350-CARD1,C01350,Visa,Standard,True
+C01351-CARD1,C01351,Visa,Rewards,True
+C01352-CARD1,C01352,Visa,Rewards,True
+C01352-CARD2,C01352,Mastercard,Rewards,False
+C01352-CARD3,C01352,American Express,Cash Back,False
+C01353-CARD1,C01353,Visa,Cash Back,True
+C01353-CARD2,C01353,Mastercard,Cash Back,False
+C01353-CARD3,C01353,American Express,Cash Back,False
+C01353-CARD4,C01353,Mastercard,Rewards,False
+C01354-CARD1,C01354,Discover,Standard,True
+C01355-CARD1,C01355,Visa,Cash Back,True
+C01356-CARD1,C01356,Discover,Standard,True
+C01356-CARD2,C01356,American Express,Standard,False
+C01357-CARD1,C01357,Visa,Standard,True
+C01357-CARD2,C01357,Mastercard,Standard,False
+C01358-CARD1,C01358,Visa,Rewards,True
+C01358-CARD2,C01358,Visa,Rewards,False
+C01359-CARD1,C01359,Visa,Standard,True
+C01360-CARD1,C01360,Mastercard,Travel,True
+C01361-CARD1,C01361,Visa,Rewards,True
+C01362-CARD1,C01362,Mastercard,Standard,True
+C01362-CARD2,C01362,Mastercard,Rewards,False
+C01362-CARD3,C01362,Mastercard,Standard,False
+C01363-CARD1,C01363,American Express,Travel,True
+C01364-CARD1,C01364,Visa,Travel,True
+C01364-CARD2,C01364,American Express,Cash Back,False
+C01364-CARD3,C01364,American Express,Rewards,False
+C01364-CARD4,C01364,American Express,Cash Back,False
+C01365-CARD1,C01365,Visa,Cash Back,True
+C01365-CARD2,C01365,Visa,Cash Back,False
+C01365-CARD3,C01365,Mastercard,Rewards,False
+C01366-CARD1,C01366,Discover,Standard,True
+C01366-CARD2,C01366,American Express,Cash Back,False
+C01367-CARD1,C01367,Visa,Rewards,True
+C01368-CARD1,C01368,American Express,Travel,True
+C01369-CARD1,C01369,American Express,Standard,True
+C01369-CARD2,C01369,American Express,Standard,False
+C01370-CARD1,C01370,Mastercard,Standard,True
+C01371-CARD1,C01371,American Express,Rewards,True
+C01372-CARD1,C01372,Visa,Standard,True
+C01372-CARD2,C01372,Visa,Standard,False
+C01373-CARD1,C01373,American Express,Standard,True
+C01373-CARD2,C01373,Mastercard,Standard,False
+C01374-CARD1,C01374,Visa,Travel,True
+C01374-CARD2,C01374,Visa,Standard,False
+C01375-CARD1,C01375,Visa,Standard,True
+C01376-CARD1,C01376,American Express,Travel,True
+C01376-CARD2,C01376,American Express,Standard,False
+C01377-CARD1,C01377,American Express,Rewards,True
+C01378-CARD1,C01378,Visa,Rewards,True
+C01378-CARD2,C01378,Visa,Standard,False
+C01379-CARD1,C01379,Visa,Cash Back,True
+C01379-CARD2,C01379,Mastercard,Travel,False
+C01380-CARD1,C01380,Mastercard,Cash Back,True
+C01381-CARD1,C01381,Visa,Standard,True
+C01382-CARD1,C01382,Discover,Rewards,True
+C01382-CARD2,C01382,American Express,Travel,False
+C01383-CARD1,C01383,Mastercard,Cash Back,True
+C01383-CARD2,C01383,Visa,Standard,False
+C01384-CARD1,C01384,Discover,Rewards,True
+C01384-CARD2,C01384,Visa,Standard,False
+C01384-CARD3,C01384,Mastercard,Standard,False
+C01385-CARD1,C01385,American Express,Standard,True
+C01386-CARD1,C01386,Mastercard,Rewards,True
+C01387-CARD1,C01387,Visa,Standard,True
+C01387-CARD2,C01387,Visa,Rewards,False
+C01388-CARD1,C01388,Mastercard,Cash Back,True
+C01389-CARD1,C01389,Visa,Rewards,True
+C01390-CARD1,C01390,Visa,Cash Back,True
+C01390-CARD2,C01390,Visa,Rewards,False
+C01390-CARD3,C01390,Mastercard,Standard,False
+C01391-CARD1,C01391,Visa,Standard,True
+C01392-CARD1,C01392,Visa,Standard,True
+C01392-CARD2,C01392,American Express,Travel,False
+C01393-CARD1,C01393,Mastercard,Rewards,True
+C01394-CARD1,C01394,Visa,Cash Back,True
+C01394-CARD2,C01394,Discover,Rewards,False
+C01394-CARD3,C01394,American Express,Cash Back,False
+C01394-CARD4,C01394,Discover,Rewards,False
+C01395-CARD1,C01395,American Express,Rewards,True
+C01396-CARD1,C01396,Mastercard,Rewards,True
+C01397-CARD1,C01397,Visa,Cash Back,True
+C01397-CARD2,C01397,Visa,Rewards,False
+C01398-CARD1,C01398,Visa,Standard,True
+C01399-CARD1,C01399,American Express,Cash Back,True
+C01400-CARD1,C01400,American Express,Rewards,True
+C01400-CARD2,C01400,Visa,Cash Back,False
+C01400-CARD3,C01400,Mastercard,Standard,False
+C01401-CARD1,C01401,Visa,Travel,True
+C01401-CARD2,C01401,Visa,Rewards,False
+C01401-CARD3,C01401,American Express,Cash Back,False
+C01402-CARD1,C01402,American Express,Rewards,True
+C01402-CARD2,C01402,Visa,Rewards,False
+C01403-CARD1,C01403,Mastercard,Rewards,True
+C01404-CARD1,C01404,Mastercard,Cash Back,True
+C01404-CARD2,C01404,Mastercard,Cash Back,False
+C01405-CARD1,C01405,Visa,Standard,True
+C01405-CARD2,C01405,American Express,Rewards,False
+C01406-CARD1,C01406,Mastercard,Rewards,True
+C01407-CARD1,C01407,American Express,Cash Back,True
+C01408-CARD1,C01408,Mastercard,Travel,True
+C01408-CARD2,C01408,Mastercard,Standard,False
+C01408-CARD3,C01408,Visa,Standard,False
+C01409-CARD1,C01409,Mastercard,Cash Back,True
+C01410-CARD1,C01410,Visa,Travel,True
+C01410-CARD2,C01410,Discover,Rewards,False
+C01411-CARD1,C01411,American Express,Cash Back,True
+C01412-CARD1,C01412,Mastercard,Cash Back,True
+C01412-CARD2,C01412,Visa,Standard,False
+C01413-CARD1,C01413,Visa,Rewards,True
+C01413-CARD2,C01413,American Express,Travel,False
+C01414-CARD1,C01414,Visa,Standard,True
+C01415-CARD1,C01415,Visa,Standard,True
+C01416-CARD1,C01416,Visa,Travel,True
+C01416-CARD2,C01416,Mastercard,Standard,False
+C01417-CARD1,C01417,American Express,Cash Back,True
+C01418-CARD1,C01418,American Express,Rewards,True
+C01418-CARD2,C01418,American Express,Rewards,False
+C01419-CARD1,C01419,Visa,Rewards,True
+C01419-CARD2,C01419,Visa,Rewards,False
+C01420-CARD1,C01420,American Express,Rewards,True
+C01420-CARD2,C01420,Mastercard,Cash Back,False
+C01421-CARD1,C01421,Mastercard,Cash Back,True
+C01422-CARD1,C01422,Mastercard,Cash Back,True
+C01422-CARD2,C01422,Mastercard,Standard,False
+C01423-CARD1,C01423,Visa,Rewards,True
+C01423-CARD2,C01423,Discover,Standard,False
+C01424-CARD1,C01424,Visa,Standard,True
+C01424-CARD2,C01424,Visa,Standard,False
+C01424-CARD3,C01424,Visa,Cash Back,False
+C01424-CARD4,C01424,Mastercard,Rewards,False
+C01425-CARD1,C01425,Visa,Rewards,True
+C01425-CARD2,C01425,Visa,Rewards,False
+C01425-CARD3,C01425,Mastercard,Travel,False
+C01426-CARD1,C01426,Mastercard,Standard,True
+C01427-CARD1,C01427,Visa,Standard,True
+C01428-CARD1,C01428,Visa,Standard,True
+C01429-CARD1,C01429,American Express,Rewards,True
+C01430-CARD1,C01430,Mastercard,Standard,True
+C01430-CARD2,C01430,Visa,Travel,False
+C01431-CARD1,C01431,Visa,Standard,True
+C01431-CARD2,C01431,Mastercard,Rewards,False
+C01432-CARD1,C01432,Mastercard,Rewards,True
+C01432-CARD2,C01432,Visa,Travel,False
+C01433-CARD1,C01433,Discover,Travel,True
+C01433-CARD2,C01433,Visa,Cash Back,False
+C01434-CARD1,C01434,Discover,Cash Back,True
+C01435-CARD1,C01435,American Express,Rewards,True
+C01435-CARD2,C01435,Visa,Standard,False
+C01436-CARD1,C01436,Mastercard,Standard,True
+C01437-CARD1,C01437,Mastercard,Standard,True
+C01437-CARD2,C01437,Visa,Rewards,False
+C01438-CARD1,C01438,Mastercard,Standard,True
+C01439-CARD1,C01439,Mastercard,Rewards,True
+C01439-CARD2,C01439,Mastercard,Cash Back,False
+C01440-CARD1,C01440,American Express,Rewards,True
+C01441-CARD1,C01441,Mastercard,Rewards,True
+C01442-CARD1,C01442,American Express,Rewards,True
+C01443-CARD1,C01443,Mastercard,Cash Back,True
+C01444-CARD1,C01444,Visa,Standard,True
+C01444-CARD2,C01444,Visa,Rewards,False
+C01445-CARD1,C01445,Visa,Standard,True
+C01445-CARD2,C01445,Mastercard,Travel,False
+C01446-CARD1,C01446,American Express,Standard,True
+C01446-CARD2,C01446,Visa,Rewards,False
+C01447-CARD1,C01447,Mastercard,Rewards,True
+C01448-CARD1,C01448,Mastercard,Rewards,True
+C01448-CARD2,C01448,Visa,Rewards,False
+C01449-CARD1,C01449,Mastercard,Cash Back,True
+C01449-CARD2,C01449,Visa,Rewards,False
+C01450-CARD1,C01450,Mastercard,Rewards,True
+C01451-CARD1,C01451,Visa,Standard,True
+C01452-CARD1,C01452,Mastercard,Standard,True
+C01453-CARD1,C01453,Visa,Cash Back,True
+C01454-CARD1,C01454,Mastercard,Standard,True
+C01455-CARD1,C01455,Visa,Cash Back,True
+C01455-CARD2,C01455,Visa,Standard,False
+C01456-CARD1,C01456,American Express,Rewards,True
+C01456-CARD2,C01456,Discover,Cash Back,False
+C01457-CARD1,C01457,Visa,Standard,True
+C01457-CARD2,C01457,Visa,Travel,False
+C01458-CARD1,C01458,Mastercard,Standard,True
+C01459-CARD1,C01459,Visa,Cash Back,True
+C01459-CARD2,C01459,Mastercard,Cash Back,False
+C01460-CARD1,C01460,American Express,Travel,True
+C01460-CARD2,C01460,Visa,Standard,False
+C01461-CARD1,C01461,Visa,Standard,True
+C01461-CARD2,C01461,Visa,Travel,False
+C01461-CARD3,C01461,Visa,Standard,False
+C01462-CARD1,C01462,American Express,Travel,True
+C01463-CARD1,C01463,Visa,Rewards,True
+C01463-CARD2,C01463,Mastercard,Standard,False
+C01464-CARD1,C01464,Visa,Standard,True
+C01464-CARD2,C01464,Mastercard,Rewards,False
+C01464-CARD3,C01464,Visa,Standard,False
+C01464-CARD4,C01464,Visa,Cash Back,False
+C01465-CARD1,C01465,Visa,Cash Back,True
+C01466-CARD1,C01466,Visa,Rewards,True
+C01467-CARD1,C01467,Mastercard,Travel,True
+C01467-CARD2,C01467,American Express,Rewards,False
+C01467-CARD3,C01467,Visa,Cash Back,False
+C01468-CARD1,C01468,Mastercard,Rewards,True
+C01469-CARD1,C01469,Visa,Rewards,True
+C01470-CARD1,C01470,Mastercard,Rewards,True
+C01470-CARD2,C01470,Visa,Cash Back,False
+C01471-CARD1,C01471,Visa,Rewards,True
+C01472-CARD1,C01472,Mastercard,Travel,True
+C01472-CARD2,C01472,American Express,Travel,False
+C01472-CARD3,C01472,Mastercard,Standard,False
+C01473-CARD1,C01473,Visa,Cash Back,True
+C01473-CARD2,C01473,Mastercard,Cash Back,False
+C01474-CARD1,C01474,American Express,Rewards,True
+C01475-CARD1,C01475,Discover,Rewards,True
+C01476-CARD1,C01476,Discover,Rewards,True
+C01476-CARD2,C01476,American Express,Standard,False
+C01476-CARD3,C01476,Visa,Standard,False
+C01476-CARD4,C01476,Visa,Travel,False
+C01477-CARD1,C01477,Visa,Standard,True
+C01478-CARD1,C01478,Visa,Rewards,True
+C01478-CARD2,C01478,Discover,Rewards,False
+C01479-CARD1,C01479,Visa,Travel,True
+C01479-CARD2,C01479,American Express,Rewards,False
+C01480-CARD1,C01480,Visa,Travel,True
+C01480-CARD2,C01480,Mastercard,Travel,False
+C01481-CARD1,C01481,Visa,Cash Back,True
+C01481-CARD2,C01481,Mastercard,Cash Back,False
+C01482-CARD1,C01482,Discover,Cash Back,True
+C01482-CARD2,C01482,Mastercard,Standard,False
+C01483-CARD1,C01483,Visa,Standard,True
+C01484-CARD1,C01484,Discover,Cash Back,True
+C01484-CARD2,C01484,Visa,Standard,False
+C01484-CARD3,C01484,Visa,Cash Back,False
+C01485-CARD1,C01485,Mastercard,Rewards,True
+C01486-CARD1,C01486,Visa,Standard,True
+C01486-CARD2,C01486,Visa,Standard,False
+C01487-CARD1,C01487,Visa,Rewards,True
+C01488-CARD1,C01488,Mastercard,Travel,True
+C01489-CARD1,C01489,Visa,Standard,True
+C01489-CARD2,C01489,Visa,Standard,False
+C01490-CARD1,C01490,Visa,Standard,True
+C01491-CARD1,C01491,Visa,Rewards,True
+C01491-CARD2,C01491,Visa,Rewards,False
+C01491-CARD3,C01491,Mastercard,Cash Back,False
+C01492-CARD1,C01492,Visa,Cash Back,True
+C01492-CARD2,C01492,Mastercard,Standard,False
+C01492-CARD3,C01492,Visa,Standard,False
+C01493-CARD1,C01493,Visa,Travel,True
+C01494-CARD1,C01494,American Express,Standard,True
+C01495-CARD1,C01495,American Express,Standard,True
+C01495-CARD2,C01495,Mastercard,Rewards,False
+C01496-CARD1,C01496,Mastercard,Cash Back,True
+C01496-CARD2,C01496,Visa,Standard,False
+C01496-CARD3,C01496,Mastercard,Rewards,False
+C01496-CARD4,C01496,Visa,Rewards,False
+C01497-CARD1,C01497,Visa,Cash Back,True
+C01498-CARD1,C01498,Mastercard,Cash Back,True
+C01499-CARD1,C01499,Visa,Rewards,True
+C01499-CARD2,C01499,Visa,Travel,False
+C01500-CARD1,C01500,Mastercard,Standard,True
+C01500-CARD2,C01500,Visa,Rewards,False
+C01500-CARD3,C01500,Visa,Standard,False
+C01501-CARD1,C01501,Discover,Standard,True
+C01502-CARD1,C01502,Mastercard,Travel,True
+C01502-CARD2,C01502,Mastercard,Rewards,False
+C01503-CARD1,C01503,Mastercard,Cash Back,True
+C01503-CARD2,C01503,American Express,Cash Back,False
+C01503-CARD3,C01503,Visa,Standard,False
+C01504-CARD1,C01504,Visa,Standard,True
+C01505-CARD1,C01505,American Express,Cash Back,True
+C01505-CARD2,C01505,Visa,Travel,False
+C01505-CARD3,C01505,Mastercard,Rewards,False
+C01506-CARD1,C01506,American Express,Rewards,True
+C01507-CARD1,C01507,American Express,Travel,True
+C01507-CARD2,C01507,Visa,Travel,False
+C01508-CARD1,C01508,Visa,Travel,True
+C01508-CARD2,C01508,Mastercard,Standard,False
+C01509-CARD1,C01509,Discover,Standard,True
+C01510-CARD1,C01510,Discover,Standard,True
+C01510-CARD2,C01510,Mastercard,Standard,False
+C01511-CARD1,C01511,Mastercard,Travel,True
+C01512-CARD1,C01512,Visa,Standard,True
+C01512-CARD2,C01512,Visa,Cash Back,False
+C01513-CARD1,C01513,Visa,Standard,True
+C01513-CARD2,C01513,Visa,Standard,False
+C01513-CARD3,C01513,American Express,Standard,False
+C01513-CARD4,C01513,Discover,Rewards,False
+C01514-CARD1,C01514,Visa,Cash Back,True
+C01514-CARD2,C01514,American Express,Cash Back,False
+C01514-CARD3,C01514,Visa,Standard,False
+C01515-CARD1,C01515,Mastercard,Standard,True
+C01515-CARD2,C01515,Mastercard,Standard,False
+C01515-CARD3,C01515,Discover,Standard,False
+C01516-CARD1,C01516,Mastercard,Standard,True
+C01516-CARD2,C01516,Visa,Cash Back,False
+C01517-CARD1,C01517,Mastercard,Rewards,True
+C01518-CARD1,C01518,Visa,Cash Back,True
+C01519-CARD1,C01519,Mastercard,Standard,True
+C01520-CARD1,C01520,Visa,Travel,True
+C01520-CARD2,C01520,Mastercard,Rewards,False
+C01521-CARD1,C01521,Visa,Standard,True
+C01521-CARD2,C01521,Mastercard,Standard,False
+C01521-CARD3,C01521,American Express,Cash Back,False
+C01522-CARD1,C01522,Visa,Rewards,True
+C01522-CARD2,C01522,Visa,Rewards,False
+C01523-CARD1,C01523,Visa,Cash Back,True
+C01524-CARD1,C01524,Visa,Rewards,True
+C01525-CARD1,C01525,American Express,Standard,True
+C01525-CARD2,C01525,Mastercard,Cash Back,False
+C01525-CARD3,C01525,Mastercard,Standard,False
+C01526-CARD1,C01526,Visa,Rewards,True
+C01526-CARD2,C01526,Visa,Rewards,False
+C01527-CARD1,C01527,Mastercard,Standard,True
+C01528-CARD1,C01528,Mastercard,Rewards,True
+C01529-CARD1,C01529,Visa,Standard,True
+C01530-CARD1,C01530,Mastercard,Cash Back,True
+C01531-CARD1,C01531,Visa,Rewards,True
+C01532-CARD1,C01532,Visa,Cash Back,True
+C01533-CARD1,C01533,Mastercard,Standard,True
+C01533-CARD2,C01533,Mastercard,Cash Back,False
+C01534-CARD1,C01534,Discover,Cash Back,True
+C01534-CARD2,C01534,Visa,Cash Back,False
+C01535-CARD1,C01535,Mastercard,Standard,True
+C01535-CARD2,C01535,American Express,Standard,False
+C01536-CARD1,C01536,Mastercard,Rewards,True
+C01537-CARD1,C01537,Discover,Standard,True
+C01538-CARD1,C01538,American Express,Rewards,True
+C01538-CARD2,C01538,Mastercard,Travel,False
+C01539-CARD1,C01539,Mastercard,Cash Back,True
+C01540-CARD1,C01540,Visa,Rewards,True
+C01541-CARD1,C01541,Mastercard,Standard,True
+C01542-CARD1,C01542,American Express,Travel,True
+C01542-CARD2,C01542,Mastercard,Cash Back,False
+C01542-CARD3,C01542,Mastercard,Standard,False
+C01543-CARD1,C01543,Visa,Standard,True
+C01544-CARD1,C01544,American Express,Standard,True
+C01544-CARD2,C01544,Discover,Cash Back,False
+C01544-CARD3,C01544,Mastercard,Standard,False
+C01545-CARD1,C01545,Mastercard,Standard,True
+C01546-CARD1,C01546,Visa,Cash Back,True
+C01546-CARD2,C01546,American Express,Cash Back,False
+C01547-CARD1,C01547,Visa,Cash Back,True
+C01548-CARD1,C01548,American Express,Travel,True
+C01548-CARD2,C01548,Visa,Travel,False
+C01549-CARD1,C01549,Discover,Cash Back,True
+C01549-CARD2,C01549,Visa,Standard,False
+C01549-CARD3,C01549,Discover,Rewards,False
+C01549-CARD4,C01549,Visa,Rewards,False
+C01550-CARD1,C01550,Visa,Rewards,True
+C01550-CARD2,C01550,Mastercard,Rewards,False
+C01550-CARD3,C01550,Visa,Cash Back,False
+C01550-CARD4,C01550,Mastercard,Cash Back,False
+C01551-CARD1,C01551,American Express,Travel,True
+C01552-CARD1,C01552,Discover,Travel,True
+C01552-CARD2,C01552,American Express,Rewards,False
+C01553-CARD1,C01553,Mastercard,Rewards,True
+C01553-CARD2,C01553,Mastercard,Standard,False
+C01553-CARD3,C01553,Mastercard,Standard,False
+C01554-CARD1,C01554,Visa,Rewards,True
+C01555-CARD1,C01555,Visa,Standard,True
+C01556-CARD1,C01556,Mastercard,Cash Back,True
+C01556-CARD2,C01556,Mastercard,Standard,False
+C01556-CARD3,C01556,Visa,Rewards,False
+C01557-CARD1,C01557,American Express,Travel,True
+C01557-CARD2,C01557,Visa,Rewards,False
+C01558-CARD1,C01558,Discover,Travel,True
+C01559-CARD1,C01559,Discover,Cash Back,True
+C01560-CARD1,C01560,Mastercard,Travel,True
+C01561-CARD1,C01561,Mastercard,Cash Back,True
+C01562-CARD1,C01562,Visa,Cash Back,True
+C01563-CARD1,C01563,Visa,Cash Back,True
+C01563-CARD2,C01563,Visa,Standard,False
+C01563-CARD3,C01563,American Express,Standard,False
+C01564-CARD1,C01564,Visa,Standard,True
+C01564-CARD2,C01564,American Express,Standard,False
+C01564-CARD3,C01564,Discover,Standard,False
+C01565-CARD1,C01565,Visa,Standard,True
+C01566-CARD1,C01566,Visa,Standard,True
+C01566-CARD2,C01566,Visa,Rewards,False
+C01567-CARD1,C01567,Mastercard,Cash Back,True
+C01567-CARD2,C01567,Mastercard,Cash Back,False
+C01568-CARD1,C01568,Mastercard,Rewards,True
+C01568-CARD2,C01568,Mastercard,Cash Back,False
+C01568-CARD3,C01568,Visa,Rewards,False
+C01569-CARD1,C01569,Visa,Standard,True
+C01570-CARD1,C01570,Mastercard,Standard,True
+C01570-CARD2,C01570,Visa,Rewards,False
+C01570-CARD3,C01570,Visa,Standard,False
+C01570-CARD4,C01570,Visa,Rewards,False
+C01571-CARD1,C01571,Visa,Rewards,True
+C01571-CARD2,C01571,Visa,Standard,False
+C01571-CARD3,C01571,Visa,Standard,False
+C01572-CARD1,C01572,Mastercard,Standard,True
+C01572-CARD2,C01572,Visa,Standard,False
+C01572-CARD3,C01572,Mastercard,Cash Back,False
+C01573-CARD1,C01573,Visa,Standard,True
+C01573-CARD2,C01573,Visa,Cash Back,False
+C01573-CARD3,C01573,Mastercard,Standard,False
+C01574-CARD1,C01574,American Express,Rewards,True
+C01575-CARD1,C01575,Mastercard,Rewards,True
+C01576-CARD1,C01576,Mastercard,Standard,True
+C01576-CARD2,C01576,Mastercard,Travel,False
+C01577-CARD1,C01577,Visa,Cash Back,True
+C01577-CARD2,C01577,Discover,Standard,False
+C01577-CARD3,C01577,Mastercard,Rewards,False
+C01578-CARD1,C01578,American Express,Standard,True
+C01579-CARD1,C01579,American Express,Cash Back,True
+C01579-CARD2,C01579,Mastercard,Cash Back,False
+C01579-CARD3,C01579,Visa,Travel,False
+C01580-CARD1,C01580,Visa,Cash Back,True
+C01581-CARD1,C01581,Visa,Standard,True
+C01581-CARD2,C01581,Visa,Rewards,False
+C01582-CARD1,C01582,American Express,Standard,True
+C01582-CARD2,C01582,American Express,Cash Back,False
+C01583-CARD1,C01583,Visa,Rewards,True
+C01584-CARD1,C01584,Mastercard,Travel,True
+C01585-CARD1,C01585,Visa,Travel,True
+C01586-CARD1,C01586,Mastercard,Travel,True
+C01586-CARD2,C01586,Visa,Standard,False
+C01586-CARD3,C01586,Visa,Cash Back,False
+C01587-CARD1,C01587,Mastercard,Travel,True
+C01587-CARD2,C01587,Visa,Rewards,False
+C01587-CARD3,C01587,Visa,Standard,False
+C01588-CARD1,C01588,Mastercard,Cash Back,True
+C01589-CARD1,C01589,American Express,Cash Back,True
+C01589-CARD2,C01589,Visa,Cash Back,False
+C01589-CARD3,C01589,Visa,Cash Back,False
+C01589-CARD4,C01589,Discover,Standard,False
+C01590-CARD1,C01590,Visa,Cash Back,True
+C01591-CARD1,C01591,Visa,Cash Back,True
+C01591-CARD2,C01591,Discover,Standard,False
+C01591-CARD3,C01591,Mastercard,Rewards,False
+C01592-CARD1,C01592,Visa,Cash Back,True
+C01592-CARD2,C01592,Mastercard,Cash Back,False
+C01593-CARD1,C01593,Mastercard,Rewards,True
+C01593-CARD2,C01593,American Express,Travel,False
+C01593-CARD3,C01593,Visa,Standard,False
+C01594-CARD1,C01594,Visa,Travel,True
+C01594-CARD2,C01594,Visa,Standard,False
+C01595-CARD1,C01595,Visa,Standard,True
+C01595-CARD2,C01595,Visa,Standard,False
+C01595-CARD3,C01595,Mastercard,Standard,False
+C01596-CARD1,C01596,American Express,Travel,True
+C01596-CARD2,C01596,Mastercard,Cash Back,False
+C01596-CARD3,C01596,American Express,Cash Back,False
+C01596-CARD4,C01596,American Express,Standard,False
+C01597-CARD1,C01597,Mastercard,Standard,True
+C01598-CARD1,C01598,Visa,Rewards,True
+C01599-CARD1,C01599,Visa,Standard,True
+C01600-CARD1,C01600,Visa,Standard,True
+C01601-CARD1,C01601,Mastercard,Cash Back,True
+C01601-CARD2,C01601,Mastercard,Rewards,False
+C01602-CARD1,C01602,Visa,Cash Back,True
+C01602-CARD2,C01602,Mastercard,Rewards,False
+C01602-CARD3,C01602,Visa,Standard,False
+C01603-CARD1,C01603,Mastercard,Cash Back,True
+C01603-CARD2,C01603,Visa,Rewards,False
+C01603-CARD3,C01603,American Express,Rewards,False
+C01604-CARD1,C01604,Mastercard,Travel,True
+C01604-CARD2,C01604,Visa,Rewards,False
+C01605-CARD1,C01605,American Express,Standard,True
+C01606-CARD1,C01606,Mastercard,Standard,True
+C01606-CARD2,C01606,Visa,Rewards,False
+C01607-CARD1,C01607,Visa,Standard,True
+C01607-CARD2,C01607,Visa,Rewards,False
+C01607-CARD3,C01607,Mastercard,Standard,False
+C01608-CARD1,C01608,Mastercard,Standard,True
+C01609-CARD1,C01609,Mastercard,Travel,True
+C01609-CARD2,C01609,Mastercard,Cash Back,False
+C01610-CARD1,C01610,Visa,Cash Back,True
+C01610-CARD2,C01610,Visa,Cash Back,False
+C01611-CARD1,C01611,Discover,Cash Back,True
+C01611-CARD2,C01611,Visa,Rewards,False
+C01611-CARD3,C01611,Mastercard,Cash Back,False
+C01611-CARD4,C01611,Visa,Standard,False
+C01612-CARD1,C01612,Visa,Rewards,True
+C01613-CARD1,C01613,Visa,Rewards,True
+C01613-CARD2,C01613,Visa,Standard,False
+C01614-CARD1,C01614,Discover,Standard,True
+C01614-CARD2,C01614,Visa,Rewards,False
+C01615-CARD1,C01615,American Express,Cash Back,True
+C01616-CARD1,C01616,Mastercard,Cash Back,True
+C01617-CARD1,C01617,American Express,Standard,True
+C01618-CARD1,C01618,Mastercard,Cash Back,True
+C01618-CARD2,C01618,Mastercard,Standard,False
+C01618-CARD3,C01618,Visa,Travel,False
+C01618-CARD4,C01618,American Express,Standard,False
+C01619-CARD1,C01619,Discover,Standard,True
+C01620-CARD1,C01620,Visa,Cash Back,True
+C01620-CARD2,C01620,Visa,Standard,False
+C01620-CARD3,C01620,Mastercard,Rewards,False
+C01621-CARD1,C01621,Visa,Standard,True
+C01622-CARD1,C01622,Mastercard,Rewards,True
+C01622-CARD2,C01622,Mastercard,Rewards,False
+C01622-CARD3,C01622,Mastercard,Standard,False
+C01623-CARD1,C01623,Visa,Travel,True
+C01623-CARD2,C01623,American Express,Rewards,False
+C01624-CARD1,C01624,Visa,Standard,True
+C01625-CARD1,C01625,Visa,Standard,True
+C01625-CARD2,C01625,Visa,Rewards,False
+C01625-CARD3,C01625,Mastercard,Travel,False
+C01625-CARD4,C01625,Mastercard,Cash Back,False
+C01626-CARD1,C01626,Mastercard,Standard,True
+C01626-CARD2,C01626,Mastercard,Cash Back,False
+C01627-CARD1,C01627,Mastercard,Cash Back,True
+C01628-CARD1,C01628,Mastercard,Rewards,True
+C01629-CARD1,C01629,American Express,Travel,True
+C01629-CARD2,C01629,American Express,Cash Back,False
+C01629-CARD3,C01629,Mastercard,Standard,False
+C01630-CARD1,C01630,Mastercard,Rewards,True
+C01630-CARD2,C01630,Visa,Rewards,False
+C01630-CARD3,C01630,Mastercard,Standard,False
+C01631-CARD1,C01631,American Express,Cash Back,True
+C01631-CARD2,C01631,Visa,Rewards,False
+C01632-CARD1,C01632,Visa,Cash Back,True
+C01632-CARD2,C01632,Visa,Rewards,False
+C01633-CARD1,C01633,Mastercard,Cash Back,True
+C01633-CARD2,C01633,Mastercard,Cash Back,False
+C01634-CARD1,C01634,Visa,Cash Back,True
+C01634-CARD2,C01634,Mastercard,Standard,False
+C01634-CARD3,C01634,American Express,Rewards,False
+C01635-CARD1,C01635,American Express,Rewards,True
+C01636-CARD1,C01636,American Express,Travel,True
+C01636-CARD2,C01636,Mastercard,Cash Back,False
+C01637-CARD1,C01637,American Express,Standard,True
+C01637-CARD2,C01637,Visa,Rewards,False
+C01637-CARD3,C01637,American Express,Rewards,False
+C01638-CARD1,C01638,Visa,Cash Back,True
+C01638-CARD2,C01638,Visa,Rewards,False
+C01638-CARD3,C01638,Visa,Travel,False
+C01639-CARD1,C01639,American Express,Rewards,True
+C01639-CARD2,C01639,Mastercard,Rewards,False
+C01640-CARD1,C01640,Mastercard,Travel,True
+C01641-CARD1,C01641,American Express,Standard,True
+C01641-CARD2,C01641,Mastercard,Travel,False
+C01642-CARD1,C01642,Mastercard,Standard,True
+C01642-CARD2,C01642,American Express,Cash Back,False
+C01643-CARD1,C01643,Visa,Standard,True
+C01643-CARD2,C01643,American Express,Standard,False
+C01644-CARD1,C01644,Visa,Standard,True
+C01644-CARD2,C01644,Visa,Standard,False
+C01645-CARD1,C01645,Visa,Travel,True
+C01646-CARD1,C01646,Discover,Standard,True
+C01646-CARD2,C01646,Visa,Standard,False
+C01647-CARD1,C01647,Mastercard,Cash Back,True
+C01648-CARD1,C01648,Visa,Rewards,True
+C01649-CARD1,C01649,Visa,Standard,True
+C01650-CARD1,C01650,Visa,Standard,True
+C01650-CARD2,C01650,Mastercard,Rewards,False
+C01651-CARD1,C01651,Mastercard,Rewards,True
+C01652-CARD1,C01652,Visa,Standard,True
+C01652-CARD2,C01652,Visa,Standard,False
+C01652-CARD3,C01652,Visa,Cash Back,False
+C01653-CARD1,C01653,Visa,Travel,True
+C01653-CARD2,C01653,Visa,Rewards,False
+C01654-CARD1,C01654,Visa,Rewards,True
+C01654-CARD2,C01654,Visa,Rewards,False
+C01655-CARD1,C01655,Mastercard,Standard,True
+C01655-CARD2,C01655,Discover,Cash Back,False
+C01655-CARD3,C01655,Visa,Travel,False
+C01655-CARD4,C01655,Mastercard,Rewards,False
+C01656-CARD1,C01656,Visa,Rewards,True
+C01656-CARD2,C01656,Mastercard,Cash Back,False
+C01656-CARD3,C01656,Visa,Cash Back,False
+C01657-CARD1,C01657,American Express,Cash Back,True
+C01658-CARD1,C01658,Visa,Standard,True
+C01659-CARD1,C01659,Discover,Travel,True
+C01660-CARD1,C01660,Discover,Standard,True
+C01661-CARD1,C01661,Mastercard,Travel,True
+C01662-CARD1,C01662,Mastercard,Cash Back,True
+C01662-CARD2,C01662,Mastercard,Rewards,False
+C01663-CARD1,C01663,Visa,Rewards,True
+C01663-CARD2,C01663,Mastercard,Rewards,False
+C01664-CARD1,C01664,Visa,Rewards,True
+C01664-CARD2,C01664,Discover,Standard,False
+C01665-CARD1,C01665,Mastercard,Cash Back,True
+C01665-CARD2,C01665,American Express,Standard,False
+C01665-CARD3,C01665,Visa,Travel,False
+C01666-CARD1,C01666,Mastercard,Rewards,True
+C01666-CARD2,C01666,American Express,Travel,False
+C01667-CARD1,C01667,Mastercard,Travel,True
+C01668-CARD1,C01668,Visa,Rewards,True
+C01669-CARD1,C01669,Visa,Cash Back,True
+C01669-CARD2,C01669,Visa,Travel,False
+C01669-CARD3,C01669,Discover,Standard,False
+C01670-CARD1,C01670,Visa,Cash Back,True
+C01670-CARD2,C01670,Visa,Standard,False
+C01671-CARD1,C01671,Mastercard,Travel,True
+C01672-CARD1,C01672,Visa,Travel,True
+C01673-CARD1,C01673,Visa,Standard,True
+C01673-CARD2,C01673,Discover,Standard,False
+C01673-CARD3,C01673,American Express,Rewards,False
+C01674-CARD1,C01674,Mastercard,Travel,True
+C01675-CARD1,C01675,Visa,Rewards,True
+C01676-CARD1,C01676,Visa,Travel,True
+C01677-CARD1,C01677,Visa,Standard,True
+C01677-CARD2,C01677,American Express,Cash Back,False
+C01678-CARD1,C01678,Visa,Cash Back,True
+C01678-CARD2,C01678,Discover,Travel,False
+C01679-CARD1,C01679,Mastercard,Travel,True
+C01679-CARD2,C01679,Visa,Rewards,False
+C01680-CARD1,C01680,Visa,Rewards,True
+C01680-CARD2,C01680,Mastercard,Rewards,False
+C01680-CARD3,C01680,Visa,Rewards,False
+C01680-CARD4,C01680,Visa,Cash Back,False
+C01681-CARD1,C01681,American Express,Standard,True
+C01682-CARD1,C01682,Mastercard,Standard,True
+C01682-CARD2,C01682,American Express,Standard,False
+C01683-CARD1,C01683,Visa,Travel,True
+C01683-CARD2,C01683,Visa,Travel,False
+C01683-CARD3,C01683,Mastercard,Standard,False
+C01683-CARD4,C01683,Discover,Travel,False
+C01684-CARD1,C01684,Mastercard,Cash Back,True
+C01685-CARD1,C01685,Mastercard,Travel,True
+C01686-CARD1,C01686,Mastercard,Standard,True
+C01686-CARD2,C01686,Mastercard,Rewards,False
+C01687-CARD1,C01687,Visa,Rewards,True
+C01688-CARD1,C01688,Discover,Rewards,True
+C01689-CARD1,C01689,Visa,Rewards,True
+C01690-CARD1,C01690,American Express,Cash Back,True
+C01691-CARD1,C01691,Discover,Standard,True
+C01691-CARD2,C01691,Visa,Cash Back,False
+C01691-CARD3,C01691,American Express,Rewards,False
+C01692-CARD1,C01692,Discover,Standard,True
+C01692-CARD2,C01692,Mastercard,Rewards,False
+C01692-CARD3,C01692,Visa,Cash Back,False
+C01693-CARD1,C01693,Visa,Standard,True
+C01694-CARD1,C01694,Visa,Standard,True
+C01694-CARD2,C01694,Visa,Cash Back,False
+C01695-CARD1,C01695,American Express,Rewards,True
+C01696-CARD1,C01696,Mastercard,Standard,True
+C01696-CARD2,C01696,Mastercard,Standard,False
+C01696-CARD3,C01696,Visa,Standard,False
+C01696-CARD4,C01696,Mastercard,Rewards,False
+C01697-CARD1,C01697,Mastercard,Cash Back,True
+C01697-CARD2,C01697,American Express,Standard,False
+C01697-CARD3,C01697,American Express,Cash Back,False
+C01698-CARD1,C01698,Visa,Cash Back,True
+C01699-CARD1,C01699,Mastercard,Cash Back,True
+C01700-CARD1,C01700,Mastercard,Cash Back,True
+C01700-CARD2,C01700,Visa,Rewards,False
+C01701-CARD1,C01701,Visa,Standard,True
+C01701-CARD2,C01701,American Express,Rewards,False
+C01701-CARD3,C01701,Visa,Rewards,False
+C01702-CARD1,C01702,Mastercard,Rewards,True
+C01702-CARD2,C01702,Visa,Standard,False
+C01702-CARD3,C01702,American Express,Rewards,False
+C01703-CARD1,C01703,Visa,Cash Back,True
+C01703-CARD2,C01703,Mastercard,Rewards,False
+C01704-CARD1,C01704,Visa,Rewards,True
+C01705-CARD1,C01705,Mastercard,Standard,True
+C01706-CARD1,C01706,Visa,Cash Back,True
+C01707-CARD1,C01707,Visa,Travel,True
+C01707-CARD2,C01707,Mastercard,Rewards,False
+C01707-CARD3,C01707,Mastercard,Travel,False
+C01708-CARD1,C01708,American Express,Rewards,True
+C01708-CARD2,C01708,Visa,Cash Back,False
+C01708-CARD3,C01708,Mastercard,Standard,False
+C01708-CARD4,C01708,Visa,Rewards,False
+C01709-CARD1,C01709,Visa,Rewards,True
+C01710-CARD1,C01710,Mastercard,Rewards,True
+C01710-CARD2,C01710,Mastercard,Travel,False
+C01710-CARD3,C01710,Mastercard,Rewards,False
+C01711-CARD1,C01711,Mastercard,Cash Back,True
+C01711-CARD2,C01711,American Express,Rewards,False
+C01711-CARD3,C01711,Visa,Cash Back,False
+C01712-CARD1,C01712,Visa,Cash Back,True
+C01713-CARD1,C01713,Discover,Travel,True
+C01713-CARD2,C01713,Visa,Standard,False
+C01714-CARD1,C01714,Mastercard,Travel,True
+C01715-CARD1,C01715,Mastercard,Standard,True
+C01716-CARD1,C01716,Visa,Travel,True
+C01716-CARD2,C01716,Visa,Cash Back,False
+C01716-CARD3,C01716,American Express,Standard,False
+C01717-CARD1,C01717,American Express,Rewards,True
+C01718-CARD1,C01718,Mastercard,Travel,True
+C01718-CARD2,C01718,Visa,Rewards,False
+C01719-CARD1,C01719,Mastercard,Travel,True
+C01720-CARD1,C01720,Mastercard,Standard,True
+C01720-CARD2,C01720,Visa,Standard,False
+C01720-CARD3,C01720,Visa,Cash Back,False
+C01721-CARD1,C01721,Visa,Cash Back,True
+C01722-CARD1,C01722,American Express,Rewards,True
+C01722-CARD2,C01722,Mastercard,Standard,False
+C01722-CARD3,C01722,Mastercard,Cash Back,False
+C01722-CARD4,C01722,Mastercard,Cash Back,False
+C01723-CARD1,C01723,Mastercard,Travel,True
+C01723-CARD2,C01723,American Express,Travel,False
+C01724-CARD1,C01724,Discover,Rewards,True
+C01724-CARD2,C01724,American Express,Standard,False
+C01725-CARD1,C01725,Visa,Cash Back,True
+C01725-CARD2,C01725,Visa,Rewards,False
+C01726-CARD1,C01726,Visa,Rewards,True
+C01727-CARD1,C01727,Visa,Travel,True
+C01727-CARD2,C01727,American Express,Rewards,False
+C01727-CARD3,C01727,Visa,Standard,False
+C01728-CARD1,C01728,Mastercard,Rewards,True
+C01728-CARD2,C01728,Mastercard,Rewards,False
+C01729-CARD1,C01729,American Express,Cash Back,True
+C01730-CARD1,C01730,American Express,Rewards,True
+C01731-CARD1,C01731,Mastercard,Cash Back,True
+C01732-CARD1,C01732,American Express,Travel,True
+C01732-CARD2,C01732,Visa,Cash Back,False
+C01733-CARD1,C01733,American Express,Cash Back,True
+C01734-CARD1,C01734,Mastercard,Cash Back,True
+C01734-CARD2,C01734,American Express,Cash Back,False
+C01735-CARD1,C01735,Visa,Cash Back,True
+C01736-CARD1,C01736,Mastercard,Standard,True
+C01737-CARD1,C01737,Mastercard,Rewards,True
+C01737-CARD2,C01737,Mastercard,Standard,False
+C01738-CARD1,C01738,Mastercard,Rewards,True
+C01738-CARD2,C01738,Visa,Travel,False
+C01739-CARD1,C01739,Mastercard,Cash Back,True
+C01739-CARD2,C01739,Mastercard,Cash Back,False
+C01740-CARD1,C01740,Mastercard,Cash Back,True
+C01741-CARD1,C01741,American Express,Travel,True
+C01742-CARD1,C01742,Visa,Cash Back,True
+C01743-CARD1,C01743,Visa,Cash Back,True
+C01743-CARD2,C01743,Mastercard,Standard,False
+C01744-CARD1,C01744,Visa,Rewards,True
+C01745-CARD1,C01745,American Express,Standard,True
+C01745-CARD2,C01745,Discover,Standard,False
+C01746-CARD1,C01746,Discover,Standard,True
+C01747-CARD1,C01747,Visa,Rewards,True
+C01747-CARD2,C01747,Visa,Cash Back,False
+C01747-CARD3,C01747,Visa,Cash Back,False
+C01748-CARD1,C01748,Mastercard,Travel,True
+C01748-CARD2,C01748,Discover,Standard,False
+C01748-CARD3,C01748,Visa,Cash Back,False
+C01748-CARD4,C01748,Discover,Rewards,False
+C01749-CARD1,C01749,Visa,Rewards,True
+C01749-CARD2,C01749,Mastercard,Rewards,False
+C01750-CARD1,C01750,Discover,Standard,True
+C01750-CARD2,C01750,Discover,Cash Back,False
+C01751-CARD1,C01751,Mastercard,Travel,True
+C01751-CARD2,C01751,Visa,Rewards,False
+C01752-CARD1,C01752,American Express,Standard,True
+C01752-CARD2,C01752,Visa,Rewards,False
+C01752-CARD3,C01752,Discover,Standard,False
+C01753-CARD1,C01753,Visa,Standard,True
+C01753-CARD2,C01753,Mastercard,Standard,False
+C01754-CARD1,C01754,Visa,Travel,True
+C01755-CARD1,C01755,Visa,Cash Back,True
+C01756-CARD1,C01756,Mastercard,Cash Back,True
+C01756-CARD2,C01756,Mastercard,Rewards,False
+C01757-CARD1,C01757,Visa,Standard,True
+C01757-CARD2,C01757,Discover,Rewards,False
+C01758-CARD1,C01758,Visa,Travel,True
+C01759-CARD1,C01759,Discover,Standard,True
+C01759-CARD2,C01759,Visa,Cash Back,False
+C01760-CARD1,C01760,Visa,Travel,True
+C01761-CARD1,C01761,American Express,Standard,True
+C01761-CARD2,C01761,Mastercard,Standard,False
+C01761-CARD3,C01761,Discover,Standard,False
+C01762-CARD1,C01762,Visa,Standard,True
+C01763-CARD1,C01763,Mastercard,Rewards,True
+C01763-CARD2,C01763,Mastercard,Cash Back,False
+C01764-CARD1,C01764,Mastercard,Standard,True
+C01765-CARD1,C01765,American Express,Standard,True
+C01765-CARD2,C01765,Visa,Travel,False
+C01765-CARD3,C01765,Discover,Rewards,False
+C01766-CARD1,C01766,Visa,Cash Back,True
+C01766-CARD2,C01766,Mastercard,Travel,False
+C01766-CARD3,C01766,Visa,Travel,False
+C01767-CARD1,C01767,Mastercard,Cash Back,True
+C01768-CARD1,C01768,Visa,Cash Back,True
+C01769-CARD1,C01769,Visa,Standard,True
+C01769-CARD2,C01769,Discover,Rewards,False
+C01770-CARD1,C01770,American Express,Standard,True
+C01771-CARD1,C01771,Visa,Travel,True
+C01771-CARD2,C01771,American Express,Standard,False
+C01771-CARD3,C01771,Mastercard,Cash Back,False
+C01772-CARD1,C01772,American Express,Travel,True
+C01772-CARD2,C01772,American Express,Cash Back,False
+C01773-CARD1,C01773,Mastercard,Standard,True
+C01773-CARD2,C01773,American Express,Rewards,False
+C01774-CARD1,C01774,Visa,Standard,True
+C01775-CARD1,C01775,Visa,Standard,True
+C01776-CARD1,C01776,Visa,Rewards,True
+C01777-CARD1,C01777,Mastercard,Standard,True
+C01777-CARD2,C01777,Visa,Standard,False
+C01777-CARD3,C01777,Mastercard,Standard,False
+C01778-CARD1,C01778,Visa,Rewards,True
+C01779-CARD1,C01779,Mastercard,Rewards,True
+C01779-CARD2,C01779,Visa,Rewards,False
+C01780-CARD1,C01780,Visa,Cash Back,True
+C01780-CARD2,C01780,Visa,Rewards,False
+C01780-CARD3,C01780,Visa,Rewards,False
+C01781-CARD1,C01781,American Express,Standard,True
+C01782-CARD1,C01782,Mastercard,Cash Back,True
+C01783-CARD1,C01783,Visa,Cash Back,True
+C01784-CARD1,C01784,Discover,Rewards,True
+C01784-CARD2,C01784,Visa,Cash Back,False
+C01785-CARD1,C01785,American Express,Cash Back,True
+C01786-CARD1,C01786,Visa,Standard,True
+C01787-CARD1,C01787,Visa,Cash Back,True
+C01788-CARD1,C01788,Visa,Rewards,True
+C01789-CARD1,C01789,Discover,Rewards,True
+C01790-CARD1,C01790,Mastercard,Cash Back,True
+C01791-CARD1,C01791,Visa,Travel,True
+C01791-CARD2,C01791,Visa,Rewards,False
+C01791-CARD3,C01791,Mastercard,Rewards,False
+C01791-CARD4,C01791,Visa,Cash Back,False
+C01792-CARD1,C01792,Visa,Standard,True
+C01792-CARD2,C01792,Visa,Standard,False
+C01792-CARD3,C01792,Discover,Travel,False
+C01793-CARD1,C01793,Mastercard,Travel,True
+C01794-CARD1,C01794,Visa,Standard,True
+C01794-CARD2,C01794,American Express,Rewards,False
+C01795-CARD1,C01795,Visa,Rewards,True
+C01795-CARD2,C01795,American Express,Cash Back,False
+C01796-CARD1,C01796,Visa,Rewards,True
+C01796-CARD2,C01796,Visa,Travel,False
+C01796-CARD3,C01796,Mastercard,Standard,False
+C01797-CARD1,C01797,Discover,Rewards,True
+C01797-CARD2,C01797,Mastercard,Standard,False
+C01797-CARD3,C01797,Visa,Cash Back,False
+C01798-CARD1,C01798,Mastercard,Cash Back,True
+C01798-CARD2,C01798,Visa,Cash Back,False
+C01799-CARD1,C01799,American Express,Cash Back,True
+C01799-CARD2,C01799,Visa,Cash Back,False
+C01800-CARD1,C01800,Visa,Standard,True
+C01800-CARD2,C01800,American Express,Rewards,False
+C01800-CARD3,C01800,Visa,Rewards,False
+C01801-CARD1,C01801,Visa,Rewards,True
+C01802-CARD1,C01802,Visa,Rewards,True
+C01802-CARD2,C01802,Mastercard,Standard,False
+C01803-CARD1,C01803,Visa,Standard,True
+C01803-CARD2,C01803,Discover,Standard,False
+C01803-CARD3,C01803,Visa,Standard,False
+C01804-CARD1,C01804,American Express,Travel,True
+C01804-CARD2,C01804,American Express,Rewards,False
+C01804-CARD3,C01804,Visa,Standard,False
+C01805-CARD1,C01805,American Express,Standard,True
+C01805-CARD2,C01805,American Express,Rewards,False
+C01806-CARD1,C01806,Mastercard,Standard,True
+C01806-CARD2,C01806,Visa,Standard,False
+C01806-CARD3,C01806,Mastercard,Standard,False
+C01806-CARD4,C01806,Visa,Rewards,False
+C01807-CARD1,C01807,Visa,Cash Back,True
+C01808-CARD1,C01808,American Express,Rewards,True
+C01808-CARD2,C01808,American Express,Cash Back,False
+C01808-CARD3,C01808,Visa,Standard,False
+C01809-CARD1,C01809,Visa,Rewards,True
+C01809-CARD2,C01809,Visa,Standard,False
+C01810-CARD1,C01810,Visa,Cash Back,True
+C01810-CARD2,C01810,Mastercard,Standard,False
+C01811-CARD1,C01811,Visa,Rewards,True
+C01811-CARD2,C01811,Visa,Travel,False
+C01812-CARD1,C01812,Mastercard,Cash Back,True
+C01813-CARD1,C01813,Mastercard,Rewards,True
+C01814-CARD1,C01814,Mastercard,Rewards,True
+C01814-CARD2,C01814,Discover,Standard,False
+C01814-CARD3,C01814,Visa,Rewards,False
+C01815-CARD1,C01815,Visa,Travel,True
+C01815-CARD2,C01815,Visa,Standard,False
+C01815-CARD3,C01815,Mastercard,Standard,False
+C01816-CARD1,C01816,Mastercard,Standard,True
+C01816-CARD2,C01816,Mastercard,Rewards,False
+C01817-CARD1,C01817,Visa,Cash Back,True
+C01818-CARD1,C01818,Visa,Rewards,True
+C01818-CARD2,C01818,Visa,Travel,False
+C01819-CARD1,C01819,Mastercard,Standard,True
+C01820-CARD1,C01820,Visa,Cash Back,True
+C01820-CARD2,C01820,Mastercard,Rewards,False
+C01821-CARD1,C01821,Mastercard,Standard,True
+C01821-CARD2,C01821,Visa,Standard,False
+C01821-CARD3,C01821,Discover,Cash Back,False
+C01822-CARD1,C01822,Mastercard,Cash Back,True
+C01823-CARD1,C01823,Visa,Travel,True
+C01823-CARD2,C01823,Mastercard,Travel,False
+C01824-CARD1,C01824,Visa,Rewards,True
+C01825-CARD1,C01825,Mastercard,Standard,True
+C01826-CARD1,C01826,Visa,Cash Back,True
+C01827-CARD1,C01827,American Express,Rewards,True
+C01827-CARD2,C01827,Mastercard,Travel,False
+C01827-CARD3,C01827,American Express,Cash Back,False
+C01828-CARD1,C01828,Visa,Travel,True
+C01828-CARD2,C01828,Visa,Rewards,False
+C01828-CARD3,C01828,American Express,Cash Back,False
+C01829-CARD1,C01829,Mastercard,Cash Back,True
+C01829-CARD2,C01829,Mastercard,Cash Back,False
+C01829-CARD3,C01829,Mastercard,Rewards,False
+C01830-CARD1,C01830,Visa,Travel,True
+C01831-CARD1,C01831,Visa,Standard,True
+C01831-CARD2,C01831,Mastercard,Standard,False
+C01831-CARD3,C01831,Visa,Cash Back,False
+C01832-CARD1,C01832,Mastercard,Standard,True
+C01833-CARD1,C01833,Mastercard,Rewards,True
+C01834-CARD1,C01834,Discover,Cash Back,True
+C01834-CARD2,C01834,Visa,Cash Back,False
+C01835-CARD1,C01835,American Express,Rewards,True
+C01835-CARD2,C01835,Discover,Cash Back,False
+C01836-CARD1,C01836,Discover,Cash Back,True
+C01837-CARD1,C01837,Visa,Rewards,True
+C01837-CARD2,C01837,Discover,Standard,False
+C01838-CARD1,C01838,Visa,Travel,True
+C01838-CARD2,C01838,American Express,Travel,False
+C01839-CARD1,C01839,Mastercard,Standard,True
+C01840-CARD1,C01840,Visa,Rewards,True
+C01840-CARD2,C01840,Visa,Standard,False
+C01841-CARD1,C01841,Mastercard,Cash Back,True
+C01842-CARD1,C01842,American Express,Rewards,True
+C01842-CARD2,C01842,Discover,Travel,False
+C01843-CARD1,C01843,Mastercard,Standard,True
+C01844-CARD1,C01844,Mastercard,Cash Back,True
+C01844-CARD2,C01844,American Express,Rewards,False
+C01845-CARD1,C01845,American Express,Cash Back,True
+C01846-CARD1,C01846,Visa,Rewards,True
+C01847-CARD1,C01847,Mastercard,Cash Back,True
+C01848-CARD1,C01848,American Express,Standard,True
+C01848-CARD2,C01848,Visa,Travel,False
+C01849-CARD1,C01849,Mastercard,Rewards,True
+C01850-CARD1,C01850,Visa,Rewards,True
+C01851-CARD1,C01851,Visa,Travel,True
+C01851-CARD2,C01851,Mastercard,Cash Back,False
+C01852-CARD1,C01852,Mastercard,Rewards,True
+C01853-CARD1,C01853,Mastercard,Cash Back,True
+C01854-CARD1,C01854,Visa,Travel,True
+C01854-CARD2,C01854,Discover,Standard,False
+C01854-CARD3,C01854,American Express,Standard,False
+C01855-CARD1,C01855,American Express,Travel,True
+C01856-CARD1,C01856,Visa,Standard,True
+C01856-CARD2,C01856,American Express,Cash Back,False
+C01856-CARD3,C01856,American Express,Cash Back,False
+C01857-CARD1,C01857,Visa,Cash Back,True
+C01858-CARD1,C01858,Visa,Rewards,True
+C01859-CARD1,C01859,Mastercard,Standard,True
+C01860-CARD1,C01860,Mastercard,Cash Back,True
+C01860-CARD2,C01860,Mastercard,Cash Back,False
+C01861-CARD1,C01861,Mastercard,Rewards,True
+C01861-CARD2,C01861,American Express,Cash Back,False
+C01862-CARD1,C01862,American Express,Cash Back,True
+C01863-CARD1,C01863,Mastercard,Standard,True
+C01863-CARD2,C01863,Mastercard,Rewards,False
+C01864-CARD1,C01864,Visa,Cash Back,True
+C01865-CARD1,C01865,Mastercard,Travel,True
+C01866-CARD1,C01866,Mastercard,Travel,True
+C01867-CARD1,C01867,Visa,Rewards,True
+C01867-CARD2,C01867,Discover,Cash Back,False
+C01868-CARD1,C01868,Mastercard,Rewards,True
+C01868-CARD2,C01868,Mastercard,Travel,False
+C01869-CARD1,C01869,Visa,Rewards,True
+C01870-CARD1,C01870,American Express,Rewards,True
+C01871-CARD1,C01871,American Express,Standard,True
+C01871-CARD2,C01871,Mastercard,Rewards,False
+C01871-CARD3,C01871,American Express,Cash Back,False
+C01872-CARD1,C01872,Discover,Standard,True
+C01873-CARD1,C01873,Visa,Cash Back,True
+C01874-CARD1,C01874,Visa,Cash Back,True
+C01875-CARD1,C01875,Mastercard,Cash Back,True
+C01876-CARD1,C01876,Discover,Cash Back,True
+C01876-CARD2,C01876,Visa,Standard,False
+C01877-CARD1,C01877,Mastercard,Travel,True
+C01877-CARD2,C01877,Mastercard,Standard,False
+C01878-CARD1,C01878,American Express,Cash Back,True
+C01879-CARD1,C01879,Mastercard,Rewards,True
+C01880-CARD1,C01880,Visa,Cash Back,True
+C01880-CARD2,C01880,Mastercard,Standard,False
+C01880-CARD3,C01880,Visa,Cash Back,False
+C01880-CARD4,C01880,Mastercard,Rewards,False
+C01881-CARD1,C01881,Mastercard,Travel,True
+C01881-CARD2,C01881,Visa,Travel,False
+C01882-CARD1,C01882,Visa,Cash Back,True
+C01883-CARD1,C01883,American Express,Standard,True
+C01884-CARD1,C01884,Visa,Standard,True
+C01884-CARD2,C01884,Mastercard,Cash Back,False
+C01885-CARD1,C01885,American Express,Cash Back,True
+C01885-CARD2,C01885,Visa,Cash Back,False
+C01886-CARD1,C01886,Visa,Rewards,True
+C01886-CARD2,C01886,Mastercard,Travel,False
+C01887-CARD1,C01887,American Express,Travel,True
+C01887-CARD2,C01887,American Express,Standard,False
+C01888-CARD1,C01888,Mastercard,Cash Back,True
+C01889-CARD1,C01889,Visa,Cash Back,True
+C01889-CARD2,C01889,American Express,Standard,False
+C01889-CARD3,C01889,American Express,Standard,False
+C01890-CARD1,C01890,Mastercard,Travel,True
+C01891-CARD1,C01891,Visa,Standard,True
+C01891-CARD2,C01891,Mastercard,Rewards,False
+C01892-CARD1,C01892,Visa,Rewards,True
+C01892-CARD2,C01892,Discover,Cash Back,False
+C01893-CARD1,C01893,Mastercard,Rewards,True
+C01894-CARD1,C01894,Visa,Rewards,True
+C01894-CARD2,C01894,Visa,Rewards,False
+C01895-CARD1,C01895,Mastercard,Standard,True
+C01895-CARD2,C01895,American Express,Rewards,False
+C01896-CARD1,C01896,American Express,Rewards,True
+C01897-CARD1,C01897,Mastercard,Standard,True
+C01897-CARD2,C01897,Mastercard,Rewards,False
+C01898-CARD1,C01898,Mastercard,Standard,True
+C01898-CARD2,C01898,Visa,Standard,False
+C01899-CARD1,C01899,Mastercard,Rewards,True
+C01900-CARD1,C01900,Mastercard,Cash Back,True
+C01900-CARD2,C01900,Visa,Rewards,False
+C01901-CARD1,C01901,American Express,Rewards,True
+C01902-CARD1,C01902,Mastercard,Travel,True
+C01903-CARD1,C01903,Visa,Rewards,True
+C01903-CARD2,C01903,Visa,Cash Back,False
+C01904-CARD1,C01904,Visa,Standard,True
+C01904-CARD2,C01904,Mastercard,Travel,False
+C01905-CARD1,C01905,Mastercard,Cash Back,True
+C01905-CARD2,C01905,Visa,Rewards,False
+C01906-CARD1,C01906,Mastercard,Travel,True
+C01906-CARD2,C01906,Discover,Cash Back,False
+C01907-CARD1,C01907,Visa,Rewards,True
+C01908-CARD1,C01908,Mastercard,Travel,True
+C01908-CARD2,C01908,Visa,Rewards,False
+C01908-CARD3,C01908,Mastercard,Standard,False
+C01909-CARD1,C01909,Visa,Standard,True
+C01909-CARD2,C01909,Visa,Standard,False
+C01910-CARD1,C01910,American Express,Travel,True
+C01911-CARD1,C01911,Visa,Travel,True
+C01911-CARD2,C01911,American Express,Rewards,False
+C01912-CARD1,C01912,Visa,Cash Back,True
+C01913-CARD1,C01913,Discover,Cash Back,True
+C01914-CARD1,C01914,Visa,Cash Back,True
+C01915-CARD1,C01915,Visa,Travel,True
+C01916-CARD1,C01916,Mastercard,Standard,True
+C01917-CARD1,C01917,Mastercard,Cash Back,True
+C01918-CARD1,C01918,Mastercard,Rewards,True
+C01919-CARD1,C01919,American Express,Standard,True
+C01919-CARD2,C01919,Visa,Cash Back,False
+C01919-CARD3,C01919,Visa,Standard,False
+C01920-CARD1,C01920,American Express,Cash Back,True
+C01921-CARD1,C01921,Mastercard,Standard,True
+C01922-CARD1,C01922,Discover,Cash Back,True
+C01922-CARD2,C01922,Discover,Rewards,False
+C01923-CARD1,C01923,Mastercard,Cash Back,True
+C01923-CARD2,C01923,Visa,Cash Back,False
+C01923-CARD3,C01923,Visa,Standard,False
+C01924-CARD1,C01924,Visa,Travel,True
+C01924-CARD2,C01924,Visa,Cash Back,False
+C01925-CARD1,C01925,American Express,Cash Back,True
+C01925-CARD2,C01925,American Express,Travel,False
+C01926-CARD1,C01926,Visa,Cash Back,True
+C01926-CARD2,C01926,Mastercard,Rewards,False
+C01926-CARD3,C01926,American Express,Standard,False
+C01927-CARD1,C01927,Discover,Standard,True
+C01927-CARD2,C01927,Mastercard,Standard,False
+C01927-CARD3,C01927,Visa,Rewards,False
+C01928-CARD1,C01928,Visa,Cash Back,True
+C01928-CARD2,C01928,Visa,Cash Back,False
+C01929-CARD1,C01929,Mastercard,Cash Back,True
+C01930-CARD1,C01930,Mastercard,Travel,True
+C01930-CARD2,C01930,Visa,Rewards,False
+C01931-CARD1,C01931,American Express,Rewards,True
+C01932-CARD1,C01932,Visa,Standard,True
+C01933-CARD1,C01933,Mastercard,Standard,True
+C01933-CARD2,C01933,Visa,Cash Back,False
+C01934-CARD1,C01934,Visa,Standard,True
+C01934-CARD2,C01934,Mastercard,Travel,False
+C01935-CARD1,C01935,Visa,Travel,True
+C01935-CARD2,C01935,Mastercard,Cash Back,False
+C01935-CARD3,C01935,Mastercard,Travel,False
+C01936-CARD1,C01936,Mastercard,Rewards,True
+C01936-CARD2,C01936,Mastercard,Standard,False
+C01937-CARD1,C01937,American Express,Standard,True
+C01937-CARD2,C01937,Mastercard,Standard,False
+C01938-CARD1,C01938,Mastercard,Rewards,True
+C01938-CARD2,C01938,Visa,Cash Back,False
+C01938-CARD3,C01938,American Express,Cash Back,False
+C01939-CARD1,C01939,Visa,Standard,True
+C01940-CARD1,C01940,Mastercard,Standard,True
+C01941-CARD1,C01941,Mastercard,Travel,True
+C01942-CARD1,C01942,American Express,Standard,True
+C01942-CARD2,C01942,Mastercard,Standard,False
+C01943-CARD1,C01943,Mastercard,Rewards,True
+C01943-CARD2,C01943,American Express,Standard,False
+C01943-CARD3,C01943,American Express,Standard,False
+C01944-CARD1,C01944,Visa,Rewards,True
+C01945-CARD1,C01945,American Express,Cash Back,True
+C01946-CARD1,C01946,Discover,Standard,True
+C01947-CARD1,C01947,American Express,Rewards,True
+C01947-CARD2,C01947,American Express,Travel,False
+C01947-CARD3,C01947,Visa,Standard,False
+C01947-CARD4,C01947,American Express,Cash Back,False
+C01948-CARD1,C01948,Mastercard,Travel,True
+C01948-CARD2,C01948,Mastercard,Standard,False
+C01949-CARD1,C01949,Discover,Standard,True
+C01950-CARD1,C01950,Visa,Standard,True
+C01951-CARD1,C01951,Visa,Rewards,True
+C01951-CARD2,C01951,Mastercard,Standard,False
+C01952-CARD1,C01952,Visa,Standard,True
+C01953-CARD1,C01953,Mastercard,Standard,True
+C01953-CARD2,C01953,Discover,Rewards,False
+C01954-CARD1,C01954,Visa,Rewards,True
+C01954-CARD2,C01954,Visa,Travel,False
+C01955-CARD1,C01955,Visa,Rewards,True
+C01956-CARD1,C01956,Mastercard,Rewards,True
+C01956-CARD2,C01956,Visa,Standard,False
+C01957-CARD1,C01957,Mastercard,Standard,True
+C01957-CARD2,C01957,Visa,Travel,False
+C01958-CARD1,C01958,Visa,Standard,True
+C01959-CARD1,C01959,Mastercard,Standard,True
+C01959-CARD2,C01959,American Express,Standard,False
+C01959-CARD3,C01959,American Express,Standard,False
+C01960-CARD1,C01960,Visa,Rewards,True
+C01961-CARD1,C01961,American Express,Cash Back,True
+C01962-CARD1,C01962,Mastercard,Rewards,True
+C01962-CARD2,C01962,American Express,Standard,False
+C01963-CARD1,C01963,American Express,Standard,True
+C01964-CARD1,C01964,American Express,Travel,True
+C01964-CARD2,C01964,Visa,Rewards,False
+C01965-CARD1,C01965,Visa,Rewards,True
+C01966-CARD1,C01966,Visa,Travel,True
+C01966-CARD2,C01966,American Express,Rewards,False
+C01967-CARD1,C01967,American Express,Rewards,True
+C01968-CARD1,C01968,Mastercard,Standard,True
+C01969-CARD1,C01969,Visa,Rewards,True
+C01970-CARD1,C01970,American Express,Travel,True
+C01970-CARD2,C01970,Visa,Travel,False
+C01971-CARD1,C01971,Mastercard,Rewards,True
+C01971-CARD2,C01971,Mastercard,Travel,False
+C01972-CARD1,C01972,American Express,Standard,True
+C01972-CARD2,C01972,American Express,Standard,False
+C01972-CARD3,C01972,Mastercard,Standard,False
+C01973-CARD1,C01973,Mastercard,Standard,True
+C01973-CARD2,C01973,American Express,Travel,False
+C01974-CARD1,C01974,Visa,Travel,True
+C01974-CARD2,C01974,Visa,Standard,False
+C01975-CARD1,C01975,Visa,Rewards,True
+C01976-CARD1,C01976,Visa,Travel,True
+C01976-CARD2,C01976,Mastercard,Cash Back,False
+C01977-CARD1,C01977,Visa,Standard,True
+C01977-CARD2,C01977,Visa,Cash Back,False
+C01978-CARD1,C01978,Visa,Rewards,True
+C01979-CARD1,C01979,Discover,Rewards,True
+C01979-CARD2,C01979,Discover,Standard,False
+C01980-CARD1,C01980,Visa,Cash Back,True
+C01980-CARD2,C01980,Visa,Standard,False
+C01981-CARD1,C01981,American Express,Travel,True
+C01981-CARD2,C01981,Visa,Standard,False
+C01981-CARD3,C01981,Visa,Cash Back,False
+C01982-CARD1,C01982,Visa,Standard,True
+C01982-CARD2,C01982,American Express,Standard,False
+C01983-CARD1,C01983,American Express,Standard,True
+C01984-CARD1,C01984,Visa,Travel,True
+C01985-CARD1,C01985,Mastercard,Cash Back,True
+C01985-CARD2,C01985,Discover,Standard,False
+C01986-CARD1,C01986,Discover,Standard,True
+C01986-CARD2,C01986,Mastercard,Travel,False
+C01987-CARD1,C01987,Visa,Travel,True
+C01988-CARD1,C01988,Mastercard,Cash Back,True
+C01988-CARD2,C01988,Mastercard,Cash Back,False
+C01988-CARD3,C01988,American Express,Rewards,False
+C01989-CARD1,C01989,Visa,Travel,True
+C01989-CARD2,C01989,Mastercard,Rewards,False
+C01989-CARD3,C01989,Discover,Standard,False
+C01990-CARD1,C01990,Mastercard,Standard,True
+C01991-CARD1,C01991,Mastercard,Rewards,True
+C01992-CARD1,C01992,Mastercard,Standard,True
+C01992-CARD2,C01992,Visa,Rewards,False
+C01993-CARD1,C01993,Visa,Cash Back,True
+C01994-CARD1,C01994,Visa,Travel,True
+C01994-CARD2,C01994,Mastercard,Standard,False
+C01994-CARD3,C01994,Visa,Rewards,False
+C01994-CARD4,C01994,Visa,Cash Back,False
+C01995-CARD1,C01995,Visa,Rewards,True
+C01996-CARD1,C01996,Visa,Rewards,True
+C01997-CARD1,C01997,Visa,Standard,True
+C01998-CARD1,C01998,Discover,Standard,True
+C01998-CARD2,C01998,Mastercard,Cash Back,False
+C01998-CARD3,C01998,Mastercard,Rewards,False
+C01999-CARD1,C01999,Discover,Rewards,True
+C01999-CARD2,C01999,Visa,Standard,False
+C02000-CARD1,C02000,Mastercard,Travel,True
+C02001-CARD1,C02001,Visa,Rewards,True
+C02002-CARD1,C02002,Visa,Travel,True
+C02003-CARD1,C02003,Mastercard,Travel,True
+C02003-CARD2,C02003,American Express,Cash Back,False
+C02003-CARD3,C02003,Mastercard,Standard,False
+C02004-CARD1,C02004,Mastercard,Cash Back,True
+C02005-CARD1,C02005,Visa,Travel,True
+C02006-CARD1,C02006,Visa,Travel,True
+C02006-CARD2,C02006,Visa,Standard,False
+C02007-CARD1,C02007,Discover,Rewards,True
+C02008-CARD1,C02008,American Express,Rewards,True
+C02008-CARD2,C02008,Visa,Rewards,False
+C02009-CARD1,C02009,American Express,Cash Back,True
+C02010-CARD1,C02010,Visa,Standard,True
+C02011-CARD1,C02011,Visa,Rewards,True
+C02012-CARD1,C02012,Visa,Standard,True
+C02012-CARD2,C02012,American Express,Rewards,False
+C02013-CARD1,C02013,Mastercard,Standard,True
+C02013-CARD2,C02013,American Express,Cash Back,False
+C02013-CARD3,C02013,Mastercard,Travel,False
+C02013-CARD4,C02013,American Express,Standard,False
+C02014-CARD1,C02014,Mastercard,Rewards,True
+C02014-CARD2,C02014,Visa,Rewards,False
+C02014-CARD3,C02014,Visa,Standard,False
+C02014-CARD4,C02014,Visa,Rewards,False
+C02015-CARD1,C02015,Mastercard,Cash Back,True
+C02016-CARD1,C02016,Mastercard,Rewards,True
+C02016-CARD2,C02016,Visa,Rewards,False
+C02016-CARD3,C02016,Mastercard,Cash Back,False
+C02017-CARD1,C02017,Visa,Standard,True
+C02017-CARD2,C02017,Mastercard,Standard,False
+C02018-CARD1,C02018,Discover,Cash Back,True
+C02018-CARD2,C02018,Visa,Travel,False
+C02018-CARD3,C02018,American Express,Rewards,False
+C02019-CARD1,C02019,Mastercard,Travel,True
+C02020-CARD1,C02020,Mastercard,Cash Back,True
+C02020-CARD2,C02020,Visa,Travel,False
+C02021-CARD1,C02021,Visa,Cash Back,True
+C02021-CARD2,C02021,Discover,Standard,False
+C02021-CARD3,C02021,Visa,Standard,False
+C02022-CARD1,C02022,Visa,Standard,True
+C02022-CARD2,C02022,American Express,Rewards,False
+C02022-CARD3,C02022,Visa,Travel,False
+C02023-CARD1,C02023,Visa,Rewards,True
+C02023-CARD2,C02023,Visa,Standard,False
+C02023-CARD3,C02023,Mastercard,Cash Back,False
+C02023-CARD4,C02023,Visa,Travel,False
+C02024-CARD1,C02024,American Express,Rewards,True
+C02025-CARD1,C02025,Mastercard,Rewards,True
+C02025-CARD2,C02025,Visa,Rewards,False
+C02026-CARD1,C02026,Visa,Travel,True
+C02027-CARD1,C02027,Mastercard,Cash Back,True
+C02027-CARD2,C02027,Mastercard,Standard,False
+C02028-CARD1,C02028,Mastercard,Rewards,True
+C02029-CARD1,C02029,Visa,Travel,True
+C02029-CARD2,C02029,Visa,Standard,False
+C02030-CARD1,C02030,Mastercard,Standard,True
+C02030-CARD2,C02030,Mastercard,Rewards,False
+C02031-CARD1,C02031,Visa,Travel,True
+C02031-CARD2,C02031,Visa,Cash Back,False
+C02032-CARD1,C02032,Mastercard,Cash Back,True
+C02033-CARD1,C02033,Visa,Standard,True
+C02033-CARD2,C02033,Mastercard,Rewards,False
+C02034-CARD1,C02034,American Express,Travel,True
+C02035-CARD1,C02035,Visa,Rewards,True
+C02036-CARD1,C02036,American Express,Cash Back,True
+C02037-CARD1,C02037,Visa,Rewards,True
+C02037-CARD2,C02037,American Express,Travel,False
+C02038-CARD1,C02038,Visa,Rewards,True
+C02039-CARD1,C02039,Mastercard,Cash Back,True
+C02040-CARD1,C02040,Mastercard,Standard,True
+C02041-CARD1,C02041,American Express,Standard,True
+C02041-CARD2,C02041,Mastercard,Rewards,False
+C02042-CARD1,C02042,Mastercard,Standard,True
+C02043-CARD1,C02043,Mastercard,Standard,True
+C02044-CARD1,C02044,Visa,Standard,True
+C02044-CARD2,C02044,Visa,Rewards,False
+C02044-CARD3,C02044,Visa,Standard,False
+C02045-CARD1,C02045,Visa,Cash Back,True
+C02045-CARD2,C02045,Visa,Travel,False
+C02046-CARD1,C02046,American Express,Travel,True
+C02047-CARD1,C02047,Visa,Rewards,True
+C02048-CARD1,C02048,Mastercard,Travel,True
+C02048-CARD2,C02048,Discover,Cash Back,False
+C02048-CARD3,C02048,Discover,Standard,False
+C02049-CARD1,C02049,Discover,Rewards,True
+C02050-CARD1,C02050,Mastercard,Rewards,True
+C02050-CARD2,C02050,American Express,Cash Back,False
+C02051-CARD1,C02051,Visa,Rewards,True
+C02052-CARD1,C02052,American Express,Cash Back,True
+C02052-CARD2,C02052,American Express,Travel,False
+C02053-CARD1,C02053,Visa,Cash Back,True
+C02054-CARD1,C02054,Mastercard,Standard,True
+C02054-CARD2,C02054,American Express,Cash Back,False
+C02054-CARD3,C02054,Visa,Travel,False
+C02055-CARD1,C02055,Discover,Standard,True
+C02055-CARD2,C02055,American Express,Standard,False
+C02056-CARD1,C02056,Visa,Cash Back,True
+C02057-CARD1,C02057,American Express,Travel,True
+C02057-CARD2,C02057,Visa,Rewards,False
+C02057-CARD3,C02057,Visa,Rewards,False
+C02058-CARD1,C02058,Visa,Standard,True
+C02058-CARD2,C02058,American Express,Cash Back,False
+C02058-CARD3,C02058,Visa,Travel,False
+C02059-CARD1,C02059,Visa,Standard,True
+C02059-CARD2,C02059,American Express,Travel,False
+C02059-CARD3,C02059,Visa,Standard,False
+C02059-CARD4,C02059,Discover,Cash Back,False
+C02060-CARD1,C02060,Visa,Travel,True
+C02060-CARD2,C02060,American Express,Standard,False
+C02061-CARD1,C02061,Mastercard,Cash Back,True
+C02061-CARD2,C02061,Visa,Rewards,False
+C02062-CARD1,C02062,Visa,Cash Back,True
+C02063-CARD1,C02063,American Express,Standard,True
+C02063-CARD2,C02063,Mastercard,Standard,False
+C02064-CARD1,C02064,Mastercard,Rewards,True
+C02064-CARD2,C02064,Mastercard,Rewards,False
+C02064-CARD3,C02064,Mastercard,Rewards,False
+C02065-CARD1,C02065,Visa,Cash Back,True
+C02065-CARD2,C02065,Discover,Cash Back,False
+C02066-CARD1,C02066,Discover,Travel,True
+C02066-CARD2,C02066,Visa,Rewards,False
+C02067-CARD1,C02067,Visa,Standard,True
+C02067-CARD2,C02067,Mastercard,Cash Back,False
+C02067-CARD3,C02067,American Express,Travel,False
+C02068-CARD1,C02068,Mastercard,Travel,True
+C02069-CARD1,C02069,Discover,Rewards,True
+C02069-CARD2,C02069,Visa,Rewards,False
+C02069-CARD3,C02069,Mastercard,Standard,False
+C02069-CARD4,C02069,Mastercard,Rewards,False
+C02070-CARD1,C02070,Mastercard,Rewards,True
+C02071-CARD1,C02071,American Express,Travel,True
+C02072-CARD1,C02072,Mastercard,Rewards,True
+C02072-CARD2,C02072,American Express,Rewards,False
+C02072-CARD3,C02072,Visa,Rewards,False
+C02072-CARD4,C02072,Mastercard,Standard,False
+C02073-CARD1,C02073,Visa,Standard,True
+C02074-CARD1,C02074,Mastercard,Standard,True
+C02075-CARD1,C02075,Visa,Cash Back,True
+C02076-CARD1,C02076,American Express,Standard,True
+C02076-CARD2,C02076,Visa,Cash Back,False
+C02076-CARD3,C02076,Visa,Rewards,False
+C02076-CARD4,C02076,Visa,Standard,False
+C02077-CARD1,C02077,Visa,Travel,True
+C02078-CARD1,C02078,Visa,Travel,True
+C02079-CARD1,C02079,Visa,Cash Back,True
+C02080-CARD1,C02080,Visa,Standard,True
+C02080-CARD2,C02080,Visa,Standard,False
+C02080-CARD3,C02080,Visa,Standard,False
+C02080-CARD4,C02080,American Express,Standard,False
+C02081-CARD1,C02081,Visa,Rewards,True
+C02082-CARD1,C02082,Visa,Rewards,True
+C02082-CARD2,C02082,Mastercard,Travel,False
+C02082-CARD3,C02082,Visa,Standard,False
+C02083-CARD1,C02083,Visa,Standard,True
+C02084-CARD1,C02084,American Express,Standard,True
+C02085-CARD1,C02085,American Express,Standard,True
+C02086-CARD1,C02086,Mastercard,Rewards,True
+C02086-CARD2,C02086,Mastercard,Rewards,False
+C02086-CARD3,C02086,American Express,Travel,False
+C02087-CARD1,C02087,American Express,Rewards,True
+C02088-CARD1,C02088,Visa,Rewards,True
+C02088-CARD2,C02088,Visa,Cash Back,False
+C02089-CARD1,C02089,American Express,Rewards,True
+C02089-CARD2,C02089,Mastercard,Standard,False
+C02090-CARD1,C02090,Visa,Rewards,True
+C02090-CARD2,C02090,Mastercard,Standard,False
+C02091-CARD1,C02091,Discover,Rewards,True
+C02091-CARD2,C02091,Visa,Travel,False
+C02092-CARD1,C02092,Mastercard,Travel,True
+C02092-CARD2,C02092,Mastercard,Cash Back,False
+C02092-CARD3,C02092,American Express,Rewards,False
+C02093-CARD1,C02093,American Express,Standard,True
+C02093-CARD2,C02093,American Express,Standard,False
+C02093-CARD3,C02093,Mastercard,Cash Back,False
+C02094-CARD1,C02094,Mastercard,Standard,True
+C02095-CARD1,C02095,American Express,Standard,True
+C02096-CARD1,C02096,Mastercard,Standard,True
+C02097-CARD1,C02097,Visa,Travel,True
+C02098-CARD1,C02098,Visa,Rewards,True
+C02098-CARD2,C02098,Visa,Standard,False
+C02099-CARD1,C02099,Visa,Cash Back,True
+C02099-CARD2,C02099,Mastercard,Standard,False
+C02099-CARD3,C02099,Visa,Rewards,False
+C02100-CARD1,C02100,Visa,Rewards,True
+C02101-CARD1,C02101,Visa,Standard,True
+C02102-CARD1,C02102,Visa,Standard,True
+C02103-CARD1,C02103,Visa,Travel,True
+C02104-CARD1,C02104,American Express,Rewards,True
+C02105-CARD1,C02105,Visa,Cash Back,True
+C02105-CARD2,C02105,Mastercard,Standard,False
+C02106-CARD1,C02106,Visa,Cash Back,True
+C02107-CARD1,C02107,Mastercard,Rewards,True
+C02108-CARD1,C02108,Visa,Standard,True
+C02109-CARD1,C02109,Mastercard,Standard,True
+C02110-CARD1,C02110,Visa,Rewards,True
+C02110-CARD2,C02110,Discover,Cash Back,False
+C02110-CARD3,C02110,Visa,Rewards,False
+C02110-CARD4,C02110,Visa,Travel,False
+C02111-CARD1,C02111,Visa,Travel,True
+C02111-CARD2,C02111,Visa,Rewards,False
+C02112-CARD1,C02112,Visa,Standard,True
+C02113-CARD1,C02113,Visa,Rewards,True
+C02113-CARD2,C02113,Discover,Standard,False
+C02114-CARD1,C02114,American Express,Standard,True
+C02115-CARD1,C02115,Mastercard,Standard,True
+C02116-CARD1,C02116,Visa,Rewards,True
+C02117-CARD1,C02117,Mastercard,Standard,True
+C02117-CARD2,C02117,Visa,Rewards,False
+C02117-CARD3,C02117,Visa,Cash Back,False
+C02118-CARD1,C02118,Mastercard,Cash Back,True
+C02118-CARD2,C02118,Visa,Standard,False
+C02118-CARD3,C02118,Mastercard,Standard,False
+C02119-CARD1,C02119,Visa,Rewards,True
+C02120-CARD1,C02120,Visa,Rewards,True
+C02120-CARD2,C02120,Mastercard,Standard,False
+C02120-CARD3,C02120,Visa,Rewards,False
+C02120-CARD4,C02120,American Express,Standard,False
+C02121-CARD1,C02121,American Express,Rewards,True
+C02121-CARD2,C02121,Mastercard,Rewards,False
+C02121-CARD3,C02121,Visa,Cash Back,False
+C02122-CARD1,C02122,Discover,Rewards,True
+C02123-CARD1,C02123,Mastercard,Rewards,True
+C02123-CARD2,C02123,Mastercard,Standard,False
+C02124-CARD1,C02124,Visa,Travel,True
+C02125-CARD1,C02125,Mastercard,Rewards,True
+C02125-CARD2,C02125,Visa,Rewards,False
+C02126-CARD1,C02126,Mastercard,Cash Back,True
+C02126-CARD2,C02126,Visa,Travel,False
+C02127-CARD1,C02127,Mastercard,Standard,True
+C02127-CARD2,C02127,Visa,Standard,False
+C02127-CARD3,C02127,Discover,Travel,False
+C02128-CARD1,C02128,Mastercard,Standard,True
+C02128-CARD2,C02128,Visa,Standard,False
+C02128-CARD3,C02128,Mastercard,Travel,False
+C02128-CARD4,C02128,Discover,Rewards,False
+C02129-CARD1,C02129,Mastercard,Rewards,True
+C02129-CARD2,C02129,Mastercard,Travel,False
+C02130-CARD1,C02130,American Express,Rewards,True
+C02130-CARD2,C02130,American Express,Standard,False
+C02131-CARD1,C02131,Mastercard,Standard,True
+C02131-CARD2,C02131,Mastercard,Standard,False
+C02132-CARD1,C02132,Mastercard,Standard,True
+C02133-CARD1,C02133,Mastercard,Cash Back,True
+C02133-CARD2,C02133,Mastercard,Rewards,False
+C02133-CARD3,C02133,American Express,Standard,False
+C02134-CARD1,C02134,Visa,Standard,True
+C02134-CARD2,C02134,Mastercard,Rewards,False
+C02134-CARD3,C02134,Discover,Standard,False
+C02134-CARD4,C02134,Visa,Cash Back,False
+C02135-CARD1,C02135,Visa,Cash Back,True
+C02136-CARD1,C02136,Mastercard,Cash Back,True
+C02137-CARD1,C02137,Visa,Cash Back,True
+C02138-CARD1,C02138,Mastercard,Standard,True
+C02138-CARD2,C02138,Visa,Standard,False
+C02139-CARD1,C02139,American Express,Rewards,True
+C02139-CARD2,C02139,Visa,Standard,False
+C02139-CARD3,C02139,American Express,Rewards,False
+C02140-CARD1,C02140,Mastercard,Travel,True
+C02141-CARD1,C02141,Mastercard,Cash Back,True
+C02142-CARD1,C02142,American Express,Travel,True
+C02142-CARD2,C02142,Visa,Standard,False
+C02143-CARD1,C02143,Visa,Standard,True
+C02143-CARD2,C02143,Mastercard,Standard,False
+C02143-CARD3,C02143,American Express,Rewards,False
+C02144-CARD1,C02144,Visa,Standard,True
+C02145-CARD1,C02145,American Express,Travel,True
+C02146-CARD1,C02146,Mastercard,Standard,True
+C02147-CARD1,C02147,Mastercard,Rewards,True
+C02148-CARD1,C02148,Mastercard,Standard,True
+C02148-CARD2,C02148,Discover,Standard,False
+C02149-CARD1,C02149,American Express,Rewards,True
+C02150-CARD1,C02150,Visa,Rewards,True
+C02151-CARD1,C02151,Mastercard,Travel,True
+C02151-CARD2,C02151,Mastercard,Travel,False
+C02151-CARD3,C02151,American Express,Rewards,False
+C02152-CARD1,C02152,Mastercard,Standard,True
+C02153-CARD1,C02153,Mastercard,Travel,True
+C02153-CARD2,C02153,Mastercard,Cash Back,False
+C02154-CARD1,C02154,Mastercard,Cash Back,True
+C02155-CARD1,C02155,Visa,Standard,True
+C02155-CARD2,C02155,Mastercard,Travel,False
+C02156-CARD1,C02156,Visa,Rewards,True
+C02156-CARD2,C02156,Visa,Cash Back,False
+C02157-CARD1,C02157,Mastercard,Travel,True
+C02158-CARD1,C02158,Mastercard,Standard,True
+C02159-CARD1,C02159,Visa,Rewards,True
+C02159-CARD2,C02159,Mastercard,Travel,False
+C02159-CARD3,C02159,Mastercard,Standard,False
+C02160-CARD1,C02160,Mastercard,Rewards,True
+C02161-CARD1,C02161,Visa,Standard,True
+C02161-CARD2,C02161,Discover,Cash Back,False
+C02162-CARD1,C02162,Mastercard,Travel,True
+C02163-CARD1,C02163,Mastercard,Rewards,True
+C02164-CARD1,C02164,Visa,Standard,True
+C02165-CARD1,C02165,Visa,Standard,True
+C02166-CARD1,C02166,Mastercard,Travel,True
+C02167-CARD1,C02167,Visa,Cash Back,True
+C02168-CARD1,C02168,American Express,Rewards,True
+C02168-CARD2,C02168,Visa,Cash Back,False
+C02168-CARD3,C02168,Visa,Standard,False
+C02169-CARD1,C02169,Mastercard,Rewards,True
+C02170-CARD1,C02170,Visa,Rewards,True
+C02171-CARD1,C02171,Visa,Rewards,True
+C02172-CARD1,C02172,American Express,Rewards,True
+C02172-CARD2,C02172,Visa,Travel,False
+C02173-CARD1,C02173,Visa,Standard,True
+C02174-CARD1,C02174,Mastercard,Rewards,True
+C02174-CARD2,C02174,American Express,Standard,False
+C02175-CARD1,C02175,Visa,Travel,True
+C02176-CARD1,C02176,Mastercard,Rewards,True
+C02177-CARD1,C02177,Mastercard,Rewards,True
+C02177-CARD2,C02177,Mastercard,Cash Back,False
+C02178-CARD1,C02178,Mastercard,Cash Back,True
+C02178-CARD2,C02178,Mastercard,Standard,False
+C02179-CARD1,C02179,American Express,Rewards,True
+C02180-CARD1,C02180,Mastercard,Travel,True
+C02181-CARD1,C02181,Mastercard,Rewards,True
+C02181-CARD2,C02181,Discover,Cash Back,False
+C02181-CARD3,C02181,Visa,Travel,False
+C02181-CARD4,C02181,Visa,Cash Back,False
+C02182-CARD1,C02182,Visa,Standard,True
+C02182-CARD2,C02182,American Express,Rewards,False
+C02183-CARD1,C02183,American Express,Rewards,True
+C02183-CARD2,C02183,Mastercard,Travel,False
+C02184-CARD1,C02184,Mastercard,Rewards,True
+C02185-CARD1,C02185,Discover,Standard,True
+C02186-CARD1,C02186,Visa,Rewards,True
+C02186-CARD2,C02186,American Express,Cash Back,False
+C02186-CARD3,C02186,Visa,Travel,False
+C02186-CARD4,C02186,Mastercard,Cash Back,False
+C02187-CARD1,C02187,Visa,Cash Back,True
+C02187-CARD2,C02187,Visa,Standard,False
+C02188-CARD1,C02188,American Express,Travel,True
+C02189-CARD1,C02189,American Express,Rewards,True
+C02190-CARD1,C02190,Visa,Standard,True
+C02191-CARD1,C02191,American Express,Standard,True
+C02192-CARD1,C02192,Mastercard,Cash Back,True
+C02192-CARD2,C02192,American Express,Rewards,False
+C02192-CARD3,C02192,American Express,Rewards,False
+C02193-CARD1,C02193,Visa,Standard,True
+C02194-CARD1,C02194,Visa,Cash Back,True
+C02194-CARD2,C02194,American Express,Rewards,False
+C02195-CARD1,C02195,Visa,Standard,True
+C02196-CARD1,C02196,Visa,Rewards,True
+C02196-CARD2,C02196,Discover,Travel,False
+C02197-CARD1,C02197,Visa,Rewards,True
+C02197-CARD2,C02197,American Express,Cash Back,False
+C02197-CARD3,C02197,Discover,Cash Back,False
+C02198-CARD1,C02198,American Express,Travel,True
+C02198-CARD2,C02198,Visa,Rewards,False
+C02199-CARD1,C02199,Discover,Standard,True
+C02200-CARD1,C02200,Mastercard,Rewards,True
+C02200-CARD2,C02200,Visa,Rewards,False
+C02201-CARD1,C02201,Mastercard,Standard,True
+C02202-CARD1,C02202,Mastercard,Standard,True
+C02202-CARD2,C02202,American Express,Standard,False
+C02203-CARD1,C02203,Visa,Rewards,True
+C02204-CARD1,C02204,American Express,Rewards,True
+C02204-CARD2,C02204,American Express,Rewards,False
+C02204-CARD3,C02204,Mastercard,Standard,False
+C02205-CARD1,C02205,Visa,Standard,True
+C02206-CARD1,C02206,Visa,Rewards,True
+C02207-CARD1,C02207,Mastercard,Cash Back,True
+C02208-CARD1,C02208,Discover,Standard,True
+C02208-CARD2,C02208,Mastercard,Travel,False
+C02208-CARD3,C02208,American Express,Rewards,False
+C02209-CARD1,C02209,Mastercard,Rewards,True
+C02209-CARD2,C02209,Visa,Rewards,False
+C02210-CARD1,C02210,American Express,Cash Back,True
+C02211-CARD1,C02211,Mastercard,Rewards,True
+C02212-CARD1,C02212,Mastercard,Standard,True
+C02212-CARD2,C02212,Visa,Rewards,False
+C02212-CARD3,C02212,American Express,Standard,False
+C02213-CARD1,C02213,Discover,Rewards,True
+C02213-CARD2,C02213,Visa,Standard,False
+C02214-CARD1,C02214,Mastercard,Standard,True
+C02215-CARD1,C02215,Mastercard,Rewards,True
+C02215-CARD2,C02215,American Express,Rewards,False
+C02216-CARD1,C02216,American Express,Standard,True
+C02217-CARD1,C02217,Discover,Cash Back,True
+C02218-CARD1,C02218,Visa,Standard,True
+C02219-CARD1,C02219,Mastercard,Standard,True
+C02219-CARD2,C02219,Visa,Standard,False
+C02220-CARD1,C02220,Discover,Standard,True
+C02220-CARD2,C02220,Mastercard,Travel,False
+C02220-CARD3,C02220,American Express,Standard,False
+C02221-CARD1,C02221,Mastercard,Travel,True
+C02221-CARD2,C02221,Visa,Rewards,False
+C02222-CARD1,C02222,Mastercard,Cash Back,True
+C02222-CARD2,C02222,Visa,Cash Back,False
+C02222-CARD3,C02222,Visa,Standard,False
+C02223-CARD1,C02223,Visa,Standard,True
+C02224-CARD1,C02224,Discover,Standard,True
+C02224-CARD2,C02224,Visa,Rewards,False
+C02224-CARD3,C02224,Visa,Cash Back,False
+C02225-CARD1,C02225,Visa,Rewards,True
+C02226-CARD1,C02226,Visa,Cash Back,True
+C02226-CARD2,C02226,Mastercard,Travel,False
+C02226-CARD3,C02226,American Express,Rewards,False
+C02226-CARD4,C02226,Mastercard,Cash Back,False
+C02227-CARD1,C02227,Visa,Rewards,True
+C02227-CARD2,C02227,American Express,Cash Back,False
+C02228-CARD1,C02228,Discover,Standard,True
+C02228-CARD2,C02228,Mastercard,Travel,False
+C02228-CARD3,C02228,American Express,Standard,False
+C02228-CARD4,C02228,Visa,Rewards,False
+C02229-CARD1,C02229,Visa,Standard,True
+C02229-CARD2,C02229,Visa,Cash Back,False
+C02229-CARD3,C02229,Mastercard,Rewards,False
+C02229-CARD4,C02229,Visa,Rewards,False
+C02230-CARD1,C02230,Visa,Cash Back,True
+C02230-CARD2,C02230,Mastercard,Standard,False
+C02230-CARD3,C02230,American Express,Rewards,False
+C02231-CARD1,C02231,Discover,Cash Back,True
+C02232-CARD1,C02232,Discover,Standard,True
+C02233-CARD1,C02233,Visa,Cash Back,True
+C02234-CARD1,C02234,Visa,Rewards,True
+C02235-CARD1,C02235,Visa,Standard,True
+C02235-CARD2,C02235,Mastercard,Travel,False
+C02235-CARD3,C02235,American Express,Cash Back,False
+C02236-CARD1,C02236,Discover,Rewards,True
+C02236-CARD2,C02236,Mastercard,Travel,False
+C02236-CARD3,C02236,Discover,Cash Back,False
+C02236-CARD4,C02236,Visa,Cash Back,False
+C02237-CARD1,C02237,Mastercard,Cash Back,True
+C02237-CARD2,C02237,American Express,Rewards,False
+C02238-CARD1,C02238,Visa,Standard,True
+C02238-CARD2,C02238,Visa,Rewards,False
+C02239-CARD1,C02239,Visa,Rewards,True
+C02239-CARD2,C02239,Mastercard,Rewards,False
+C02240-CARD1,C02240,Visa,Standard,True
+C02241-CARD1,C02241,Mastercard,Standard,True
+C02242-CARD1,C02242,Visa,Standard,True
+C02242-CARD2,C02242,Visa,Rewards,False
+C02243-CARD1,C02243,Visa,Rewards,True
+C02243-CARD2,C02243,Visa,Travel,False
+C02244-CARD1,C02244,Mastercard,Standard,True
+C02245-CARD1,C02245,Visa,Cash Back,True
+C02246-CARD1,C02246,Visa,Rewards,True
+C02246-CARD2,C02246,Visa,Standard,False
+C02247-CARD1,C02247,Visa,Standard,True
+C02248-CARD1,C02248,Discover,Cash Back,True
+C02249-CARD1,C02249,Mastercard,Cash Back,True
+C02250-CARD1,C02250,American Express,Standard,True
+C02251-CARD1,C02251,Mastercard,Rewards,True
+C02251-CARD2,C02251,American Express,Cash Back,False
+C02251-CARD3,C02251,Mastercard,Rewards,False
+C02252-CARD1,C02252,Mastercard,Standard,True
+C02253-CARD1,C02253,Visa,Travel,True
+C02254-CARD1,C02254,Visa,Rewards,True
+C02254-CARD2,C02254,American Express,Cash Back,False
+C02254-CARD3,C02254,Visa,Travel,False
+C02255-CARD1,C02255,Visa,Cash Back,True
+C02255-CARD2,C02255,Visa,Rewards,False
+C02255-CARD3,C02255,Visa,Cash Back,False
+C02256-CARD1,C02256,Discover,Rewards,True
+C02257-CARD1,C02257,Visa,Standard,True
+C02257-CARD2,C02257,Visa,Rewards,False
+C02258-CARD1,C02258,Discover,Cash Back,True
+C02258-CARD2,C02258,Visa,Standard,False
+C02259-CARD1,C02259,Visa,Travel,True
+C02259-CARD2,C02259,Mastercard,Travel,False
+C02259-CARD3,C02259,Visa,Rewards,False
+C02259-CARD4,C02259,Visa,Rewards,False
+C02260-CARD1,C02260,Visa,Cash Back,True
+C02260-CARD2,C02260,American Express,Rewards,False
+C02260-CARD3,C02260,Visa,Rewards,False
+C02261-CARD1,C02261,Mastercard,Travel,True
+C02261-CARD2,C02261,Visa,Standard,False
+C02262-CARD1,C02262,Mastercard,Cash Back,True
+C02263-CARD1,C02263,Visa,Rewards,True
+C02263-CARD2,C02263,Visa,Standard,False
+C02263-CARD3,C02263,Mastercard,Standard,False
+C02264-CARD1,C02264,Mastercard,Rewards,True
+C02265-CARD1,C02265,Visa,Standard,True
+C02265-CARD2,C02265,Visa,Standard,False
+C02266-CARD1,C02266,American Express,Standard,True
+C02267-CARD1,C02267,Visa,Travel,True
+C02268-CARD1,C02268,Mastercard,Rewards,True
+C02269-CARD1,C02269,American Express,Cash Back,True
+C02269-CARD2,C02269,Mastercard,Cash Back,False
+C02270-CARD1,C02270,Visa,Rewards,True
+C02271-CARD1,C02271,Visa,Rewards,True
+C02272-CARD1,C02272,Mastercard,Rewards,True
+C02272-CARD2,C02272,American Express,Standard,False
+C02273-CARD1,C02273,Mastercard,Rewards,True
+C02274-CARD1,C02274,Visa,Cash Back,True
+C02274-CARD2,C02274,Visa,Rewards,False
+C02275-CARD1,C02275,American Express,Rewards,True
+C02276-CARD1,C02276,American Express,Standard,True
+C02276-CARD2,C02276,Mastercard,Travel,False
+C02276-CARD3,C02276,Mastercard,Travel,False
+C02276-CARD4,C02276,Mastercard,Standard,False
+C02277-CARD1,C02277,Visa,Cash Back,True
+C02277-CARD2,C02277,Visa,Cash Back,False
+C02278-CARD1,C02278,Mastercard,Travel,True
+C02278-CARD2,C02278,Visa,Standard,False
+C02279-CARD1,C02279,American Express,Cash Back,True
+C02280-CARD1,C02280,Discover,Standard,True
+C02281-CARD1,C02281,Visa,Standard,True
+C02281-CARD2,C02281,Mastercard,Rewards,False
+C02282-CARD1,C02282,Mastercard,Cash Back,True
+C02282-CARD2,C02282,American Express,Rewards,False
+C02283-CARD1,C02283,American Express,Rewards,True
+C02283-CARD2,C02283,Visa,Cash Back,False
+C02283-CARD3,C02283,American Express,Rewards,False
+C02283-CARD4,C02283,Mastercard,Travel,False
+C02284-CARD1,C02284,American Express,Rewards,True
+C02285-CARD1,C02285,Mastercard,Rewards,True
+C02286-CARD1,C02286,Discover,Travel,True
+C02286-CARD2,C02286,Mastercard,Cash Back,False
+C02286-CARD3,C02286,Visa,Rewards,False
+C02287-CARD1,C02287,Visa,Rewards,True
+C02287-CARD2,C02287,Visa,Cash Back,False
+C02288-CARD1,C02288,Visa,Travel,True
+C02289-CARD1,C02289,Visa,Standard,True
+C02289-CARD2,C02289,Mastercard,Rewards,False
+C02289-CARD3,C02289,Mastercard,Standard,False
+C02290-CARD1,C02290,Visa,Cash Back,True
+C02290-CARD2,C02290,Mastercard,Cash Back,False
+C02290-CARD3,C02290,Visa,Cash Back,False
+C02290-CARD4,C02290,Mastercard,Travel,False
+C02291-CARD1,C02291,American Express,Standard,True
+C02291-CARD2,C02291,Visa,Travel,False
+C02292-CARD1,C02292,Discover,Standard,True
+C02292-CARD2,C02292,American Express,Standard,False
+C02293-CARD1,C02293,Visa,Standard,True
+C02294-CARD1,C02294,Mastercard,Standard,True
+C02294-CARD2,C02294,Mastercard,Standard,False
+C02294-CARD3,C02294,Mastercard,Cash Back,False
+C02295-CARD1,C02295,Visa,Cash Back,True
+C02296-CARD1,C02296,Visa,Rewards,True
+C02296-CARD2,C02296,American Express,Standard,False
+C02297-CARD1,C02297,Mastercard,Standard,True
+C02297-CARD2,C02297,Mastercard,Cash Back,False
+C02298-CARD1,C02298,Mastercard,Standard,True
+C02299-CARD1,C02299,Discover,Rewards,True
+C02300-CARD1,C02300,Visa,Standard,True
+C02300-CARD2,C02300,Visa,Rewards,False
+C02301-CARD1,C02301,Mastercard,Standard,True
+C02301-CARD2,C02301,Visa,Travel,False
+C02302-CARD1,C02302,Mastercard,Rewards,True
+C02303-CARD1,C02303,Mastercard,Standard,True
+C02303-CARD2,C02303,Visa,Cash Back,False
+C02304-CARD1,C02304,Mastercard,Rewards,True
+C02304-CARD2,C02304,Visa,Standard,False
+C02304-CARD3,C02304,Mastercard,Cash Back,False
+C02304-CARD4,C02304,Discover,Standard,False
+C02305-CARD1,C02305,Visa,Travel,True
+C02306-CARD1,C02306,Mastercard,Travel,True
+C02306-CARD2,C02306,Discover,Rewards,False
+C02307-CARD1,C02307,Mastercard,Standard,True
+C02307-CARD2,C02307,Visa,Travel,False
+C02308-CARD1,C02308,Discover,Rewards,True
+C02309-CARD1,C02309,American Express,Travel,True
+C02309-CARD2,C02309,Visa,Cash Back,False
+C02310-CARD1,C02310,Visa,Standard,True
+C02311-CARD1,C02311,Visa,Travel,True
+C02312-CARD1,C02312,Mastercard,Cash Back,True
+C02313-CARD1,C02313,Visa,Standard,True
+C02313-CARD2,C02313,Mastercard,Cash Back,False
+C02314-CARD1,C02314,American Express,Rewards,True
+C02314-CARD2,C02314,American Express,Standard,False
+C02315-CARD1,C02315,American Express,Rewards,True
+C02316-CARD1,C02316,Mastercard,Rewards,True
+C02317-CARD1,C02317,Mastercard,Travel,True
+C02318-CARD1,C02318,American Express,Standard,True
+C02319-CARD1,C02319,Visa,Travel,True
+C02319-CARD2,C02319,Visa,Cash Back,False
+C02320-CARD1,C02320,Visa,Standard,True
+C02321-CARD1,C02321,Visa,Rewards,True
+C02321-CARD2,C02321,American Express,Cash Back,False
+C02322-CARD1,C02322,Mastercard,Cash Back,True
+C02323-CARD1,C02323,Visa,Travel,True
+C02323-CARD2,C02323,Mastercard,Standard,False
+C02323-CARD3,C02323,Visa,Cash Back,False
+C02324-CARD1,C02324,Visa,Rewards,True
+C02325-CARD1,C02325,Discover,Cash Back,True
+C02326-CARD1,C02326,Mastercard,Standard,True
+C02327-CARD1,C02327,Visa,Rewards,True
+C02327-CARD2,C02327,Visa,Travel,False
+C02328-CARD1,C02328,Mastercard,Rewards,True
+C02329-CARD1,C02329,Mastercard,Travel,True
+C02329-CARD2,C02329,Discover,Standard,False
+C02329-CARD3,C02329,American Express,Rewards,False
+C02330-CARD1,C02330,Visa,Rewards,True
+C02330-CARD2,C02330,Discover,Travel,False
+C02331-CARD1,C02331,Discover,Standard,True
+C02331-CARD2,C02331,Mastercard,Cash Back,False
+C02331-CARD3,C02331,Visa,Cash Back,False
+C02332-CARD1,C02332,Mastercard,Standard,True
+C02333-CARD1,C02333,Visa,Travel,True
+C02334-CARD1,C02334,American Express,Standard,True
+C02334-CARD2,C02334,Visa,Standard,False
+C02334-CARD3,C02334,Visa,Cash Back,False
+C02335-CARD1,C02335,Visa,Travel,True
+C02335-CARD2,C02335,Visa,Rewards,False
+C02335-CARD3,C02335,Visa,Cash Back,False
+C02336-CARD1,C02336,Visa,Cash Back,True
+C02336-CARD2,C02336,Visa,Cash Back,False
+C02337-CARD1,C02337,Visa,Rewards,True
+C02337-CARD2,C02337,Mastercard,Travel,False
+C02337-CARD3,C02337,Visa,Cash Back,False
+C02338-CARD1,C02338,Mastercard,Standard,True
+C02339-CARD1,C02339,Mastercard,Travel,True
+C02339-CARD2,C02339,Discover,Standard,False
+C02340-CARD1,C02340,Visa,Standard,True
+C02341-CARD1,C02341,Visa,Cash Back,True
+C02341-CARD2,C02341,Visa,Cash Back,False
+C02342-CARD1,C02342,Mastercard,Standard,True
+C02342-CARD2,C02342,Visa,Travel,False
+C02342-CARD3,C02342,Mastercard,Rewards,False
+C02343-CARD1,C02343,Mastercard,Cash Back,True
+C02344-CARD1,C02344,Visa,Rewards,True
+C02345-CARD1,C02345,Discover,Travel,True
+C02345-CARD2,C02345,Visa,Standard,False
+C02346-CARD1,C02346,Discover,Cash Back,True
+C02346-CARD2,C02346,Visa,Rewards,False
+C02347-CARD1,C02347,American Express,Travel,True
+C02348-CARD1,C02348,American Express,Cash Back,True
+C02349-CARD1,C02349,Visa,Travel,True
+C02349-CARD2,C02349,Visa,Cash Back,False
+C02349-CARD3,C02349,Visa,Rewards,False
+C02349-CARD4,C02349,Discover,Rewards,False
+C02350-CARD1,C02350,Mastercard,Rewards,True
+C02350-CARD2,C02350,Visa,Travel,False
+C02350-CARD3,C02350,Mastercard,Standard,False
+C02350-CARD4,C02350,Visa,Cash Back,False
+C02351-CARD1,C02351,Visa,Standard,True
+C02351-CARD2,C02351,Visa,Rewards,False
+C02351-CARD3,C02351,Visa,Standard,False
+C02352-CARD1,C02352,American Express,Cash Back,True
+C02353-CARD1,C02353,Mastercard,Travel,True
+C02354-CARD1,C02354,Visa,Standard,True
+C02354-CARD2,C02354,Visa,Standard,False
+C02354-CARD3,C02354,Visa,Cash Back,False
+C02355-CARD1,C02355,Mastercard,Standard,True
+C02355-CARD2,C02355,Mastercard,Standard,False
+C02355-CARD3,C02355,Discover,Rewards,False
+C02356-CARD1,C02356,Visa,Standard,True
+C02356-CARD2,C02356,Mastercard,Cash Back,False
+C02357-CARD1,C02357,Mastercard,Standard,True
+C02358-CARD1,C02358,Visa,Standard,True
+C02359-CARD1,C02359,Mastercard,Rewards,True
+C02359-CARD2,C02359,Visa,Cash Back,False
+C02360-CARD1,C02360,American Express,Standard,True
+C02360-CARD2,C02360,American Express,Rewards,False
+C02361-CARD1,C02361,Visa,Standard,True
+C02361-CARD2,C02361,Mastercard,Rewards,False
+C02362-CARD1,C02362,American Express,Rewards,True
+C02362-CARD2,C02362,Mastercard,Travel,False
+C02363-CARD1,C02363,American Express,Standard,True
+C02364-CARD1,C02364,Mastercard,Rewards,True
+C02365-CARD1,C02365,Mastercard,Rewards,True
+C02366-CARD1,C02366,Visa,Rewards,True
+C02367-CARD1,C02367,Visa,Travel,True
+C02367-CARD2,C02367,American Express,Cash Back,False
+C02367-CARD3,C02367,American Express,Rewards,False
+C02368-CARD1,C02368,Discover,Standard,True
+C02369-CARD1,C02369,American Express,Cash Back,True
+C02370-CARD1,C02370,Discover,Rewards,True
+C02371-CARD1,C02371,Mastercard,Travel,True
+C02371-CARD2,C02371,Mastercard,Rewards,False
+C02372-CARD1,C02372,Mastercard,Cash Back,True
+C02373-CARD1,C02373,Visa,Cash Back,True
+C02373-CARD2,C02373,Visa,Cash Back,False
+C02373-CARD3,C02373,American Express,Travel,False
+C02373-CARD4,C02373,Visa,Standard,False
+C02374-CARD1,C02374,Mastercard,Cash Back,True
+C02374-CARD2,C02374,Mastercard,Standard,False
+C02375-CARD1,C02375,Visa,Travel,True
+C02375-CARD2,C02375,Visa,Standard,False
+C02376-CARD1,C02376,Visa,Cash Back,True
+C02376-CARD2,C02376,Mastercard,Rewards,False
+C02376-CARD3,C02376,Mastercard,Standard,False
+C02376-CARD4,C02376,Discover,Standard,False
+C02377-CARD1,C02377,American Express,Travel,True
+C02377-CARD2,C02377,Mastercard,Travel,False
+C02378-CARD1,C02378,Visa,Cash Back,True
+C02379-CARD1,C02379,Visa,Rewards,True
+C02379-CARD2,C02379,Visa,Rewards,False
+C02380-CARD1,C02380,Visa,Cash Back,True
+C02381-CARD1,C02381,Visa,Travel,True
+C02382-CARD1,C02382,American Express,Cash Back,True
+C02382-CARD2,C02382,Visa,Rewards,False
+C02382-CARD3,C02382,Mastercard,Standard,False
+C02383-CARD1,C02383,Visa,Cash Back,True
+C02383-CARD2,C02383,Visa,Standard,False
+C02384-CARD1,C02384,Discover,Standard,True
+C02385-CARD1,C02385,Mastercard,Cash Back,True
+C02386-CARD1,C02386,Visa,Travel,True
+C02386-CARD2,C02386,Mastercard,Cash Back,False
+C02386-CARD3,C02386,Mastercard,Rewards,False
+C02386-CARD4,C02386,Visa,Standard,False
+C02387-CARD1,C02387,Visa,Travel,True
+C02388-CARD1,C02388,Discover,Rewards,True
+C02388-CARD2,C02388,American Express,Cash Back,False
+C02389-CARD1,C02389,American Express,Cash Back,True
+C02389-CARD2,C02389,American Express,Cash Back,False
+C02389-CARD3,C02389,Mastercard,Travel,False
+C02389-CARD4,C02389,Mastercard,Rewards,False
+C02390-CARD1,C02390,Visa,Cash Back,True
+C02391-CARD1,C02391,Visa,Cash Back,True
+C02392-CARD1,C02392,Mastercard,Cash Back,True
+C02393-CARD1,C02393,Discover,Rewards,True
+C02394-CARD1,C02394,Visa,Standard,True
+C02395-CARD1,C02395,Visa,Standard,True
+C02395-CARD2,C02395,American Express,Standard,False
+C02395-CARD3,C02395,Visa,Rewards,False
+C02396-CARD1,C02396,Mastercard,Standard,True
+C02397-CARD1,C02397,Visa,Travel,True
+C02397-CARD2,C02397,Visa,Cash Back,False
+C02398-CARD1,C02398,Discover,Cash Back,True
+C02398-CARD2,C02398,Mastercard,Standard,False
+C02399-CARD1,C02399,Mastercard,Rewards,True
+C02400-CARD1,C02400,Visa,Standard,True
+C02401-CARD1,C02401,Mastercard,Travel,True
+C02401-CARD2,C02401,Visa,Standard,False
+C02402-CARD1,C02402,Visa,Standard,True
+C02402-CARD2,C02402,Visa,Rewards,False
+C02402-CARD3,C02402,Visa,Standard,False
+C02403-CARD1,C02403,Mastercard,Cash Back,True
+C02404-CARD1,C02404,Mastercard,Rewards,True
+C02405-CARD1,C02405,Discover,Cash Back,True
+C02405-CARD2,C02405,Visa,Cash Back,False
+C02406-CARD1,C02406,American Express,Cash Back,True
+C02407-CARD1,C02407,Visa,Rewards,True
+C02407-CARD2,C02407,Visa,Rewards,False
+C02408-CARD1,C02408,Mastercard,Standard,True
+C02408-CARD2,C02408,Visa,Standard,False
+C02409-CARD1,C02409,Visa,Travel,True
+C02410-CARD1,C02410,Visa,Standard,True
+C02411-CARD1,C02411,Mastercard,Cash Back,True
+C02411-CARD2,C02411,Visa,Standard,False
+C02412-CARD1,C02412,Visa,Rewards,True
+C02413-CARD1,C02413,Visa,Standard,True
+C02414-CARD1,C02414,Mastercard,Travel,True
+C02414-CARD2,C02414,Visa,Cash Back,False
+C02414-CARD3,C02414,Discover,Travel,False
+C02415-CARD1,C02415,Visa,Standard,True
+C02416-CARD1,C02416,Mastercard,Cash Back,True
+C02417-CARD1,C02417,Mastercard,Rewards,True
+C02418-CARD1,C02418,Mastercard,Cash Back,True
+C02419-CARD1,C02419,American Express,Standard,True
+C02420-CARD1,C02420,Visa,Standard,True
+C02421-CARD1,C02421,Visa,Rewards,True
+C02421-CARD2,C02421,Mastercard,Rewards,False
+C02422-CARD1,C02422,Visa,Standard,True
+C02422-CARD2,C02422,Visa,Rewards,False
+C02422-CARD3,C02422,American Express,Rewards,False
+C02422-CARD4,C02422,Mastercard,Rewards,False
+C02423-CARD1,C02423,Mastercard,Rewards,True
+C02423-CARD2,C02423,Mastercard,Standard,False
+C02424-CARD1,C02424,Visa,Cash Back,True
+C02425-CARD1,C02425,Visa,Cash Back,True
+C02425-CARD2,C02425,Visa,Standard,False
+C02426-CARD1,C02426,Mastercard,Cash Back,True
+C02427-CARD1,C02427,Mastercard,Travel,True
+C02427-CARD2,C02427,Mastercard,Travel,False
+C02427-CARD3,C02427,Discover,Standard,False
+C02428-CARD1,C02428,Mastercard,Rewards,True
+C02428-CARD2,C02428,Visa,Cash Back,False
+C02428-CARD3,C02428,Mastercard,Rewards,False
+C02429-CARD1,C02429,Visa,Travel,True
+C02429-CARD2,C02429,Visa,Rewards,False
+C02430-CARD1,C02430,Visa,Cash Back,True
+C02430-CARD2,C02430,Mastercard,Rewards,False
+C02431-CARD1,C02431,Mastercard,Standard,True
+C02431-CARD2,C02431,Mastercard,Cash Back,False
+C02432-CARD1,C02432,Visa,Cash Back,True
+C02432-CARD2,C02432,Visa,Standard,False
+C02433-CARD1,C02433,American Express,Cash Back,True
+C02433-CARD2,C02433,Visa,Cash Back,False
+C02433-CARD3,C02433,Visa,Rewards,False
+C02433-CARD4,C02433,American Express,Travel,False
+C02434-CARD1,C02434,Discover,Cash Back,True
+C02434-CARD2,C02434,Discover,Rewards,False
+C02435-CARD1,C02435,Visa,Cash Back,True
+C02435-CARD2,C02435,Visa,Rewards,False
+C02435-CARD3,C02435,Visa,Standard,False
+C02436-CARD1,C02436,Mastercard,Standard,True
+C02437-CARD1,C02437,Discover,Standard,True
+C02438-CARD1,C02438,American Express,Standard,True
+C02438-CARD2,C02438,Mastercard,Travel,False
+C02439-CARD1,C02439,Mastercard,Cash Back,True
+C02439-CARD2,C02439,Mastercard,Rewards,False
+C02439-CARD3,C02439,Mastercard,Rewards,False
+C02440-CARD1,C02440,Mastercard,Standard,True
+C02440-CARD2,C02440,Visa,Standard,False
+C02441-CARD1,C02441,Mastercard,Rewards,True
+C02441-CARD2,C02441,Visa,Cash Back,False
+C02442-CARD1,C02442,Visa,Standard,True
+C02442-CARD2,C02442,Visa,Travel,False
+C02443-CARD1,C02443,Mastercard,Standard,True
+C02444-CARD1,C02444,Visa,Standard,True
+C02444-CARD2,C02444,Visa,Cash Back,False
+C02444-CARD3,C02444,Visa,Rewards,False
+C02444-CARD4,C02444,Visa,Rewards,False
+C02445-CARD1,C02445,American Express,Rewards,True
+C02445-CARD2,C02445,American Express,Standard,False
+C02446-CARD1,C02446,Mastercard,Cash Back,True
+C02446-CARD2,C02446,Mastercard,Rewards,False
+C02447-CARD1,C02447,Visa,Travel,True
+C02448-CARD1,C02448,Mastercard,Rewards,True
+C02449-CARD1,C02449,Visa,Standard,True
+C02449-CARD2,C02449,Visa,Rewards,False
+C02450-CARD1,C02450,Visa,Rewards,True
+C02451-CARD1,C02451,Mastercard,Standard,True
+C02451-CARD2,C02451,Visa,Cash Back,False
+C02452-CARD1,C02452,Mastercard,Cash Back,True
+C02453-CARD1,C02453,American Express,Cash Back,True
+C02454-CARD1,C02454,Discover,Standard,True
+C02455-CARD1,C02455,Visa,Standard,True
+C02455-CARD2,C02455,Visa,Travel,False
+C02456-CARD1,C02456,Visa,Rewards,True
+C02456-CARD2,C02456,Visa,Standard,False
+C02456-CARD3,C02456,American Express,Standard,False
+C02457-CARD1,C02457,Visa,Standard,True
+C02457-CARD2,C02457,Mastercard,Standard,False
+C02457-CARD3,C02457,Discover,Rewards,False
+C02458-CARD1,C02458,Visa,Rewards,True
+C02459-CARD1,C02459,Mastercard,Rewards,True
+C02459-CARD2,C02459,Mastercard,Travel,False
+C02460-CARD1,C02460,Mastercard,Rewards,True
+C02460-CARD2,C02460,American Express,Cash Back,False
+C02460-CARD3,C02460,American Express,Travel,False
+C02461-CARD1,C02461,Mastercard,Cash Back,True
+C02461-CARD2,C02461,American Express,Standard,False
+C02461-CARD3,C02461,Visa,Cash Back,False
+C02462-CARD1,C02462,Discover,Standard,True
+C02463-CARD1,C02463,Visa,Travel,True
+C02463-CARD2,C02463,Visa,Rewards,False
+C02463-CARD3,C02463,Visa,Rewards,False
+C02464-CARD1,C02464,American Express,Rewards,True
+C02465-CARD1,C02465,Visa,Standard,True
+C02465-CARD2,C02465,Visa,Rewards,False
+C02466-CARD1,C02466,Discover,Standard,True
+C02466-CARD2,C02466,Mastercard,Rewards,False
+C02466-CARD3,C02466,Visa,Rewards,False
+C02467-CARD1,C02467,Visa,Cash Back,True
+C02467-CARD2,C02467,Visa,Cash Back,False
+C02467-CARD3,C02467,Visa,Cash Back,False
+C02468-CARD1,C02468,American Express,Cash Back,True
+C02469-CARD1,C02469,Discover,Rewards,True
+C02470-CARD1,C02470,Visa,Standard,True
+C02471-CARD1,C02471,Mastercard,Standard,True
+C02472-CARD1,C02472,American Express,Rewards,True
+C02472-CARD2,C02472,American Express,Standard,False
+C02472-CARD3,C02472,Visa,Rewards,False
+C02472-CARD4,C02472,Mastercard,Cash Back,False
+C02473-CARD1,C02473,Visa,Travel,True
+C02473-CARD2,C02473,Visa,Rewards,False
+C02473-CARD3,C02473,American Express,Standard,False
+C02474-CARD1,C02474,American Express,Standard,True
+C02474-CARD2,C02474,American Express,Rewards,False
+C02475-CARD1,C02475,Mastercard,Standard,True
+C02475-CARD2,C02475,Mastercard,Cash Back,False
+C02476-CARD1,C02476,Visa,Cash Back,True
+C02477-CARD1,C02477,American Express,Rewards,True
+C02477-CARD2,C02477,Visa,Travel,False
+C02478-CARD1,C02478,Visa,Rewards,True
+C02479-CARD1,C02479,Visa,Travel,True
+C02480-CARD1,C02480,Mastercard,Standard,True
+C02480-CARD2,C02480,American Express,Rewards,False
+C02480-CARD3,C02480,Visa,Rewards,False
+C02480-CARD4,C02480,Mastercard,Cash Back,False
+C02481-CARD1,C02481,Visa,Travel,True
+C02481-CARD2,C02481,Visa,Standard,False
+C02482-CARD1,C02482,Mastercard,Rewards,True
+C02482-CARD2,C02482,Visa,Travel,False
+C02483-CARD1,C02483,Visa,Standard,True
+C02483-CARD2,C02483,American Express,Cash Back,False
+C02484-CARD1,C02484,Visa,Rewards,True
+C02484-CARD2,C02484,Mastercard,Standard,False
+C02485-CARD1,C02485,Mastercard,Standard,True
+C02486-CARD1,C02486,Visa,Standard,True
+C02487-CARD1,C02487,Visa,Rewards,True
+C02487-CARD2,C02487,Mastercard,Rewards,False
+C02488-CARD1,C02488,American Express,Cash Back,True
+C02489-CARD1,C02489,Mastercard,Cash Back,True
+C02489-CARD2,C02489,Mastercard,Cash Back,False
+C02489-CARD3,C02489,Mastercard,Standard,False
+C02490-CARD1,C02490,American Express,Rewards,True
+C02490-CARD2,C02490,Visa,Travel,False
+C02490-CARD3,C02490,Mastercard,Cash Back,False
+C02490-CARD4,C02490,Visa,Standard,False
+C02491-CARD1,C02491,Visa,Rewards,True
+C02491-CARD2,C02491,Mastercard,Travel,False
+C02491-CARD3,C02491,Visa,Standard,False
+C02492-CARD1,C02492,Visa,Cash Back,True
+C02493-CARD1,C02493,Discover,Travel,True
+C02493-CARD2,C02493,Visa,Cash Back,False
+C02493-CARD3,C02493,Visa,Rewards,False
+C02494-CARD1,C02494,Mastercard,Cash Back,True
+C02495-CARD1,C02495,Visa,Rewards,True
+C02496-CARD1,C02496,Visa,Rewards,True
+C02497-CARD1,C02497,Mastercard,Travel,True
+C02497-CARD2,C02497,Mastercard,Travel,False
+C02498-CARD1,C02498,Mastercard,Standard,True
+C02499-CARD1,C02499,Mastercard,Travel,True
+C02499-CARD2,C02499,Visa,Standard,False
+C02500-CARD1,C02500,Visa,Cash Back,True
+C02500-CARD2,C02500,American Express,Travel,False

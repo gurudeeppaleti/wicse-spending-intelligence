@@ -1,0 +1,2501 @@
+customer_id,home_city,home_state,country,customer_segment,monthly_spending_target_usd
+C00001,Boston,MA,US,family,1475.73
+C00002,Phoenix,AZ,US,everyday,1828.89
+C00003,Las Vegas,NV,US,budget,2232.61
+C00004,Austin,TX,US,everyday,1740.46
+C00005,Austin,TX,US,everyday,2097.75
+C00006,Seattle,WA,US,everyday,1200.0
+C00007,Nashville,TN,US,everyday,3885.57
+C00008,Austin,TX,US,budget,2495.46
+C00009,Fort Worth,TX,US,budget,3496.23
+C00010,Philadelphia,PA,US,everyday,2749.02
+C00011,Columbus,OH,US,everyday,5438.85
+C00012,Boston,MA,US,shopping_heavy,2545.66
+C00013,Philadelphia,PA,US,family,4931.05
+C00014,Philadelphia,PA,US,shopping_heavy,2702.31
+C00015,Las Vegas,NV,US,everyday,1377.83
+C00016,Indianapolis,IN,US,travel_heavy,2020.07
+C00017,Baltimore,MD,US,everyday,1562.81
+C00018,Seattle,WA,US,budget,1544.97
+C00019,Los Angeles,CA,US,everyday,3046.67
+C00020,Portland,OR,US,budget,5288.77
+C00021,Tampa,FL,US,family,3004.08
+C00022,Philadelphia,PA,US,everyday,2068.89
+C00023,New York,NY,US,shopping_heavy,3010.73
+C00024,Washington,DC,US,family,1592.47
+C00025,Los Angeles,CA,US,family,3075.94
+C00026,Gainesville,FL,US,shopping_heavy,2919.63
+C00027,San Antonio,TX,US,everyday,1358.38
+C00028,Boston,MA,US,family,1680.87
+C00029,Austin,TX,US,family,2934.29
+C00030,San Antonio,TX,US,everyday,1543.92
+C00031,Miami,FL,US,budget,2377.2
+C00032,Denver,CO,US,budget,1876.26
+C00033,Orlando,FL,US,shopping_heavy,3992.47
+C00034,San Antonio,TX,US,everyday,3248.52
+C00035,Los Angeles,CA,US,family,2590.44
+C00036,Boston,MA,US,budget,2343.96
+C00037,Nashville,TN,US,shopping_heavy,2274.95
+C00038,Las Vegas,NV,US,everyday,3966.03
+C00039,Boston,MA,US,everyday,4401.5
+C00040,Philadelphia,PA,US,everyday,5099.03
+C00041,Boston,MA,US,budget,1548.56
+C00042,Portland,OR,US,everyday,2357.12
+C00043,San Antonio,TX,US,everyday,2102.09
+C00044,Charlotte,NC,US,everyday,1534.72
+C00045,Columbus,OH,US,everyday,3955.28
+C00046,Philadelphia,PA,US,everyday,4846.34
+C00047,Orlando,FL,US,everyday,2813.73
+C00048,Los Angeles,CA,US,travel_heavy,1200.0
+C00049,Orlando,FL,US,budget,2005.68
+C00050,Las Vegas,NV,US,everyday,2775.46
+C00051,Detroit,MI,US,budget,3712.77
+C00052,Houston,TX,US,family,4902.46
+C00053,Phoenix,AZ,US,budget,2461.7
+C00054,Denver,CO,US,everyday,1847.63
+C00055,Boston,MA,US,family,2491.86
+C00056,Raleigh,NC,US,everyday,2218.45
+C00057,Boston,MA,US,travel_heavy,3867.47
+C00058,Austin,TX,US,budget,2617.13
+C00059,Gainesville,FL,US,everyday,2422.82
+C00060,Portland,OR,US,family,1745.64
+C00061,Chicago,IL,US,everyday,3180.39
+C00062,Austin,TX,US,budget,2336.97
+C00063,Orlando,FL,US,family,1713.21
+C00064,New York,NY,US,everyday,2783.78
+C00065,Houston,TX,US,family,1845.36
+C00066,San Antonio,TX,US,everyday,2350.74
+C00067,San Antonio,TX,US,everyday,2629.83
+C00068,Austin,TX,US,shopping_heavy,3255.86
+C00069,Orlando,FL,US,shopping_heavy,2597.51
+C00070,Orlando,FL,US,travel_heavy,3405.82
+C00071,Charlotte,NC,US,everyday,4116.89
+C00072,Indianapolis,IN,US,everyday,1472.38
+C00073,Detroit,MI,US,everyday,2050.23
+C00074,New York,NY,US,budget,4665.73
+C00075,Atlanta,GA,US,everyday,2507.97
+C00076,Austin,TX,US,everyday,4040.65
+C00077,Boston,MA,US,everyday,2775.79
+C00078,Orlando,FL,US,shopping_heavy,3373.77
+C00079,Charlotte,NC,US,shopping_heavy,2294.59
+C00080,Denver,CO,US,budget,3284.54
+C00081,Austin,TX,US,budget,2704.41
+C00082,Chicago,IL,US,family,2436.9
+C00083,Chicago,IL,US,shopping_heavy,1200.0
+C00084,Los Angeles,CA,US,family,4768.35
+C00085,Las Vegas,NV,US,everyday,4873.48
+C00086,Fort Worth,TX,US,everyday,1299.34
+C00087,Portland,OR,US,everyday,4037.11
+C00088,Seattle,WA,US,everyday,1289.96
+C00089,New York,NY,US,budget,3294.14
+C00090,Orlando,FL,US,travel_heavy,5521.27
+C00091,Baltimore,MD,US,budget,2440.37
+C00092,Boston,MA,US,everyday,2972.06
+C00093,Detroit,MI,US,everyday,5489.33
+C00094,Columbus,OH,US,shopping_heavy,3152.5
+C00095,Chicago,IL,US,budget,3293.01
+C00096,Atlanta,GA,US,shopping_heavy,2301.72
+C00097,Raleigh,NC,US,family,2624.76
+C00098,Dallas,TX,US,family,3170.23
+C00099,Boston,MA,US,family,4434.11
+C00100,Indianapolis,IN,US,everyday,2014.75
+C00101,Orlando,FL,US,shopping_heavy,3106.45
+C00102,Boston,MA,US,budget,2308.54
+C00103,New York,NY,US,family,3742.26
+C00104,Seattle,WA,US,budget,8500.0
+C00105,Detroit,MI,US,shopping_heavy,2061.5
+C00106,Portland,OR,US,shopping_heavy,1344.69
+C00107,San Diego,CA,US,shopping_heavy,1200.0
+C00108,Denver,CO,US,everyday,3320.79
+C00109,Washington,DC,US,travel_heavy,3944.56
+C00110,Austin,TX,US,travel_heavy,5495.09
+C00111,Columbus,OH,US,travel_heavy,3526.66
+C00112,Houston,TX,US,budget,1687.44
+C00113,Orlando,FL,US,everyday,2397.16
+C00114,Denver,CO,US,everyday,2447.45
+C00115,Boston,MA,US,shopping_heavy,2278.55
+C00116,Nashville,TN,US,everyday,2433.31
+C00117,Boston,MA,US,everyday,4725.9
+C00118,Denver,CO,US,everyday,5138.65
+C00119,Columbus,OH,US,everyday,1661.51
+C00120,Austin,TX,US,budget,1200.0
+C00121,Washington,DC,US,everyday,1613.39
+C00122,Houston,TX,US,everyday,7343.1
+C00123,Phoenix,AZ,US,family,3050.14
+C00124,Raleigh,NC,US,budget,1425.52
+C00125,Houston,TX,US,budget,4563.0
+C00126,Raleigh,NC,US,family,3202.29
+C00127,Austin,TX,US,everyday,4479.47
+C00128,San Diego,CA,US,everyday,8500.0
+C00129,Austin,TX,US,travel_heavy,2179.32
+C00130,Dallas,TX,US,everyday,1957.17
+C00131,Raleigh,NC,US,everyday,2718.79
+C00132,New York,NY,US,everyday,1508.24
+C00133,Dallas,TX,US,everyday,4067.54
+C00134,Denver,CO,US,budget,2639.87
+C00135,San Antonio,TX,US,everyday,1436.82
+C00136,Seattle,WA,US,everyday,1736.17
+C00137,Austin,TX,US,everyday,4010.59
+C00138,Columbus,OH,US,shopping_heavy,4856.41
+C00139,Houston,TX,US,budget,2105.4
+C00140,Baltimore,MD,US,everyday,2253.37
+C00141,Chicago,IL,US,budget,2062.95
+C00142,Jacksonville,FL,US,budget,2745.61
+C00143,Orlando,FL,US,everyday,1556.07
+C00144,Jacksonville,FL,US,everyday,4170.63
+C00145,Portland,OR,US,everyday,1654.12
+C00146,Phoenix,AZ,US,everyday,4554.26
+C00147,Portland,OR,US,budget,4049.13
+C00148,Philadelphia,PA,US,budget,1589.8
+C00149,Seattle,WA,US,everyday,2737.42
+C00150,Boston,MA,US,travel_heavy,2095.46
+C00151,Boston,MA,US,shopping_heavy,1791.5
+C00152,Los Angeles,CA,US,travel_heavy,2958.03
+C00153,Washington,DC,US,everyday,7410.88
+C00154,Boston,MA,US,travel_heavy,2155.33
+C00155,Boston,MA,US,everyday,2102.48
+C00156,Detroit,MI,US,family,3943.28
+C00157,New York,NY,US,shopping_heavy,3042.02
+C00158,Los Angeles,CA,US,everyday,3604.59
+C00159,Raleigh,NC,US,everyday,7660.36
+C00160,New York,NY,US,everyday,2695.21
+C00161,Seattle,WA,US,travel_heavy,3809.82
+C00162,Tampa,FL,US,shopping_heavy,3573.24
+C00163,Houston,TX,US,shopping_heavy,3191.76
+C00164,New York,NY,US,everyday,1680.77
+C00165,Dallas,TX,US,budget,3685.9
+C00166,Tampa,FL,US,family,6843.37
+C00167,Austin,TX,US,everyday,1282.77
+C00168,Raleigh,NC,US,shopping_heavy,2155.87
+C00169,Portland,OR,US,family,2943.7
+C00170,Boston,MA,US,everyday,2335.48
+C00171,Denver,CO,US,shopping_heavy,2708.11
+C00172,Seattle,WA,US,everyday,3265.42
+C00173,Indianapolis,IN,US,travel_heavy,1462.3
+C00174,Baltimore,MD,US,budget,2582.26
+C00175,Charlotte,NC,US,everyday,3996.62
+C00176,Houston,TX,US,everyday,3425.67
+C00177,Fort Worth,TX,US,everyday,3119.12
+C00178,Detroit,MI,US,family,1568.88
+C00179,Nashville,TN,US,everyday,3155.48
+C00180,San Diego,CA,US,family,1718.28
+C00181,San Antonio,TX,US,family,6558.43
+C00182,Fort Worth,TX,US,everyday,2406.03
+C00183,Jacksonville,FL,US,shopping_heavy,3136.65
+C00184,Washington,DC,US,budget,2001.15
+C00185,Dallas,TX,US,family,2856.03
+C00186,Dallas,TX,US,everyday,8500.0
+C00187,Philadelphia,PA,US,everyday,4306.45
+C00188,Dallas,TX,US,shopping_heavy,2579.33
+C00189,Philadelphia,PA,US,shopping_heavy,2193.1
+C00190,Seattle,WA,US,everyday,2012.89
+C00191,Baltimore,MD,US,shopping_heavy,8500.0
+C00192,Charlotte,NC,US,family,2687.58
+C00193,Tampa,FL,US,family,5466.92
+C00194,Miami,FL,US,budget,2690.21
+C00195,Washington,DC,US,budget,4744.59
+C00196,San Diego,CA,US,shopping_heavy,4420.63
+C00197,Portland,OR,US,everyday,2482.82
+C00198,Seattle,WA,US,travel_heavy,3095.67
+C00199,Los Angeles,CA,US,everyday,4607.37
+C00200,Raleigh,NC,US,everyday,2139.97
+C00201,Denver,CO,US,everyday,3787.01
+C00202,Raleigh,NC,US,travel_heavy,4749.95
+C00203,San Antonio,TX,US,travel_heavy,1996.68
+C00204,Gainesville,FL,US,everyday,1698.56
+C00205,Fort Worth,TX,US,everyday,2248.5
+C00206,Washington,DC,US,everyday,4059.13
+C00207,Phoenix,AZ,US,travel_heavy,1743.86
+C00208,Jacksonville,FL,US,shopping_heavy,4609.78
+C00209,Detroit,MI,US,everyday,3589.71
+C00210,Tampa,FL,US,everyday,1727.17
+C00211,Phoenix,AZ,US,everyday,2173.0
+C00212,Miami,FL,US,travel_heavy,3302.39
+C00213,Tampa,FL,US,everyday,5168.68
+C00214,Detroit,MI,US,travel_heavy,8500.0
+C00215,Portland,OR,US,shopping_heavy,3877.57
+C00216,Columbus,OH,US,everyday,7311.18
+C00217,Seattle,WA,US,everyday,2886.56
+C00218,Phoenix,AZ,US,shopping_heavy,1681.05
+C00219,Nashville,TN,US,everyday,3551.52
+C00220,Washington,DC,US,everyday,3231.41
+C00221,Las Vegas,NV,US,everyday,2269.89
+C00222,Orlando,FL,US,budget,3369.47
+C00223,Baltimore,MD,US,family,3622.2
+C00224,Washington,DC,US,everyday,2973.53
+C00225,Nashville,TN,US,everyday,4461.86
+C00226,Raleigh,NC,US,budget,3348.55
+C00227,Las Vegas,NV,US,everyday,2600.81
+C00228,Las Vegas,NV,US,everyday,2006.65
+C00229,Philadelphia,PA,US,everyday,3344.87
+C00230,San Diego,CA,US,family,2514.76
+C00231,Orlando,FL,US,budget,1200.0
+C00232,Austin,TX,US,everyday,1680.76
+C00233,Las Vegas,NV,US,budget,2605.04
+C00234,Portland,OR,US,everyday,5215.39
+C00235,Austin,TX,US,everyday,3548.58
+C00236,Orlando,FL,US,everyday,2126.52
+C00237,Tampa,FL,US,travel_heavy,5183.05
+C00238,Las Vegas,NV,US,family,4123.15
+C00239,Dallas,TX,US,everyday,3347.61
+C00240,Baltimore,MD,US,everyday,3718.58
+C00241,San Antonio,TX,US,family,2980.56
+C00242,Atlanta,GA,US,everyday,3402.21
+C00243,Orlando,FL,US,shopping_heavy,3483.18
+C00244,Atlanta,GA,US,family,4263.84
+C00245,Phoenix,AZ,US,everyday,3877.74
+C00246,Washington,DC,US,family,3819.47
+C00247,Orlando,FL,US,budget,6328.72
+C00248,Austin,TX,US,everyday,3731.29
+C00249,Denver,CO,US,family,1396.79
+C00250,Raleigh,NC,US,budget,3082.2
+C00251,Orlando,FL,US,travel_heavy,2290.54
+C00252,Houston,TX,US,travel_heavy,4432.93
+C00253,Indianapolis,IN,US,everyday,4096.46
+C00254,Tampa,FL,US,everyday,2323.36
+C00255,Portland,OR,US,everyday,2274.43
+C00256,Raleigh,NC,US,shopping_heavy,1377.96
+C00257,San Diego,CA,US,travel_heavy,2338.8
+C00258,Indianapolis,IN,US,everyday,1200.0
+C00259,Tampa,FL,US,travel_heavy,2644.2
+C00260,Las Vegas,NV,US,everyday,4282.66
+C00261,Dallas,TX,US,everyday,3252.16
+C00262,Seattle,WA,US,budget,2983.9
+C00263,Miami,FL,US,everyday,4403.76
+C00264,Austin,TX,US,family,3113.78
+C00265,Phoenix,AZ,US,everyday,2849.1
+C00266,Columbus,OH,US,everyday,2090.33
+C00267,Austin,TX,US,everyday,1689.92
+C00268,Las Vegas,NV,US,everyday,4055.05
+C00269,Boston,MA,US,shopping_heavy,2728.82
+C00270,San Antonio,TX,US,budget,1643.0
+C00271,San Diego,CA,US,everyday,1675.09
+C00272,Chicago,IL,US,everyday,2568.68
+C00273,Atlanta,GA,US,family,3156.36
+C00274,San Antonio,TX,US,everyday,2279.81
+C00275,Austin,TX,US,travel_heavy,3213.7
+C00276,Detroit,MI,US,budget,5643.54
+C00277,Seattle,WA,US,everyday,1577.22
+C00278,New York,NY,US,everyday,1596.71
+C00279,Denver,CO,US,travel_heavy,1654.7
+C00280,Houston,TX,US,everyday,3040.35
+C00281,Detroit,MI,US,everyday,3073.38
+C00282,Seattle,WA,US,budget,2938.65
+C00283,Nashville,TN,US,shopping_heavy,3423.17
+C00284,Detroit,MI,US,shopping_heavy,3207.94
+C00285,Houston,TX,US,everyday,3480.65
+C00286,Los Angeles,CA,US,everyday,2375.72
+C00287,Houston,TX,US,shopping_heavy,2973.95
+C00288,Detroit,MI,US,everyday,2875.45
+C00289,San Diego,CA,US,everyday,2349.15
+C00290,Charlotte,NC,US,family,3137.48
+C00291,Atlanta,GA,US,travel_heavy,2298.45
+C00292,Nashville,TN,US,family,2754.72
+C00293,San Antonio,TX,US,family,4369.57
+C00294,Houston,TX,US,everyday,3646.4
+C00295,San Antonio,TX,US,everyday,2893.31
+C00296,Detroit,MI,US,everyday,2532.79
+C00297,Philadelphia,PA,US,everyday,2741.68
+C00298,Boston,MA,US,everyday,2782.19
+C00299,Tampa,FL,US,travel_heavy,2288.27
+C00300,San Diego,CA,US,travel_heavy,3197.34
+C00301,Seattle,WA,US,everyday,4765.85
+C00302,Orlando,FL,US,everyday,2455.73
+C00303,Los Angeles,CA,US,budget,2147.77
+C00304,Dallas,TX,US,travel_heavy,4066.02
+C00305,Boston,MA,US,budget,2817.37
+C00306,Denver,CO,US,everyday,1200.0
+C00307,San Antonio,TX,US,travel_heavy,2263.07
+C00308,Chicago,IL,US,everyday,2321.48
+C00309,Austin,TX,US,budget,2916.69
+C00310,Tampa,FL,US,travel_heavy,3083.96
+C00311,Portland,OR,US,everyday,2562.24
+C00312,Baltimore,MD,US,travel_heavy,1538.09
+C00313,Tampa,FL,US,budget,3047.22
+C00314,Detroit,MI,US,family,3214.73
+C00315,Gainesville,FL,US,everyday,3705.19
+C00316,Seattle,WA,US,everyday,1598.28
+C00317,Miami,FL,US,everyday,1565.45
+C00318,Jacksonville,FL,US,everyday,1654.75
+C00319,San Diego,CA,US,travel_heavy,2803.18
+C00320,San Antonio,TX,US,everyday,3986.49
+C00321,Atlanta,GA,US,family,1200.0
+C00322,Boston,MA,US,shopping_heavy,2608.8
+C00323,Orlando,FL,US,travel_heavy,6296.8
+C00324,Charlotte,NC,US,family,1307.52
+C00325,Denver,CO,US,everyday,5480.18
+C00326,Chicago,IL,US,everyday,1200.0
+C00327,Los Angeles,CA,US,budget,4160.64
+C00328,Charlotte,NC,US,shopping_heavy,2053.38
+C00329,Chicago,IL,US,everyday,2980.52
+C00330,Seattle,WA,US,everyday,2893.84
+C00331,Fort Worth,TX,US,budget,5768.05
+C00332,Gainesville,FL,US,everyday,3946.84
+C00333,Seattle,WA,US,budget,4857.35
+C00334,Miami,FL,US,family,5225.64
+C00335,Indianapolis,IN,US,budget,3523.05
+C00336,Fort Worth,TX,US,everyday,5035.31
+C00337,Houston,TX,US,everyday,3403.98
+C00338,Dallas,TX,US,budget,3107.59
+C00339,Boston,MA,US,budget,2862.63
+C00340,Portland,OR,US,travel_heavy,2284.27
+C00341,Gainesville,FL,US,family,2527.19
+C00342,San Diego,CA,US,budget,1316.13
+C00343,Jacksonville,FL,US,everyday,2551.66
+C00344,Chicago,IL,US,everyday,2493.46
+C00345,Orlando,FL,US,everyday,2660.68
+C00346,Phoenix,AZ,US,shopping_heavy,5291.2
+C00347,Los Angeles,CA,US,everyday,2588.53
+C00348,Nashville,TN,US,family,1868.2
+C00349,Portland,OR,US,shopping_heavy,3431.26
+C00350,San Diego,CA,US,budget,7936.19
+C00351,Nashville,TN,US,shopping_heavy,2165.35
+C00352,Columbus,OH,US,family,4359.2
+C00353,Raleigh,NC,US,shopping_heavy,2957.38
+C00354,Detroit,MI,US,budget,3479.59
+C00355,Columbus,OH,US,everyday,2124.94
+C00356,Baltimore,MD,US,shopping_heavy,2531.26
+C00357,San Antonio,TX,US,everyday,3123.61
+C00358,Jacksonville,FL,US,everyday,5805.19
+C00359,Gainesville,FL,US,everyday,2577.76
+C00360,Los Angeles,CA,US,travel_heavy,3449.2
+C00361,Atlanta,GA,US,travel_heavy,5053.99
+C00362,Phoenix,AZ,US,everyday,2934.23
+C00363,Los Angeles,CA,US,everyday,8500.0
+C00364,Houston,TX,US,budget,4440.46
+C00365,Chicago,IL,US,travel_heavy,1647.6
+C00366,Dallas,TX,US,everyday,1542.25
+C00367,Phoenix,AZ,US,everyday,1584.88
+C00368,Austin,TX,US,everyday,1773.45
+C00369,Las Vegas,NV,US,everyday,1918.52
+C00370,Chicago,IL,US,budget,2228.57
+C00371,Charlotte,NC,US,travel_heavy,8500.0
+C00372,Las Vegas,NV,US,family,3215.25
+C00373,Austin,TX,US,travel_heavy,3064.15
+C00374,San Diego,CA,US,family,2305.14
+C00375,New York,NY,US,travel_heavy,1948.03
+C00376,Denver,CO,US,everyday,1311.41
+C00377,Gainesville,FL,US,everyday,2412.35
+C00378,Boston,MA,US,budget,2792.66
+C00379,San Antonio,TX,US,everyday,3690.2
+C00380,Nashville,TN,US,budget,1200.0
+C00381,Orlando,FL,US,everyday,2818.46
+C00382,Charlotte,NC,US,everyday,3704.97
+C00383,Los Angeles,CA,US,budget,5191.2
+C00384,Miami,FL,US,everyday,3416.63
+C00385,Raleigh,NC,US,family,3755.73
+C00386,Atlanta,GA,US,budget,4327.91
+C00387,Tampa,FL,US,budget,1518.34
+C00388,Jacksonville,FL,US,family,1839.53
+C00389,Gainesville,FL,US,everyday,2473.26
+C00390,Washington,DC,US,travel_heavy,2746.53
+C00391,Jacksonville,FL,US,shopping_heavy,3648.3
+C00392,Atlanta,GA,US,everyday,3018.45
+C00393,Austin,TX,US,everyday,1200.0
+C00394,Detroit,MI,US,budget,1859.29
+C00395,Indianapolis,IN,US,travel_heavy,1397.48
+C00396,San Diego,CA,US,everyday,7742.01
+C00397,Gainesville,FL,US,family,3978.36
+C00398,San Diego,CA,US,budget,2483.84
+C00399,Gainesville,FL,US,shopping_heavy,1803.84
+C00400,Orlando,FL,US,everyday,3205.09
+C00401,Indianapolis,IN,US,everyday,1975.64
+C00402,Columbus,OH,US,everyday,1325.5
+C00403,Raleigh,NC,US,travel_heavy,2352.16
+C00404,Nashville,TN,US,shopping_heavy,2387.71
+C00405,Miami,FL,US,shopping_heavy,2796.0
+C00406,Detroit,MI,US,budget,1835.8
+C00407,Raleigh,NC,US,everyday,1883.66
+C00408,Houston,TX,US,shopping_heavy,3788.9
+C00409,Los Angeles,CA,US,family,1786.19
+C00410,Detroit,MI,US,shopping_heavy,2925.84
+C00411,Seattle,WA,US,family,4449.59
+C00412,Baltimore,MD,US,budget,7101.25
+C00413,Charlotte,NC,US,shopping_heavy,4334.4
+C00414,Phoenix,AZ,US,everyday,2466.36
+C00415,Miami,FL,US,travel_heavy,1223.78
+C00416,Philadelphia,PA,US,everyday,2270.09
+C00417,Indianapolis,IN,US,travel_heavy,4470.21
+C00418,Detroit,MI,US,family,3360.32
+C00419,New York,NY,US,everyday,2345.2
+C00420,Columbus,OH,US,budget,2067.21
+C00421,Jacksonville,FL,US,family,1508.99
+C00422,Miami,FL,US,everyday,5207.83
+C00423,New York,NY,US,everyday,3653.14
+C00424,Miami,FL,US,family,2334.38
+C00425,Atlanta,GA,US,travel_heavy,2522.6
+C00426,Orlando,FL,US,family,2639.9
+C00427,Miami,FL,US,shopping_heavy,2494.2
+C00428,Phoenix,AZ,US,everyday,3997.84
+C00429,Fort Worth,TX,US,budget,2120.16
+C00430,Tampa,FL,US,shopping_heavy,2073.64
+C00431,Los Angeles,CA,US,everyday,1800.94
+C00432,Houston,TX,US,budget,5571.53
+C00433,Philadelphia,PA,US,everyday,3980.38
+C00434,Miami,FL,US,shopping_heavy,3353.24
+C00435,Gainesville,FL,US,travel_heavy,4104.64
+C00436,San Diego,CA,US,budget,1920.78
+C00437,Philadelphia,PA,US,everyday,3193.67
+C00438,Austin,TX,US,budget,2153.65
+C00439,Tampa,FL,US,budget,1515.13
+C00440,Atlanta,GA,US,travel_heavy,3727.78
+C00441,Charlotte,NC,US,shopping_heavy,2995.39
+C00442,Orlando,FL,US,everyday,2396.92
+C00443,Fort Worth,TX,US,shopping_heavy,2545.32
+C00444,Austin,TX,US,travel_heavy,3665.07
+C00445,Atlanta,GA,US,everyday,1633.14
+C00446,Fort Worth,TX,US,everyday,2421.03
+C00447,Atlanta,GA,US,everyday,1438.18
+C00448,Gainesville,FL,US,budget,1509.23
+C00449,Baltimore,MD,US,family,2071.99
+C00450,Boston,MA,US,everyday,2727.61
+C00451,Baltimore,MD,US,everyday,2668.02
+C00452,Orlando,FL,US,budget,2572.33
+C00453,Houston,TX,US,budget,1882.91
+C00454,Phoenix,AZ,US,shopping_heavy,2404.29
+C00455,Dallas,TX,US,everyday,1200.0
+C00456,Denver,CO,US,travel_heavy,1950.33
+C00457,Jacksonville,FL,US,everyday,2816.94
+C00458,Tampa,FL,US,budget,1494.31
+C00459,Gainesville,FL,US,budget,6163.65
+C00460,Charlotte,NC,US,budget,1645.51
+C00461,Austin,TX,US,everyday,3971.62
+C00462,Las Vegas,NV,US,everyday,1686.86
+C00463,Philadelphia,PA,US,budget,3818.13
+C00464,San Antonio,TX,US,family,5314.66
+C00465,Miami,FL,US,budget,5885.01
+C00466,Columbus,OH,US,everyday,6426.12
+C00467,Boston,MA,US,everyday,4256.25
+C00468,Houston,TX,US,family,4332.51
+C00469,Indianapolis,IN,US,budget,1819.94
+C00470,Dallas,TX,US,everyday,1779.43
+C00471,Chicago,IL,US,shopping_heavy,3481.83
+C00472,Atlanta,GA,US,shopping_heavy,1950.27
+C00473,Los Angeles,CA,US,everyday,1973.54
+C00474,Las Vegas,NV,US,travel_heavy,2198.42
+C00475,Portland,OR,US,everyday,4738.73
+C00476,New York,NY,US,travel_heavy,5531.18
+C00477,Phoenix,AZ,US,everyday,2144.91
+C00478,Nashville,TN,US,everyday,1957.14
+C00479,Philadelphia,PA,US,family,2288.98
+C00480,Miami,FL,US,shopping_heavy,3474.29
+C00481,Indianapolis,IN,US,everyday,2683.98
+C00482,Indianapolis,IN,US,budget,1971.95
+C00483,Miami,FL,US,family,4339.9
+C00484,Columbus,OH,US,family,1762.58
+C00485,Charlotte,NC,US,everyday,1802.42
+C00486,Indianapolis,IN,US,family,1411.61
+C00487,Los Angeles,CA,US,everyday,1200.0
+C00488,Raleigh,NC,US,everyday,2906.36
+C00489,Indianapolis,IN,US,shopping_heavy,3346.9
+C00490,Chicago,IL,US,everyday,4058.76
+C00491,Phoenix,AZ,US,budget,3602.83
+C00492,Gainesville,FL,US,everyday,4165.53
+C00493,Seattle,WA,US,everyday,2468.15
+C00494,Fort Worth,TX,US,everyday,2830.82
+C00495,Denver,CO,US,family,2926.33
+C00496,Washington,DC,US,budget,5623.25
+C00497,Philadelphia,PA,US,family,4385.31
+C00498,Philadelphia,PA,US,budget,2733.48
+C00499,Los Angeles,CA,US,everyday,1584.56
+C00500,Dallas,TX,US,everyday,2338.19
+C00501,Los Angeles,CA,US,family,4824.13
+C00502,Dallas,TX,US,everyday,3435.45
+C00503,Seattle,WA,US,family,2024.54
+C00504,Gainesville,FL,US,everyday,4210.56
+C00505,Phoenix,AZ,US,family,2933.02
+C00506,Raleigh,NC,US,shopping_heavy,2367.19
+C00507,Washington,DC,US,shopping_heavy,2390.66
+C00508,Dallas,TX,US,budget,1200.0
+C00509,Atlanta,GA,US,shopping_heavy,4811.12
+C00510,Jacksonville,FL,US,budget,2361.14
+C00511,Gainesville,FL,US,everyday,3059.38
+C00512,Philadelphia,PA,US,everyday,2170.59
+C00513,Dallas,TX,US,shopping_heavy,2908.86
+C00514,Boston,MA,US,family,1987.51
+C00515,Fort Worth,TX,US,family,3503.37
+C00516,San Diego,CA,US,family,3967.32
+C00517,Los Angeles,CA,US,everyday,2717.06
+C00518,Fort Worth,TX,US,family,3603.36
+C00519,San Antonio,TX,US,everyday,1579.84
+C00520,Charlotte,NC,US,budget,2772.12
+C00521,Raleigh,NC,US,everyday,2159.99
+C00522,Gainesville,FL,US,everyday,1739.08
+C00523,Tampa,FL,US,shopping_heavy,5165.02
+C00524,Charlotte,NC,US,budget,1990.0
+C00525,Indianapolis,IN,US,shopping_heavy,2278.62
+C00526,Chicago,IL,US,everyday,3369.03
+C00527,Columbus,OH,US,family,2292.44
+C00528,San Antonio,TX,US,family,6066.7
+C00529,Portland,OR,US,budget,1256.48
+C00530,Orlando,FL,US,everyday,3429.17
+C00531,Gainesville,FL,US,everyday,1257.99
+C00532,Nashville,TN,US,everyday,4340.76
+C00533,Dallas,TX,US,budget,1966.18
+C00534,Atlanta,GA,US,everyday,5856.35
+C00535,Houston,TX,US,everyday,2068.98
+C00536,Washington,DC,US,family,3550.13
+C00537,Austin,TX,US,everyday,2571.72
+C00538,Detroit,MI,US,everyday,4454.86
+C00539,Indianapolis,IN,US,everyday,3322.74
+C00540,Washington,DC,US,shopping_heavy,1329.71
+C00541,Fort Worth,TX,US,budget,4673.52
+C00542,Portland,OR,US,family,1431.43
+C00543,San Antonio,TX,US,everyday,1200.0
+C00544,Gainesville,FL,US,everyday,2292.65
+C00545,Gainesville,FL,US,family,1479.99
+C00546,Seattle,WA,US,everyday,1844.3
+C00547,San Antonio,TX,US,everyday,4327.22
+C00548,Baltimore,MD,US,everyday,4634.41
+C00549,Austin,TX,US,everyday,3747.04
+C00550,Boston,MA,US,everyday,3649.22
+C00551,Fort Worth,TX,US,everyday,4046.59
+C00552,Boston,MA,US,everyday,3447.63
+C00553,Nashville,TN,US,everyday,5151.48
+C00554,Philadelphia,PA,US,shopping_heavy,5446.05
+C00555,Fort Worth,TX,US,everyday,5471.0
+C00556,Baltimore,MD,US,everyday,1200.0
+C00557,Tampa,FL,US,budget,2827.37
+C00558,Houston,TX,US,everyday,3037.21
+C00559,Los Angeles,CA,US,travel_heavy,1488.22
+C00560,Nashville,TN,US,everyday,3851.33
+C00561,San Diego,CA,US,everyday,1791.14
+C00562,Detroit,MI,US,everyday,2453.1
+C00563,Portland,OR,US,everyday,3193.73
+C00564,Raleigh,NC,US,everyday,4032.84
+C00565,Las Vegas,NV,US,travel_heavy,3146.36
+C00566,Indianapolis,IN,US,family,2624.89
+C00567,Houston,TX,US,shopping_heavy,6239.13
+C00568,Phoenix,AZ,US,family,2818.73
+C00569,Charlotte,NC,US,everyday,2189.62
+C00570,New York,NY,US,everyday,4135.44
+C00571,Indianapolis,IN,US,everyday,8500.0
+C00572,Fort Worth,TX,US,travel_heavy,1494.69
+C00573,Boston,MA,US,everyday,2348.82
+C00574,Denver,CO,US,family,3486.58
+C00575,Portland,OR,US,shopping_heavy,3470.8
+C00576,Washington,DC,US,family,3503.14
+C00577,Las Vegas,NV,US,everyday,4460.01
+C00578,Los Angeles,CA,US,everyday,5772.88
+C00579,Philadelphia,PA,US,everyday,3149.87
+C00580,Charlotte,NC,US,travel_heavy,3518.41
+C00581,Baltimore,MD,US,shopping_heavy,1543.04
+C00582,Houston,TX,US,everyday,3159.53
+C00583,Orlando,FL,US,budget,2418.92
+C00584,Austin,TX,US,budget,1741.19
+C00585,Nashville,TN,US,everyday,3885.5
+C00586,Denver,CO,US,everyday,3067.9
+C00587,Columbus,OH,US,everyday,2407.72
+C00588,Denver,CO,US,everyday,3337.15
+C00589,Los Angeles,CA,US,everyday,4185.67
+C00590,Tampa,FL,US,family,3419.26
+C00591,Los Angeles,CA,US,everyday,2165.01
+C00592,Austin,TX,US,everyday,1458.88
+C00593,Phoenix,AZ,US,shopping_heavy,3271.51
+C00594,Phoenix,AZ,US,everyday,1634.94
+C00595,Raleigh,NC,US,everyday,8294.69
+C00596,Charlotte,NC,US,shopping_heavy,3818.66
+C00597,Houston,TX,US,budget,4582.25
+C00598,Jacksonville,FL,US,everyday,2299.12
+C00599,Portland,OR,US,family,2288.23
+C00600,Jacksonville,FL,US,family,3401.79
+C00601,Dallas,TX,US,shopping_heavy,3516.96
+C00602,Tampa,FL,US,family,2958.1
+C00603,Miami,FL,US,everyday,2845.23
+C00604,San Antonio,TX,US,family,1319.5
+C00605,Las Vegas,NV,US,everyday,1233.67
+C00606,Nashville,TN,US,family,4790.71
+C00607,Fort Worth,TX,US,family,1884.77
+C00608,Orlando,FL,US,family,2634.04
+C00609,Boston,MA,US,everyday,3240.91
+C00610,Indianapolis,IN,US,shopping_heavy,5881.67
+C00611,Boston,MA,US,everyday,2724.5
+C00612,Detroit,MI,US,everyday,3482.27
+C00613,Boston,MA,US,everyday,3350.04
+C00614,Baltimore,MD,US,family,3162.25
+C00615,New York,NY,US,family,3395.13
+C00616,Boston,MA,US,everyday,3565.22
+C00617,Los Angeles,CA,US,everyday,1916.25
+C00618,San Diego,CA,US,budget,1436.0
+C00619,Philadelphia,PA,US,budget,3273.65
+C00620,Austin,TX,US,budget,4050.37
+C00621,Austin,TX,US,travel_heavy,3255.42
+C00622,Raleigh,NC,US,travel_heavy,3747.12
+C00623,Portland,OR,US,everyday,7014.44
+C00624,Phoenix,AZ,US,everyday,3274.4
+C00625,Washington,DC,US,family,3736.53
+C00626,Miami,FL,US,shopping_heavy,4654.1
+C00627,San Diego,CA,US,everyday,3160.62
+C00628,Portland,OR,US,family,2041.44
+C00629,Orlando,FL,US,everyday,1810.87
+C00630,Tampa,FL,US,everyday,1898.05
+C00631,Seattle,WA,US,everyday,2999.53
+C00632,Tampa,FL,US,travel_heavy,1200.0
+C00633,Baltimore,MD,US,budget,2590.89
+C00634,Jacksonville,FL,US,everyday,3371.51
+C00635,Charlotte,NC,US,family,5789.14
+C00636,Washington,DC,US,budget,1437.26
+C00637,San Diego,CA,US,shopping_heavy,2387.92
+C00638,Tampa,FL,US,travel_heavy,3736.59
+C00639,Dallas,TX,US,travel_heavy,1200.0
+C00640,Atlanta,GA,US,family,2166.07
+C00641,Seattle,WA,US,everyday,2844.05
+C00642,Baltimore,MD,US,budget,2499.09
+C00643,Portland,OR,US,budget,1576.47
+C00644,Atlanta,GA,US,travel_heavy,2520.01
+C00645,Philadelphia,PA,US,budget,3274.62
+C00646,Indianapolis,IN,US,everyday,2627.72
+C00647,Houston,TX,US,family,2693.66
+C00648,Boston,MA,US,everyday,5719.1
+C00649,Detroit,MI,US,everyday,7932.76
+C00650,San Antonio,TX,US,everyday,3677.47
+C00651,Raleigh,NC,US,everyday,2102.67
+C00652,Dallas,TX,US,everyday,2366.18
+C00653,New York,NY,US,family,1826.02
+C00654,Nashville,TN,US,budget,1253.21
+C00655,Las Vegas,NV,US,shopping_heavy,2620.85
+C00656,Portland,OR,US,family,1618.38
+C00657,Chicago,IL,US,everyday,2383.27
+C00658,Nashville,TN,US,everyday,5785.31
+C00659,Philadelphia,PA,US,budget,3968.51
+C00660,Detroit,MI,US,everyday,1969.86
+C00661,San Diego,CA,US,budget,3400.7
+C00662,Los Angeles,CA,US,everyday,1752.27
+C00663,Gainesville,FL,US,everyday,2355.44
+C00664,Atlanta,GA,US,everyday,2958.6
+C00665,Phoenix,AZ,US,everyday,3638.25
+C00666,Phoenix,AZ,US,everyday,2796.49
+C00667,Miami,FL,US,shopping_heavy,2434.67
+C00668,Miami,FL,US,everyday,1876.44
+C00669,Nashville,TN,US,everyday,2154.18
+C00670,San Antonio,TX,US,everyday,1892.5
+C00671,Dallas,TX,US,everyday,2451.39
+C00672,Las Vegas,NV,US,everyday,2238.0
+C00673,Philadelphia,PA,US,family,1509.1
+C00674,Miami,FL,US,family,1551.78
+C00675,Atlanta,GA,US,everyday,4126.14
+C00676,Orlando,FL,US,travel_heavy,2434.63
+C00677,Columbus,OH,US,everyday,4051.47
+C00678,Dallas,TX,US,travel_heavy,1765.27
+C00679,Los Angeles,CA,US,budget,1748.14
+C00680,Baltimore,MD,US,shopping_heavy,2873.46
+C00681,Washington,DC,US,family,2888.06
+C00682,Dallas,TX,US,family,2999.46
+C00683,Orlando,FL,US,travel_heavy,2610.72
+C00684,Raleigh,NC,US,everyday,6522.77
+C00685,Orlando,FL,US,everyday,2337.72
+C00686,Boston,MA,US,everyday,2011.09
+C00687,Chicago,IL,US,everyday,1280.47
+C00688,Raleigh,NC,US,travel_heavy,2903.53
+C00689,Chicago,IL,US,everyday,2787.03
+C00690,Gainesville,FL,US,everyday,3441.21
+C00691,Austin,TX,US,everyday,3545.49
+C00692,Miami,FL,US,everyday,2489.89
+C00693,Jacksonville,FL,US,everyday,2305.96
+C00694,Los Angeles,CA,US,shopping_heavy,5024.82
+C00695,Chicago,IL,US,everyday,1896.27
+C00696,Philadelphia,PA,US,budget,2894.17
+C00697,Dallas,TX,US,everyday,2490.22
+C00698,Indianapolis,IN,US,everyday,1200.7
+C00699,San Diego,CA,US,budget,4512.42
+C00700,Raleigh,NC,US,everyday,1941.75
+C00701,Portland,OR,US,everyday,2811.9
+C00702,Miami,FL,US,everyday,3789.1
+C00703,Detroit,MI,US,shopping_heavy,2654.97
+C00704,Houston,TX,US,travel_heavy,2825.83
+C00705,Atlanta,GA,US,travel_heavy,2930.35
+C00706,Gainesville,FL,US,budget,3117.0
+C00707,Los Angeles,CA,US,shopping_heavy,6108.21
+C00708,Miami,FL,US,family,2113.08
+C00709,Detroit,MI,US,everyday,2088.74
+C00710,Jacksonville,FL,US,budget,2645.81
+C00711,Denver,CO,US,everyday,6689.74
+C00712,Orlando,FL,US,everyday,4165.74
+C00713,Miami,FL,US,everyday,4092.62
+C00714,Houston,TX,US,travel_heavy,5641.58
+C00715,Portland,OR,US,family,3935.83
+C00716,Denver,CO,US,everyday,2739.13
+C00717,Washington,DC,US,everyday,1738.17
+C00718,Baltimore,MD,US,everyday,5510.36
+C00719,Austin,TX,US,everyday,2114.94
+C00720,Baltimore,MD,US,budget,4373.54
+C00721,Washington,DC,US,family,3439.5
+C00722,Gainesville,FL,US,everyday,4028.91
+C00723,Portland,OR,US,everyday,2367.68
+C00724,Fort Worth,TX,US,family,3080.23
+C00725,Raleigh,NC,US,everyday,1785.82
+C00726,Chicago,IL,US,everyday,3299.88
+C00727,Los Angeles,CA,US,everyday,2029.0
+C00728,Raleigh,NC,US,budget,2220.28
+C00729,Jacksonville,FL,US,family,3438.88
+C00730,Fort Worth,TX,US,shopping_heavy,2651.33
+C00731,New York,NY,US,everyday,2727.45
+C00732,Seattle,WA,US,travel_heavy,3878.37
+C00733,Chicago,IL,US,family,3407.03
+C00734,San Antonio,TX,US,family,1652.57
+C00735,Phoenix,AZ,US,everyday,5682.8
+C00736,Columbus,OH,US,everyday,3337.62
+C00737,Boston,MA,US,shopping_heavy,8500.0
+C00738,Orlando,FL,US,shopping_heavy,2085.25
+C00739,Boston,MA,US,shopping_heavy,3279.9
+C00740,Portland,OR,US,shopping_heavy,2192.06
+C00741,Raleigh,NC,US,everyday,1303.64
+C00742,Miami,FL,US,family,4312.17
+C00743,Charlotte,NC,US,travel_heavy,5112.28
+C00744,Seattle,WA,US,budget,3424.9
+C00745,Nashville,TN,US,budget,2198.13
+C00746,Charlotte,NC,US,everyday,1710.35
+C00747,Detroit,MI,US,everyday,1832.0
+C00748,Nashville,TN,US,budget,4453.81
+C00749,Boston,MA,US,everyday,3756.75
+C00750,Las Vegas,NV,US,budget,1387.37
+C00751,Indianapolis,IN,US,everyday,4830.55
+C00752,Gainesville,FL,US,family,3168.72
+C00753,Baltimore,MD,US,everyday,2783.06
+C00754,Washington,DC,US,everyday,1873.11
+C00755,Las Vegas,NV,US,family,3806.35
+C00756,Los Angeles,CA,US,budget,4124.19
+C00757,San Antonio,TX,US,budget,6033.22
+C00758,Phoenix,AZ,US,family,2095.7
+C00759,Philadelphia,PA,US,everyday,4453.85
+C00760,Dallas,TX,US,budget,3508.03
+C00761,Phoenix,AZ,US,everyday,4172.39
+C00762,Dallas,TX,US,budget,1956.42
+C00763,Portland,OR,US,everyday,2948.73
+C00764,Boston,MA,US,everyday,1884.28
+C00765,Baltimore,MD,US,family,2216.73
+C00766,Fort Worth,TX,US,budget,1990.17
+C00767,Austin,TX,US,travel_heavy,2397.85
+C00768,Columbus,OH,US,budget,2626.57
+C00769,Raleigh,NC,US,shopping_heavy,3094.19
+C00770,Seattle,WA,US,travel_heavy,1790.69
+C00771,Houston,TX,US,travel_heavy,3525.75
+C00772,Dallas,TX,US,everyday,3635.96
+C00773,Orlando,FL,US,budget,1393.5
+C00774,Phoenix,AZ,US,shopping_heavy,1466.07
+C00775,Raleigh,NC,US,everyday,1833.9
+C00776,Jacksonville,FL,US,everyday,2436.07
+C00777,Jacksonville,FL,US,family,1249.78
+C00778,Charlotte,NC,US,everyday,2290.63
+C00779,San Antonio,TX,US,travel_heavy,2412.77
+C00780,Fort Worth,TX,US,travel_heavy,2863.4
+C00781,Indianapolis,IN,US,shopping_heavy,2456.17
+C00782,Gainesville,FL,US,budget,3335.9
+C00783,Tampa,FL,US,travel_heavy,1286.23
+C00784,Columbus,OH,US,family,3661.2
+C00785,Nashville,TN,US,everyday,1369.53
+C00786,Phoenix,AZ,US,budget,2112.07
+C00787,Indianapolis,IN,US,budget,3441.49
+C00788,Orlando,FL,US,family,3069.52
+C00789,Washington,DC,US,budget,1465.24
+C00790,Orlando,FL,US,everyday,2794.11
+C00791,Dallas,TX,US,everyday,4315.78
+C00792,Austin,TX,US,family,2723.36
+C00793,Indianapolis,IN,US,everyday,3855.05
+C00794,Washington,DC,US,everyday,2621.95
+C00795,Indianapolis,IN,US,travel_heavy,2210.12
+C00796,Houston,TX,US,family,3891.75
+C00797,Fort Worth,TX,US,everyday,2630.48
+C00798,Fort Worth,TX,US,everyday,5439.22
+C00799,Seattle,WA,US,budget,2999.96
+C00800,Nashville,TN,US,family,4810.83
+C00801,Jacksonville,FL,US,everyday,2310.9
+C00802,Charlotte,NC,US,everyday,4308.8
+C00803,Las Vegas,NV,US,everyday,5023.44
+C00804,Atlanta,GA,US,travel_heavy,2728.57
+C00805,Chicago,IL,US,shopping_heavy,1864.48
+C00806,Tampa,FL,US,everyday,1388.45
+C00807,Las Vegas,NV,US,travel_heavy,3615.28
+C00808,Columbus,OH,US,shopping_heavy,1646.38
+C00809,Denver,CO,US,budget,1469.61
+C00810,Seattle,WA,US,travel_heavy,4355.45
+C00811,New York,NY,US,everyday,3585.59
+C00812,Raleigh,NC,US,budget,2116.68
+C00813,Charlotte,NC,US,shopping_heavy,2382.52
+C00814,Los Angeles,CA,US,travel_heavy,2014.14
+C00815,San Antonio,TX,US,everyday,6607.92
+C00816,Seattle,WA,US,everyday,1906.47
+C00817,Raleigh,NC,US,everyday,2786.63
+C00818,Washington,DC,US,everyday,2791.98
+C00819,Portland,OR,US,family,3725.76
+C00820,Miami,FL,US,everyday,2371.04
+C00821,Portland,OR,US,shopping_heavy,3685.69
+C00822,Indianapolis,IN,US,everyday,3666.76
+C00823,Columbus,OH,US,everyday,3352.64
+C00824,Columbus,OH,US,everyday,1309.5
+C00825,San Diego,CA,US,everyday,2997.53
+C00826,San Diego,CA,US,budget,4141.12
+C00827,Portland,OR,US,family,1999.14
+C00828,Houston,TX,US,everyday,4216.08
+C00829,Nashville,TN,US,family,2743.73
+C00830,Charlotte,NC,US,everyday,3391.69
+C00831,Los Angeles,CA,US,everyday,6159.04
+C00832,Chicago,IL,US,travel_heavy,2439.66
+C00833,Gainesville,FL,US,family,1446.96
+C00834,Tampa,FL,US,everyday,3133.16
+C00835,Fort Worth,TX,US,budget,1200.0
+C00836,Fort Worth,TX,US,travel_heavy,4952.26
+C00837,Tampa,FL,US,shopping_heavy,3429.99
+C00838,Indianapolis,IN,US,everyday,1455.81
+C00839,Miami,FL,US,everyday,2829.95
+C00840,Portland,OR,US,everyday,1801.57
+C00841,Houston,TX,US,budget,2370.54
+C00842,Tampa,FL,US,family,2999.45
+C00843,Atlanta,GA,US,family,2325.26
+C00844,Houston,TX,US,family,2473.4
+C00845,New York,NY,US,travel_heavy,2983.55
+C00846,Detroit,MI,US,shopping_heavy,1415.83
+C00847,San Antonio,TX,US,budget,3837.18
+C00848,Denver,CO,US,budget,3592.6
+C00849,Austin,TX,US,family,5178.39
+C00850,San Diego,CA,US,everyday,2597.12
+C00851,Portland,OR,US,everyday,3405.12
+C00852,San Diego,CA,US,budget,1902.9
+C00853,Orlando,FL,US,budget,2179.85
+C00854,Columbus,OH,US,shopping_heavy,3863.45
+C00855,New York,NY,US,travel_heavy,2503.51
+C00856,Miami,FL,US,everyday,7298.54
+C00857,Las Vegas,NV,US,everyday,2505.77
+C00858,Denver,CO,US,everyday,1473.39
+C00859,Houston,TX,US,everyday,3088.91
+C00860,Boston,MA,US,family,1410.89
+C00861,New York,NY,US,family,2658.08
+C00862,Austin,TX,US,everyday,7644.1
+C00863,Fort Worth,TX,US,shopping_heavy,2263.81
+C00864,Las Vegas,NV,US,everyday,3242.61
+C00865,Tampa,FL,US,everyday,1719.75
+C00866,Fort Worth,TX,US,family,3772.94
+C00867,Detroit,MI,US,everyday,1579.07
+C00868,Fort Worth,TX,US,travel_heavy,3639.99
+C00869,Las Vegas,NV,US,everyday,2427.88
+C00870,Philadelphia,PA,US,family,4490.73
+C00871,Columbus,OH,US,travel_heavy,2391.34
+C00872,Orlando,FL,US,everyday,3413.42
+C00873,Jacksonville,FL,US,budget,3955.19
+C00874,Austin,TX,US,everyday,3561.57
+C00875,Austin,TX,US,everyday,2376.88
+C00876,Denver,CO,US,everyday,1544.01
+C00877,Las Vegas,NV,US,travel_heavy,4817.5
+C00878,Baltimore,MD,US,family,3250.61
+C00879,Jacksonville,FL,US,everyday,2036.34
+C00880,Philadelphia,PA,US,everyday,2016.38
+C00881,Raleigh,NC,US,everyday,4536.63
+C00882,Philadelphia,PA,US,shopping_heavy,2126.77
+C00883,Indianapolis,IN,US,everyday,4092.97
+C00884,San Diego,CA,US,budget,1885.43
+C00885,Denver,CO,US,budget,2115.82
+C00886,Atlanta,GA,US,budget,4705.82
+C00887,Gainesville,FL,US,shopping_heavy,3724.36
+C00888,Indianapolis,IN,US,budget,1979.76
+C00889,Washington,DC,US,everyday,4390.91
+C00890,Portland,OR,US,budget,2403.92
+C00891,Los Angeles,CA,US,everyday,4110.4
+C00892,San Diego,CA,US,budget,4625.29
+C00893,Miami,FL,US,shopping_heavy,6567.26
+C00894,Baltimore,MD,US,budget,2030.73
+C00895,Las Vegas,NV,US,everyday,2771.88
+C00896,Los Angeles,CA,US,travel_heavy,2840.71
+C00897,San Antonio,TX,US,family,4379.13
+C00898,Columbus,OH,US,family,1959.12
+C00899,Philadelphia,PA,US,shopping_heavy,2584.51
+C00900,Seattle,WA,US,budget,3572.03
+C00901,Charlotte,NC,US,family,1420.15
+C00902,San Diego,CA,US,everyday,5443.57
+C00903,Boston,MA,US,family,1220.67
+C00904,Raleigh,NC,US,budget,1650.02
+C00905,Boston,MA,US,travel_heavy,3409.72
+C00906,Detroit,MI,US,everyday,3106.45
+C00907,Denver,CO,US,everyday,1540.66
+C00908,San Antonio,TX,US,everyday,2263.99
+C00909,Austin,TX,US,everyday,5470.69
+C00910,Seattle,WA,US,shopping_heavy,3564.11
+C00911,Las Vegas,NV,US,family,6083.48
+C00912,Fort Worth,TX,US,everyday,7763.89
+C00913,Indianapolis,IN,US,everyday,2597.44
+C00914,Philadelphia,PA,US,budget,2248.2
+C00915,Washington,DC,US,everyday,2765.77
+C00916,Tampa,FL,US,everyday,1838.56
+C00917,Orlando,FL,US,shopping_heavy,1200.0
+C00918,Baltimore,MD,US,family,3550.91
+C00919,New York,NY,US,everyday,3702.84
+C00920,Tampa,FL,US,everyday,3415.64
+C00921,Raleigh,NC,US,family,1336.23
+C00922,Denver,CO,US,travel_heavy,1727.37
+C00923,Tampa,FL,US,budget,1708.99
+C00924,Fort Worth,TX,US,travel_heavy,4913.85
+C00925,San Antonio,TX,US,everyday,3567.17
+C00926,Baltimore,MD,US,budget,2285.98
+C00927,Boston,MA,US,travel_heavy,2409.36
+C00928,Dallas,TX,US,family,5188.11
+C00929,Houston,TX,US,everyday,2857.59
+C00930,Chicago,IL,US,budget,2893.94
+C00931,San Diego,CA,US,everyday,1620.44
+C00932,Dallas,TX,US,budget,1948.32
+C00933,San Antonio,TX,US,shopping_heavy,2914.15
+C00934,New York,NY,US,everyday,1395.13
+C00935,Raleigh,NC,US,everyday,2831.79
+C00936,Detroit,MI,US,shopping_heavy,1411.21
+C00937,Baltimore,MD,US,travel_heavy,2374.39
+C00938,Austin,TX,US,family,6616.55
+C00939,Seattle,WA,US,family,2911.75
+C00940,Indianapolis,IN,US,budget,1631.7
+C00941,Baltimore,MD,US,travel_heavy,4099.33
+C00942,Los Angeles,CA,US,shopping_heavy,3380.25
+C00943,Chicago,IL,US,budget,4922.93
+C00944,Houston,TX,US,shopping_heavy,4410.42
+C00945,Chicago,IL,US,everyday,1359.34
+C00946,Tampa,FL,US,everyday,2392.44
+C00947,Orlando,FL,US,everyday,3050.64
+C00948,Portland,OR,US,budget,4259.88
+C00949,Houston,TX,US,everyday,4936.51
+C00950,Houston,TX,US,everyday,3111.76
+C00951,Denver,CO,US,everyday,2069.47
+C00952,Boston,MA,US,budget,2205.22
+C00953,Nashville,TN,US,travel_heavy,1814.0
+C00954,Indianapolis,IN,US,everyday,1957.66
+C00955,Las Vegas,NV,US,everyday,2063.24
+C00956,Fort Worth,TX,US,everyday,4333.75
+C00957,Raleigh,NC,US,travel_heavy,2289.77
+C00958,Los Angeles,CA,US,everyday,2802.36
+C00959,Miami,FL,US,family,4188.82
+C00960,Washington,DC,US,everyday,5850.36
+C00961,Gainesville,FL,US,travel_heavy,4512.62
+C00962,Las Vegas,NV,US,everyday,3142.34
+C00963,Las Vegas,NV,US,everyday,1437.0
+C00964,Austin,TX,US,family,3289.71
+C00965,Detroit,MI,US,everyday,1676.12
+C00966,San Diego,CA,US,everyday,5230.72
+C00967,Tampa,FL,US,everyday,2464.47
+C00968,Chicago,IL,US,everyday,3745.1
+C00969,Fort Worth,TX,US,budget,4027.94
+C00970,Gainesville,FL,US,travel_heavy,5966.8
+C00971,Houston,TX,US,everyday,4387.55
+C00972,Chicago,IL,US,everyday,4079.0
+C00973,Washington,DC,US,family,4536.67
+C00974,Nashville,TN,US,shopping_heavy,2750.28
+C00975,Los Angeles,CA,US,travel_heavy,3130.94
+C00976,Raleigh,NC,US,everyday,3577.19
+C00977,Phoenix,AZ,US,everyday,1977.68
+C00978,Portland,OR,US,travel_heavy,2680.07
+C00979,Chicago,IL,US,everyday,2540.21
+C00980,New York,NY,US,everyday,2291.42
+C00981,Dallas,TX,US,everyday,2453.28
+C00982,Indianapolis,IN,US,travel_heavy,2012.34
+C00983,Nashville,TN,US,everyday,6862.96
+C00984,New York,NY,US,family,6529.18
+C00985,Washington,DC,US,budget,2981.52
+C00986,San Antonio,TX,US,travel_heavy,2439.87
+C00987,Philadelphia,PA,US,everyday,2833.85
+C00988,Detroit,MI,US,family,1962.24
+C00989,Detroit,MI,US,family,3333.36
+C00990,Dallas,TX,US,budget,2448.92
+C00991,San Diego,CA,US,everyday,1538.05
+C00992,Detroit,MI,US,everyday,3868.52
+C00993,Chicago,IL,US,everyday,2981.6
+C00994,Houston,TX,US,budget,1337.47
+C00995,Atlanta,GA,US,everyday,2338.01
+C00996,Jacksonville,FL,US,family,5895.32
+C00997,Baltimore,MD,US,family,6139.58
+C00998,New York,NY,US,travel_heavy,2574.94
+C00999,Atlanta,GA,US,family,1783.88
+C01000,Jacksonville,FL,US,everyday,1238.98
+C01001,Gainesville,FL,US,shopping_heavy,2314.59
+C01002,Philadelphia,PA,US,everyday,2159.31
+C01003,Las Vegas,NV,US,budget,2089.47
+C01004,Detroit,MI,US,travel_heavy,3858.37
+C01005,Nashville,TN,US,everyday,2236.81
+C01006,Atlanta,GA,US,everyday,3733.88
+C01007,Raleigh,NC,US,budget,2684.9
+C01008,New York,NY,US,everyday,2734.31
+C01009,Dallas,TX,US,everyday,3383.33
+C01010,Nashville,TN,US,travel_heavy,3108.5
+C01011,Los Angeles,CA,US,family,2918.46
+C01012,Gainesville,FL,US,family,2484.88
+C01013,Boston,MA,US,travel_heavy,4062.28
+C01014,Charlotte,NC,US,budget,1620.71
+C01015,Dallas,TX,US,travel_heavy,2435.6
+C01016,Philadelphia,PA,US,shopping_heavy,2635.37
+C01017,Baltimore,MD,US,shopping_heavy,1389.4
+C01018,Chicago,IL,US,everyday,1632.17
+C01019,Raleigh,NC,US,family,3211.86
+C01020,Nashville,TN,US,family,3333.59
+C01021,Portland,OR,US,everyday,1744.92
+C01022,Dallas,TX,US,shopping_heavy,2077.53
+C01023,Detroit,MI,US,budget,3927.22
+C01024,Phoenix,AZ,US,everyday,2077.76
+C01025,Austin,TX,US,family,2521.63
+C01026,San Diego,CA,US,everyday,3158.03
+C01027,Austin,TX,US,travel_heavy,3475.16
+C01028,Phoenix,AZ,US,budget,2807.03
+C01029,Houston,TX,US,travel_heavy,2193.73
+C01030,Los Angeles,CA,US,everyday,2345.49
+C01031,San Antonio,TX,US,travel_heavy,3266.29
+C01032,Seattle,WA,US,everyday,1508.1
+C01033,San Diego,CA,US,budget,1857.28
+C01034,Miami,FL,US,family,1993.57
+C01035,Detroit,MI,US,everyday,2917.56
+C01036,Los Angeles,CA,US,shopping_heavy,2453.36
+C01037,Tampa,FL,US,travel_heavy,5307.64
+C01038,San Diego,CA,US,family,5993.18
+C01039,Dallas,TX,US,everyday,1747.83
+C01040,Washington,DC,US,travel_heavy,2106.51
+C01041,New York,NY,US,shopping_heavy,2311.78
+C01042,Gainesville,FL,US,family,2756.87
+C01043,San Diego,CA,US,family,3379.88
+C01044,Miami,FL,US,everyday,1220.93
+C01045,Gainesville,FL,US,family,3548.24
+C01046,Portland,OR,US,everyday,3801.95
+C01047,Nashville,TN,US,budget,7746.7
+C01048,Boston,MA,US,everyday,1868.74
+C01049,Charlotte,NC,US,everyday,2064.43
+C01050,San Antonio,TX,US,everyday,1739.57
+C01051,Jacksonville,FL,US,everyday,3716.14
+C01052,Tampa,FL,US,budget,1695.86
+C01053,Detroit,MI,US,budget,1915.22
+C01054,Indianapolis,IN,US,everyday,1200.0
+C01055,Tampa,FL,US,everyday,3504.4
+C01056,Los Angeles,CA,US,everyday,1923.03
+C01057,Phoenix,AZ,US,budget,4499.7
+C01058,Fort Worth,TX,US,shopping_heavy,2624.25
+C01059,Atlanta,GA,US,shopping_heavy,5370.44
+C01060,Philadelphia,PA,US,budget,2394.47
+C01061,San Diego,CA,US,budget,3381.14
+C01062,San Diego,CA,US,travel_heavy,2758.46
+C01063,Indianapolis,IN,US,shopping_heavy,2256.02
+C01064,Philadelphia,PA,US,everyday,2150.25
+C01065,Jacksonville,FL,US,everyday,6431.74
+C01066,Miami,FL,US,everyday,2961.66
+C01067,Chicago,IL,US,shopping_heavy,2904.93
+C01068,Indianapolis,IN,US,everyday,2637.96
+C01069,Philadelphia,PA,US,everyday,5461.4
+C01070,Detroit,MI,US,everyday,2241.66
+C01071,San Diego,CA,US,everyday,2652.75
+C01072,Indianapolis,IN,US,everyday,2425.42
+C01073,Fort Worth,TX,US,everyday,1807.29
+C01074,Seattle,WA,US,everyday,2283.57
+C01075,Los Angeles,CA,US,family,4202.1
+C01076,Atlanta,GA,US,family,3840.91
+C01077,Phoenix,AZ,US,family,1817.8
+C01078,Austin,TX,US,family,6666.01
+C01079,Portland,OR,US,family,1794.36
+C01080,Detroit,MI,US,budget,2917.7
+C01081,Atlanta,GA,US,shopping_heavy,3484.7
+C01082,Phoenix,AZ,US,budget,2651.16
+C01083,Boston,MA,US,everyday,1765.32
+C01084,Las Vegas,NV,US,budget,3157.24
+C01085,Baltimore,MD,US,shopping_heavy,1200.0
+C01086,Tampa,FL,US,everyday,6576.48
+C01087,Chicago,IL,US,everyday,2749.67
+C01088,Portland,OR,US,travel_heavy,1297.77
+C01089,Charlotte,NC,US,everyday,3635.16
+C01090,San Antonio,TX,US,travel_heavy,3249.89
+C01091,Miami,FL,US,everyday,4547.56
+C01092,Jacksonville,FL,US,travel_heavy,2490.34
+C01093,Indianapolis,IN,US,family,2423.42
+C01094,Nashville,TN,US,family,1677.08
+C01095,Jacksonville,FL,US,travel_heavy,3346.02
+C01096,San Diego,CA,US,family,3219.36
+C01097,Fort Worth,TX,US,budget,2828.4
+C01098,Columbus,OH,US,travel_heavy,5704.92
+C01099,Columbus,OH,US,shopping_heavy,3246.69
+C01100,Boston,MA,US,everyday,3151.6
+C01101,Tampa,FL,US,everyday,3752.69
+C01102,Dallas,TX,US,family,3297.21
+C01103,Orlando,FL,US,everyday,2981.47
+C01104,Las Vegas,NV,US,everyday,2718.22
+C01105,Detroit,MI,US,travel_heavy,1873.11
+C01106,Gainesville,FL,US,shopping_heavy,4458.82
+C01107,Raleigh,NC,US,everyday,1546.79
+C01108,Houston,TX,US,everyday,1999.75
+C01109,Detroit,MI,US,shopping_heavy,2160.83
+C01110,Dallas,TX,US,budget,2748.44
+C01111,Phoenix,AZ,US,travel_heavy,3757.26
+C01112,Houston,TX,US,family,3178.72
+C01113,Philadelphia,PA,US,budget,1281.43
+C01114,Atlanta,GA,US,budget,3106.46
+C01115,Las Vegas,NV,US,budget,3478.0
+C01116,San Diego,CA,US,budget,5036.25
+C01117,Washington,DC,US,family,2574.83
+C01118,Dallas,TX,US,budget,1990.92
+C01119,Fort Worth,TX,US,everyday,2962.01
+C01120,Indianapolis,IN,US,everyday,1946.05
+C01121,Raleigh,NC,US,everyday,1359.27
+C01122,Los Angeles,CA,US,everyday,2454.75
+C01123,Baltimore,MD,US,family,2459.06
+C01124,New York,NY,US,everyday,1566.48
+C01125,Chicago,IL,US,everyday,2240.91
+C01126,Seattle,WA,US,everyday,2507.95
+C01127,San Diego,CA,US,everyday,1827.07
+C01128,Charlotte,NC,US,everyday,2729.02
+C01129,Raleigh,NC,US,everyday,2443.98
+C01130,Dallas,TX,US,budget,2686.72
+C01131,Portland,OR,US,shopping_heavy,1200.0
+C01132,San Antonio,TX,US,shopping_heavy,2484.84
+C01133,Philadelphia,PA,US,shopping_heavy,3206.1
+C01134,Houston,TX,US,everyday,1655.81
+C01135,Raleigh,NC,US,family,2200.64
+C01136,Washington,DC,US,everyday,2333.19
+C01137,Jacksonville,FL,US,family,5362.34
+C01138,Washington,DC,US,everyday,3816.75
+C01139,Seattle,WA,US,shopping_heavy,6324.27
+C01140,Denver,CO,US,budget,2560.6
+C01141,Columbus,OH,US,family,1200.0
+C01142,Washington,DC,US,family,3449.72
+C01143,San Antonio,TX,US,everyday,3706.29
+C01144,Phoenix,AZ,US,travel_heavy,2182.99
+C01145,Indianapolis,IN,US,budget,3069.06
+C01146,Gainesville,FL,US,everyday,3544.05
+C01147,Orlando,FL,US,budget,1957.82
+C01148,Washington,DC,US,everyday,2998.37
+C01149,Nashville,TN,US,travel_heavy,3015.69
+C01150,Indianapolis,IN,US,everyday,2170.59
+C01151,Los Angeles,CA,US,travel_heavy,5102.44
+C01152,Jacksonville,FL,US,everyday,2960.42
+C01153,Charlotte,NC,US,family,3221.55
+C01154,Tampa,FL,US,everyday,2190.79
+C01155,Phoenix,AZ,US,shopping_heavy,1921.35
+C01156,Baltimore,MD,US,travel_heavy,5686.54
+C01157,Los Angeles,CA,US,family,1774.0
+C01158,Washington,DC,US,everyday,1200.0
+C01159,Baltimore,MD,US,everyday,2209.73
+C01160,Los Angeles,CA,US,everyday,2786.49
+C01161,Atlanta,GA,US,everyday,2126.3
+C01162,Baltimore,MD,US,shopping_heavy,2216.45
+C01163,Philadelphia,PA,US,everyday,1614.96
+C01164,Washington,DC,US,everyday,1670.68
+C01165,Atlanta,GA,US,family,2271.79
+C01166,Houston,TX,US,everyday,4243.33
+C01167,Orlando,FL,US,everyday,2253.07
+C01168,Raleigh,NC,US,shopping_heavy,1256.51
+C01169,Indianapolis,IN,US,travel_heavy,1794.44
+C01170,Raleigh,NC,US,budget,1725.88
+C01171,Fort Worth,TX,US,everyday,3105.81
+C01172,Chicago,IL,US,everyday,3539.65
+C01173,Nashville,TN,US,everyday,1957.73
+C01174,Jacksonville,FL,US,budget,1880.3
+C01175,Philadelphia,PA,US,family,6253.67
+C01176,Atlanta,GA,US,budget,2589.6
+C01177,New York,NY,US,travel_heavy,1200.0
+C01178,Columbus,OH,US,everyday,4342.26
+C01179,Nashville,TN,US,family,2064.79
+C01180,Seattle,WA,US,shopping_heavy,1611.11
+C01181,Orlando,FL,US,budget,3429.3
+C01182,Dallas,TX,US,everyday,3523.35
+C01183,Denver,CO,US,everyday,2542.54
+C01184,Detroit,MI,US,shopping_heavy,4299.47
+C01185,Denver,CO,US,everyday,8500.0
+C01186,Nashville,TN,US,everyday,1842.88
+C01187,Detroit,MI,US,budget,3021.75
+C01188,Atlanta,GA,US,everyday,1821.07
+C01189,Boston,MA,US,family,2884.4
+C01190,Austin,TX,US,everyday,4910.85
+C01191,Boston,MA,US,everyday,4574.6
+C01192,Houston,TX,US,budget,1328.31
+C01193,Austin,TX,US,budget,2098.75
+C01194,Atlanta,GA,US,budget,3183.82
+C01195,Los Angeles,CA,US,family,2876.43
+C01196,Dallas,TX,US,everyday,2898.46
+C01197,Baltimore,MD,US,everyday,3052.78
+C01198,Phoenix,AZ,US,budget,4074.96
+C01199,Raleigh,NC,US,everyday,3901.48
+C01200,Atlanta,GA,US,budget,2138.67
+C01201,New York,NY,US,everyday,2136.55
+C01202,Columbus,OH,US,budget,3078.42
+C01203,Baltimore,MD,US,shopping_heavy,3478.88
+C01204,Nashville,TN,US,family,3333.72
+C01205,Boston,MA,US,family,4065.69
+C01206,New York,NY,US,everyday,3281.63
+C01207,Detroit,MI,US,family,5242.15
+C01208,Boston,MA,US,family,2995.02
+C01209,Detroit,MI,US,everyday,3346.93
+C01210,Detroit,MI,US,travel_heavy,2034.02
+C01211,Orlando,FL,US,family,2361.06
+C01212,Dallas,TX,US,budget,2685.07
+C01213,Nashville,TN,US,shopping_heavy,2918.33
+C01214,Philadelphia,PA,US,budget,3396.88
+C01215,Jacksonville,FL,US,family,5966.38
+C01216,Phoenix,AZ,US,everyday,2390.5
+C01217,Phoenix,AZ,US,everyday,4554.57
+C01218,Denver,CO,US,family,2332.23
+C01219,Los Angeles,CA,US,family,8374.87
+C01220,Miami,FL,US,family,3616.86
+C01221,Atlanta,GA,US,travel_heavy,2727.67
+C01222,Portland,OR,US,family,1734.31
+C01223,Denver,CO,US,everyday,3215.07
+C01224,San Diego,CA,US,budget,6428.87
+C01225,Jacksonville,FL,US,everyday,3274.46
+C01226,Fort Worth,TX,US,everyday,1200.0
+C01227,Tampa,FL,US,everyday,1898.67
+C01228,Phoenix,AZ,US,travel_heavy,3278.26
+C01229,Gainesville,FL,US,family,3197.08
+C01230,Fort Worth,TX,US,family,4966.51
+C01231,Dallas,TX,US,family,3092.67
+C01232,Jacksonville,FL,US,family,2345.05
+C01233,Dallas,TX,US,budget,3162.76
+C01234,Portland,OR,US,travel_heavy,2690.1
+C01235,San Antonio,TX,US,family,4306.56
+C01236,Columbus,OH,US,family,1737.17
+C01237,Los Angeles,CA,US,budget,3195.92
+C01238,Gainesville,FL,US,budget,6033.14
+C01239,Austin,TX,US,everyday,3425.51
+C01240,Chicago,IL,US,everyday,2373.02
+C01241,Nashville,TN,US,shopping_heavy,2710.73
+C01242,Baltimore,MD,US,budget,3777.05
+C01243,Atlanta,GA,US,everyday,4047.67
+C01244,Washington,DC,US,family,3358.69
+C01245,Chicago,IL,US,everyday,1583.25
+C01246,Los Angeles,CA,US,budget,1614.35
+C01247,Columbus,OH,US,everyday,2443.76
+C01248,Houston,TX,US,everyday,1716.43
+C01249,Orlando,FL,US,family,2766.65
+C01250,Jacksonville,FL,US,everyday,2019.69
+C01251,Indianapolis,IN,US,everyday,4541.88
+C01252,Los Angeles,CA,US,budget,1200.0
+C01253,Nashville,TN,US,everyday,1880.15
+C01254,Houston,TX,US,everyday,3544.95
+C01255,Las Vegas,NV,US,everyday,3725.08
+C01256,Philadelphia,PA,US,everyday,2456.09
+C01257,Chicago,IL,US,everyday,2487.3
+C01258,Raleigh,NC,US,everyday,3147.76
+C01259,Portland,OR,US,everyday,1864.67
+C01260,Seattle,WA,US,budget,4754.65
+C01261,Raleigh,NC,US,budget,2098.62
+C01262,Dallas,TX,US,everyday,2377.72
+C01263,Atlanta,GA,US,everyday,3081.04
+C01264,Gainesville,FL,US,budget,3807.17
+C01265,Baltimore,MD,US,everyday,7650.81
+C01266,Atlanta,GA,US,everyday,2929.03
+C01267,Seattle,WA,US,everyday,2688.39
+C01268,Columbus,OH,US,everyday,2644.67
+C01269,Boston,MA,US,family,2493.88
+C01270,Indianapolis,IN,US,everyday,1983.2
+C01271,Boston,MA,US,family,2582.17
+C01272,Atlanta,GA,US,budget,1662.01
+C01273,Seattle,WA,US,everyday,1435.14
+C01274,Phoenix,AZ,US,everyday,5299.27
+C01275,Boston,MA,US,everyday,4059.5
+C01276,Chicago,IL,US,travel_heavy,2667.77
+C01277,Nashville,TN,US,everyday,2213.9
+C01278,Seattle,WA,US,shopping_heavy,1995.94
+C01279,New York,NY,US,everyday,4185.33
+C01280,Orlando,FL,US,family,2651.44
+C01281,Nashville,TN,US,everyday,1350.19
+C01282,Nashville,TN,US,family,2067.3
+C01283,Houston,TX,US,family,2160.64
+C01284,Austin,TX,US,everyday,2787.15
+C01285,Atlanta,GA,US,family,2476.64
+C01286,Phoenix,AZ,US,everyday,4702.74
+C01287,Boston,MA,US,budget,2326.85
+C01288,Fort Worth,TX,US,shopping_heavy,1255.31
+C01289,Chicago,IL,US,everyday,1931.29
+C01290,Seattle,WA,US,everyday,1913.18
+C01291,Philadelphia,PA,US,family,1520.4
+C01292,Seattle,WA,US,shopping_heavy,2534.5
+C01293,Baltimore,MD,US,budget,2073.83
+C01294,Atlanta,GA,US,budget,1562.07
+C01295,Seattle,WA,US,shopping_heavy,3837.18
+C01296,Houston,TX,US,budget,4198.33
+C01297,Washington,DC,US,travel_heavy,1810.61
+C01298,Detroit,MI,US,everyday,2901.29
+C01299,Atlanta,GA,US,family,1282.45
+C01300,Las Vegas,NV,US,everyday,2587.69
+C01301,Dallas,TX,US,shopping_heavy,2690.22
+C01302,Charlotte,NC,US,family,2352.26
+C01303,Atlanta,GA,US,everyday,1935.29
+C01304,Phoenix,AZ,US,travel_heavy,3249.43
+C01305,Las Vegas,NV,US,budget,3044.19
+C01306,Chicago,IL,US,family,2005.63
+C01307,Fort Worth,TX,US,budget,3199.75
+C01308,Fort Worth,TX,US,everyday,2399.35
+C01309,Tampa,FL,US,budget,3182.59
+C01310,Charlotte,NC,US,everyday,3989.44
+C01311,Columbus,OH,US,family,2277.79
+C01312,Dallas,TX,US,everyday,2295.98
+C01313,San Diego,CA,US,family,2643.72
+C01314,Nashville,TN,US,budget,1872.9
+C01315,Austin,TX,US,everyday,3278.65
+C01316,Tampa,FL,US,everyday,1805.33
+C01317,Baltimore,MD,US,family,2252.59
+C01318,San Antonio,TX,US,everyday,4300.47
+C01319,Dallas,TX,US,travel_heavy,5160.7
+C01320,Washington,DC,US,budget,1742.52
+C01321,Orlando,FL,US,everyday,2166.71
+C01322,Nashville,TN,US,everyday,2313.02
+C01323,San Diego,CA,US,everyday,3692.24
+C01324,Nashville,TN,US,budget,3422.95
+C01325,Fort Worth,TX,US,everyday,2824.9
+C01326,Houston,TX,US,everyday,1638.27
+C01327,Gainesville,FL,US,everyday,2443.9
+C01328,Austin,TX,US,everyday,3232.99
+C01329,Raleigh,NC,US,budget,4179.96
+C01330,Dallas,TX,US,everyday,5934.26
+C01331,Atlanta,GA,US,everyday,3405.24
+C01332,Orlando,FL,US,shopping_heavy,1215.23
+C01333,Nashville,TN,US,travel_heavy,2703.41
+C01334,Atlanta,GA,US,family,2873.35
+C01335,Las Vegas,NV,US,family,4668.51
+C01336,Houston,TX,US,everyday,2894.58
+C01337,Fort Worth,TX,US,family,1200.0
+C01338,Baltimore,MD,US,everyday,3163.13
+C01339,Nashville,TN,US,shopping_heavy,3922.23
+C01340,Columbus,OH,US,travel_heavy,3239.31
+C01341,Seattle,WA,US,everyday,2834.5
+C01342,Philadelphia,PA,US,shopping_heavy,2159.41
+C01343,Seattle,WA,US,family,4372.56
+C01344,Philadelphia,PA,US,everyday,2670.05
+C01345,Portland,OR,US,family,3924.04
+C01346,Washington,DC,US,everyday,1420.84
+C01347,Indianapolis,IN,US,everyday,1802.26
+C01348,Portland,OR,US,travel_heavy,4716.72
+C01349,Portland,OR,US,everyday,3209.14
+C01350,Chicago,IL,US,everyday,2845.42
+C01351,New York,NY,US,everyday,4008.48
+C01352,San Diego,CA,US,everyday,2483.13
+C01353,Washington,DC,US,family,2065.05
+C01354,Gainesville,FL,US,shopping_heavy,4274.7
+C01355,Phoenix,AZ,US,family,4805.71
+C01356,Nashville,TN,US,everyday,6598.39
+C01357,Charlotte,NC,US,everyday,5929.68
+C01358,Nashville,TN,US,family,8500.0
+C01359,Dallas,TX,US,everyday,3733.97
+C01360,Denver,CO,US,everyday,3553.79
+C01361,Phoenix,AZ,US,everyday,2121.04
+C01362,Los Angeles,CA,US,everyday,2719.62
+C01363,Fort Worth,TX,US,budget,2446.59
+C01364,Columbus,OH,US,budget,2551.93
+C01365,Orlando,FL,US,family,4178.16
+C01366,Houston,TX,US,travel_heavy,2670.81
+C01367,Boston,MA,US,everyday,3014.26
+C01368,San Diego,CA,US,everyday,2457.66
+C01369,Atlanta,GA,US,shopping_heavy,1676.01
+C01370,Detroit,MI,US,travel_heavy,2297.83
+C01371,Los Angeles,CA,US,everyday,2687.92
+C01372,New York,NY,US,everyday,1765.32
+C01373,Phoenix,AZ,US,budget,2796.28
+C01374,Jacksonville,FL,US,shopping_heavy,1669.65
+C01375,Chicago,IL,US,everyday,3118.8
+C01376,Raleigh,NC,US,everyday,1719.09
+C01377,San Antonio,TX,US,shopping_heavy,2705.96
+C01378,Indianapolis,IN,US,family,1818.05
+C01379,Houston,TX,US,everyday,3103.81
+C01380,Washington,DC,US,family,2966.5
+C01381,San Diego,CA,US,shopping_heavy,3124.05
+C01382,Detroit,MI,US,everyday,1200.0
+C01383,Miami,FL,US,shopping_heavy,2960.93
+C01384,Nashville,TN,US,everyday,4321.23
+C01385,Columbus,OH,US,everyday,2625.76
+C01386,Chicago,IL,US,shopping_heavy,3637.96
+C01387,Washington,DC,US,everyday,2885.85
+C01388,Las Vegas,NV,US,everyday,3834.58
+C01389,Phoenix,AZ,US,budget,1894.88
+C01390,Atlanta,GA,US,budget,6273.76
+C01391,Fort Worth,TX,US,everyday,1635.86
+C01392,Boston,MA,US,shopping_heavy,5713.72
+C01393,Phoenix,AZ,US,everyday,4056.21
+C01394,Phoenix,AZ,US,shopping_heavy,1640.14
+C01395,Austin,TX,US,family,3573.53
+C01396,Denver,CO,US,everyday,2874.44
+C01397,Denver,CO,US,budget,3070.9
+C01398,Phoenix,AZ,US,family,1200.0
+C01399,Baltimore,MD,US,budget,3102.94
+C01400,Austin,TX,US,everyday,1717.57
+C01401,Los Angeles,CA,US,everyday,1893.02
+C01402,Washington,DC,US,everyday,1327.16
+C01403,Austin,TX,US,everyday,2663.0
+C01404,Houston,TX,US,everyday,2574.77
+C01405,Jacksonville,FL,US,shopping_heavy,1842.42
+C01406,Portland,OR,US,budget,3006.31
+C01407,Atlanta,GA,US,everyday,3017.04
+C01408,Nashville,TN,US,budget,3607.71
+C01409,Jacksonville,FL,US,everyday,1987.63
+C01410,Seattle,WA,US,everyday,1751.85
+C01411,Jacksonville,FL,US,everyday,4932.62
+C01412,Raleigh,NC,US,budget,4103.09
+C01413,Phoenix,AZ,US,everyday,2306.19
+C01414,Nashville,TN,US,budget,2881.94
+C01415,Nashville,TN,US,everyday,2021.61
+C01416,Baltimore,MD,US,family,3191.68
+C01417,Miami,FL,US,budget,2821.05
+C01418,New York,NY,US,everyday,4402.87
+C01419,New York,NY,US,shopping_heavy,1218.93
+C01420,San Diego,CA,US,everyday,2148.95
+C01421,Los Angeles,CA,US,travel_heavy,3696.98
+C01422,Fort Worth,TX,US,shopping_heavy,3202.14
+C01423,Baltimore,MD,US,everyday,2501.38
+C01424,Gainesville,FL,US,budget,1614.61
+C01425,Phoenix,AZ,US,family,4921.59
+C01426,Portland,OR,US,shopping_heavy,2876.31
+C01427,Gainesville,FL,US,shopping_heavy,3016.63
+C01428,Indianapolis,IN,US,everyday,2999.22
+C01429,Philadelphia,PA,US,everyday,1200.0
+C01430,Atlanta,GA,US,everyday,2774.51
+C01431,Fort Worth,TX,US,shopping_heavy,3468.54
+C01432,Los Angeles,CA,US,everyday,3033.51
+C01433,San Diego,CA,US,everyday,4893.5
+C01434,Washington,DC,US,family,4387.29
+C01435,Jacksonville,FL,US,shopping_heavy,1687.23
+C01436,Denver,CO,US,family,3661.83
+C01437,Dallas,TX,US,family,4708.85
+C01438,Baltimore,MD,US,shopping_heavy,2817.94
+C01439,Washington,DC,US,family,2730.06
+C01440,Las Vegas,NV,US,budget,3904.43
+C01441,Columbus,OH,US,budget,1645.47
+C01442,New York,NY,US,shopping_heavy,1238.9
+C01443,Miami,FL,US,everyday,2909.39
+C01444,Baltimore,MD,US,family,1248.24
+C01445,Dallas,TX,US,family,2472.68
+C01446,Columbus,OH,US,family,1200.0
+C01447,Denver,CO,US,family,3758.74
+C01448,Jacksonville,FL,US,travel_heavy,1644.51
+C01449,Washington,DC,US,shopping_heavy,1200.0
+C01450,Atlanta,GA,US,budget,2239.63
+C01451,Las Vegas,NV,US,everyday,1255.67
+C01452,Seattle,WA,US,budget,2532.74
+C01453,Philadelphia,PA,US,everyday,1963.93
+C01454,Jacksonville,FL,US,everyday,1995.74
+C01455,Austin,TX,US,family,1994.23
+C01456,Boston,MA,US,family,6136.06
+C01457,Detroit,MI,US,family,2728.96
+C01458,Dallas,TX,US,everyday,1887.07
+C01459,Detroit,MI,US,budget,2842.4
+C01460,Detroit,MI,US,everyday,2393.8
+C01461,Orlando,FL,US,everyday,3669.22
+C01462,Fort Worth,TX,US,family,3790.96
+C01463,Phoenix,AZ,US,family,2970.81
+C01464,Atlanta,GA,US,everyday,1640.62
+C01465,Atlanta,GA,US,family,1439.17
+C01466,Tampa,FL,US,family,2250.39
+C01467,Nashville,TN,US,everyday,2859.29
+C01468,Boston,MA,US,everyday,2943.82
+C01469,Baltimore,MD,US,budget,6413.04
+C01470,Columbus,OH,US,everyday,2465.85
+C01471,Seattle,WA,US,everyday,2437.76
+C01472,Dallas,TX,US,everyday,2140.86
+C01473,Fort Worth,TX,US,travel_heavy,2623.15
+C01474,Charlotte,NC,US,budget,3950.81
+C01475,Las Vegas,NV,US,everyday,4600.3
+C01476,Miami,FL,US,everyday,1726.35
+C01477,Indianapolis,IN,US,family,3579.96
+C01478,Nashville,TN,US,travel_heavy,3505.93
+C01479,Atlanta,GA,US,everyday,1816.34
+C01480,Orlando,FL,US,everyday,2809.46
+C01481,Raleigh,NC,US,travel_heavy,3577.63
+C01482,Gainesville,FL,US,everyday,1933.23
+C01483,Miami,FL,US,everyday,3280.54
+C01484,Jacksonville,FL,US,everyday,5821.34
+C01485,Phoenix,AZ,US,family,2387.91
+C01486,Chicago,IL,US,everyday,1901.28
+C01487,San Antonio,TX,US,budget,3250.84
+C01488,Los Angeles,CA,US,everyday,2148.59
+C01489,Seattle,WA,US,travel_heavy,3339.72
+C01490,Washington,DC,US,travel_heavy,2089.34
+C01491,Philadelphia,PA,US,family,3663.73
+C01492,Dallas,TX,US,everyday,3104.62
+C01493,Austin,TX,US,family,1847.84
+C01494,Nashville,TN,US,travel_heavy,2842.73
+C01495,Fort Worth,TX,US,shopping_heavy,2804.43
+C01496,Raleigh,NC,US,everyday,3011.98
+C01497,Houston,TX,US,family,1531.15
+C01498,Chicago,IL,US,budget,3414.87
+C01499,Nashville,TN,US,everyday,4258.72
+C01500,Boston,MA,US,everyday,1607.85
+C01501,Phoenix,AZ,US,everyday,3534.18
+C01502,Detroit,MI,US,shopping_heavy,2525.97
+C01503,Nashville,TN,US,budget,2490.83
+C01504,Philadelphia,PA,US,shopping_heavy,4321.58
+C01505,Gainesville,FL,US,family,2596.71
+C01506,Raleigh,NC,US,family,3772.11
+C01507,Dallas,TX,US,family,4728.56
+C01508,Orlando,FL,US,family,3164.68
+C01509,Charlotte,NC,US,budget,2362.27
+C01510,San Antonio,TX,US,everyday,2570.95
+C01511,Philadelphia,PA,US,everyday,2970.38
+C01512,Orlando,FL,US,family,8500.0
+C01513,Charlotte,NC,US,family,1354.04
+C01514,Portland,OR,US,family,2510.85
+C01515,Miami,FL,US,family,3742.66
+C01516,New York,NY,US,shopping_heavy,2168.64
+C01517,Houston,TX,US,everyday,2068.7
+C01518,Los Angeles,CA,US,shopping_heavy,3015.5
+C01519,Atlanta,GA,US,everyday,4431.75
+C01520,Las Vegas,NV,US,everyday,1575.28
+C01521,Denver,CO,US,everyday,2912.16
+C01522,Jacksonville,FL,US,everyday,2343.91
+C01523,Seattle,WA,US,everyday,3899.22
+C01524,Portland,OR,US,shopping_heavy,4852.73
+C01525,Portland,OR,US,family,2911.64
+C01526,Los Angeles,CA,US,family,3422.13
+C01527,Tampa,FL,US,everyday,2804.57
+C01528,Baltimore,MD,US,family,3574.62
+C01529,Fort Worth,TX,US,travel_heavy,1477.9
+C01530,Charlotte,NC,US,budget,3225.92
+C01531,Boston,MA,US,family,3470.51
+C01532,Seattle,WA,US,budget,2594.01
+C01533,Chicago,IL,US,family,3259.05
+C01534,Orlando,FL,US,family,2901.94
+C01535,Indianapolis,IN,US,everyday,3379.53
+C01536,Detroit,MI,US,everyday,1437.82
+C01537,New York,NY,US,family,3167.84
+C01538,Portland,OR,US,everyday,1975.82
+C01539,Las Vegas,NV,US,shopping_heavy,3234.21
+C01540,Philadelphia,PA,US,everyday,1852.52
+C01541,Portland,OR,US,shopping_heavy,3894.49
+C01542,San Diego,CA,US,shopping_heavy,3484.4
+C01543,Seattle,WA,US,everyday,2425.79
+C01544,Atlanta,GA,US,budget,4416.09
+C01545,Las Vegas,NV,US,everyday,1494.26
+C01546,San Antonio,TX,US,shopping_heavy,2676.05
+C01547,Fort Worth,TX,US,shopping_heavy,2682.57
+C01548,Charlotte,NC,US,everyday,3026.11
+C01549,Fort Worth,TX,US,everyday,1745.9
+C01550,Raleigh,NC,US,everyday,1475.02
+C01551,Orlando,FL,US,budget,4335.4
+C01552,Indianapolis,IN,US,budget,2124.87
+C01553,Seattle,WA,US,everyday,3814.9
+C01554,Austin,TX,US,shopping_heavy,3679.8
+C01555,Fort Worth,TX,US,everyday,2663.05
+C01556,Austin,TX,US,everyday,3564.66
+C01557,Fort Worth,TX,US,everyday,2783.4
+C01558,Chicago,IL,US,travel_heavy,2297.2
+C01559,Philadelphia,PA,US,shopping_heavy,2919.65
+C01560,Charlotte,NC,US,everyday,1685.08
+C01561,Orlando,FL,US,everyday,1471.47
+C01562,Miami,FL,US,shopping_heavy,3178.74
+C01563,Baltimore,MD,US,everyday,1649.1
+C01564,Dallas,TX,US,budget,1200.0
+C01565,Fort Worth,TX,US,everyday,3684.85
+C01566,Los Angeles,CA,US,shopping_heavy,6597.43
+C01567,Indianapolis,IN,US,travel_heavy,2041.47
+C01568,Jacksonville,FL,US,shopping_heavy,2416.06
+C01569,Jacksonville,FL,US,everyday,2361.41
+C01570,Boston,MA,US,shopping_heavy,2358.78
+C01571,Baltimore,MD,US,budget,2892.08
+C01572,Boston,MA,US,family,2107.3
+C01573,Indianapolis,IN,US,everyday,3795.6
+C01574,Washington,DC,US,family,2729.37
+C01575,Atlanta,GA,US,shopping_heavy,7267.24
+C01576,Los Angeles,CA,US,everyday,1753.34
+C01577,Denver,CO,US,everyday,1964.71
+C01578,Columbus,OH,US,budget,3060.24
+C01579,San Antonio,TX,US,shopping_heavy,5761.3
+C01580,Seattle,WA,US,everyday,1379.01
+C01581,Seattle,WA,US,travel_heavy,2514.44
+C01582,Detroit,MI,US,shopping_heavy,1953.34
+C01583,Tampa,FL,US,everyday,3456.5
+C01584,New York,NY,US,everyday,2464.49
+C01585,Orlando,FL,US,family,1475.3
+C01586,Phoenix,AZ,US,travel_heavy,5085.23
+C01587,San Antonio,TX,US,family,3247.55
+C01588,Atlanta,GA,US,everyday,3568.66
+C01589,Houston,TX,US,everyday,2673.53
+C01590,Tampa,FL,US,family,4066.75
+C01591,Seattle,WA,US,everyday,4922.62
+C01592,Washington,DC,US,everyday,1450.07
+C01593,Washington,DC,US,family,1718.6
+C01594,Las Vegas,NV,US,shopping_heavy,1514.58
+C01595,Austin,TX,US,everyday,3144.15
+C01596,Las Vegas,NV,US,shopping_heavy,3231.29
+C01597,Charlotte,NC,US,shopping_heavy,2467.61
+C01598,Seattle,WA,US,everyday,1834.91
+C01599,Chicago,IL,US,travel_heavy,2767.03
+C01600,Philadelphia,PA,US,budget,1421.87
+C01601,Baltimore,MD,US,family,3441.83
+C01602,Miami,FL,US,budget,4436.74
+C01603,Raleigh,NC,US,shopping_heavy,1894.17
+C01604,Austin,TX,US,shopping_heavy,3067.79
+C01605,Los Angeles,CA,US,everyday,3236.38
+C01606,San Diego,CA,US,family,3701.87
+C01607,Raleigh,NC,US,family,3216.63
+C01608,Orlando,FL,US,everyday,4195.12
+C01609,Houston,TX,US,budget,2815.15
+C01610,Tampa,FL,US,shopping_heavy,2525.94
+C01611,New York,NY,US,everyday,3402.95
+C01612,Washington,DC,US,travel_heavy,2171.33
+C01613,Boston,MA,US,everyday,2146.4
+C01614,Portland,OR,US,shopping_heavy,6995.1
+C01615,Atlanta,GA,US,everyday,3763.06
+C01616,Phoenix,AZ,US,everyday,4222.12
+C01617,Miami,FL,US,everyday,1200.0
+C01618,Orlando,FL,US,everyday,2251.72
+C01619,Boston,MA,US,everyday,1200.0
+C01620,Seattle,WA,US,everyday,2827.18
+C01621,Fort Worth,TX,US,family,5977.6
+C01622,Columbus,OH,US,family,1540.91
+C01623,Detroit,MI,US,family,6534.46
+C01624,Fort Worth,TX,US,shopping_heavy,1895.18
+C01625,Charlotte,NC,US,everyday,3007.65
+C01626,Philadelphia,PA,US,travel_heavy,1977.13
+C01627,Jacksonville,FL,US,everyday,2133.86
+C01628,Phoenix,AZ,US,everyday,1464.76
+C01629,Miami,FL,US,budget,1593.11
+C01630,Tampa,FL,US,family,4139.08
+C01631,Washington,DC,US,shopping_heavy,2507.51
+C01632,Seattle,WA,US,everyday,4842.42
+C01633,Denver,CO,US,shopping_heavy,2093.96
+C01634,Denver,CO,US,everyday,3056.44
+C01635,Los Angeles,CA,US,budget,2783.36
+C01636,Philadelphia,PA,US,everyday,3840.79
+C01637,Orlando,FL,US,everyday,1769.47
+C01638,Indianapolis,IN,US,shopping_heavy,1482.82
+C01639,Philadelphia,PA,US,budget,2521.53
+C01640,Portland,OR,US,travel_heavy,1589.7
+C01641,Denver,CO,US,travel_heavy,1978.89
+C01642,Houston,TX,US,family,2160.02
+C01643,Fort Worth,TX,US,everyday,7958.62
+C01644,Gainesville,FL,US,everyday,1846.88
+C01645,Charlotte,NC,US,everyday,1616.84
+C01646,Nashville,TN,US,budget,2607.65
+C01647,Philadelphia,PA,US,shopping_heavy,3576.28
+C01648,Washington,DC,US,everyday,1532.91
+C01649,Austin,TX,US,family,3726.84
+C01650,Chicago,IL,US,everyday,2482.22
+C01651,Las Vegas,NV,US,everyday,2557.36
+C01652,Indianapolis,IN,US,shopping_heavy,4614.59
+C01653,Boston,MA,US,family,2535.66
+C01654,Houston,TX,US,everyday,2130.46
+C01655,Charlotte,NC,US,everyday,1876.31
+C01656,Portland,OR,US,family,2104.12
+C01657,Jacksonville,FL,US,shopping_heavy,2751.56
+C01658,Orlando,FL,US,travel_heavy,2104.8
+C01659,Austin,TX,US,everyday,3093.24
+C01660,Denver,CO,US,family,3623.9
+C01661,Portland,OR,US,travel_heavy,3311.56
+C01662,Denver,CO,US,budget,1200.0
+C01663,Los Angeles,CA,US,family,1235.31
+C01664,Dallas,TX,US,family,1913.49
+C01665,Orlando,FL,US,family,2663.04
+C01666,Indianapolis,IN,US,everyday,4522.16
+C01667,Nashville,TN,US,travel_heavy,4137.12
+C01668,Baltimore,MD,US,budget,3134.8
+C01669,Chicago,IL,US,everyday,4690.62
+C01670,Portland,OR,US,everyday,7451.42
+C01671,Phoenix,AZ,US,travel_heavy,2743.56
+C01672,Washington,DC,US,travel_heavy,4788.39
+C01673,Orlando,FL,US,everyday,4440.23
+C01674,Philadelphia,PA,US,everyday,2748.94
+C01675,Fort Worth,TX,US,family,1567.5
+C01676,Orlando,FL,US,family,2919.36
+C01677,Indianapolis,IN,US,budget,2173.1
+C01678,Chicago,IL,US,budget,1679.62
+C01679,Atlanta,GA,US,travel_heavy,2895.86
+C01680,Gainesville,FL,US,everyday,2199.63
+C01681,Columbus,OH,US,budget,2236.27
+C01682,Gainesville,FL,US,travel_heavy,2409.28
+C01683,Atlanta,GA,US,everyday,5103.47
+C01684,Gainesville,FL,US,budget,3716.32
+C01685,Gainesville,FL,US,everyday,2902.46
+C01686,San Diego,CA,US,everyday,4763.45
+C01687,Miami,FL,US,everyday,3678.33
+C01688,Charlotte,NC,US,everyday,1200.0
+C01689,Detroit,MI,US,family,2061.29
+C01690,San Diego,CA,US,travel_heavy,3229.59
+C01691,Indianapolis,IN,US,everyday,3624.41
+C01692,Detroit,MI,US,travel_heavy,3673.57
+C01693,Austin,TX,US,family,2732.33
+C01694,New York,NY,US,everyday,4274.57
+C01695,Austin,TX,US,budget,4325.13
+C01696,Seattle,WA,US,family,2712.91
+C01697,Charlotte,NC,US,travel_heavy,2707.01
+C01698,Gainesville,FL,US,everyday,3574.15
+C01699,Miami,FL,US,everyday,4114.53
+C01700,Baltimore,MD,US,everyday,2630.41
+C01701,Gainesville,FL,US,shopping_heavy,2256.38
+C01702,Columbus,OH,US,everyday,2439.43
+C01703,Baltimore,MD,US,shopping_heavy,1690.14
+C01704,Los Angeles,CA,US,everyday,2237.81
+C01705,Los Angeles,CA,US,budget,2432.96
+C01706,Raleigh,NC,US,everyday,3266.34
+C01707,Miami,FL,US,family,5741.87
+C01708,Philadelphia,PA,US,family,3274.84
+C01709,Columbus,OH,US,everyday,2123.78
+C01710,Austin,TX,US,travel_heavy,2427.77
+C01711,Austin,TX,US,everyday,3035.24
+C01712,Gainesville,FL,US,travel_heavy,5250.53
+C01713,Atlanta,GA,US,budget,3510.08
+C01714,Denver,CO,US,family,2394.54
+C01715,Jacksonville,FL,US,everyday,3691.51
+C01716,Indianapolis,IN,US,travel_heavy,3358.51
+C01717,Atlanta,GA,US,travel_heavy,2432.01
+C01718,Phoenix,AZ,US,everyday,4270.75
+C01719,Raleigh,NC,US,family,2319.11
+C01720,Gainesville,FL,US,budget,1581.16
+C01721,Gainesville,FL,US,family,5225.98
+C01722,Houston,TX,US,everyday,6962.07
+C01723,Tampa,FL,US,everyday,2770.04
+C01724,Indianapolis,IN,US,everyday,6685.78
+C01725,Los Angeles,CA,US,everyday,2470.21
+C01726,Philadelphia,PA,US,everyday,1200.0
+C01727,Columbus,OH,US,shopping_heavy,2227.73
+C01728,Charlotte,NC,US,everyday,1885.84
+C01729,San Diego,CA,US,everyday,2014.86
+C01730,Portland,OR,US,family,3524.36
+C01731,San Antonio,TX,US,travel_heavy,1757.18
+C01732,Miami,FL,US,travel_heavy,4584.8
+C01733,Denver,CO,US,everyday,1200.0
+C01734,Chicago,IL,US,everyday,5284.95
+C01735,Columbus,OH,US,everyday,6381.58
+C01736,Philadelphia,PA,US,everyday,2201.65
+C01737,Miami,FL,US,everyday,4146.9
+C01738,Denver,CO,US,shopping_heavy,1620.55
+C01739,Portland,OR,US,everyday,1765.35
+C01740,Washington,DC,US,family,1838.0
+C01741,Chicago,IL,US,budget,2018.4
+C01742,Denver,CO,US,everyday,2390.28
+C01743,Fort Worth,TX,US,travel_heavy,1200.0
+C01744,Jacksonville,FL,US,family,2750.92
+C01745,San Antonio,TX,US,everyday,2067.3
+C01746,Indianapolis,IN,US,budget,4469.71
+C01747,Austin,TX,US,shopping_heavy,1734.52
+C01748,Jacksonville,FL,US,budget,2986.07
+C01749,San Diego,CA,US,family,1421.71
+C01750,Gainesville,FL,US,everyday,8347.79
+C01751,Baltimore,MD,US,travel_heavy,8500.0
+C01752,Austin,TX,US,everyday,1837.1
+C01753,Atlanta,GA,US,everyday,5192.07
+C01754,Houston,TX,US,travel_heavy,5145.23
+C01755,Chicago,IL,US,everyday,6249.57
+C01756,Indianapolis,IN,US,budget,2806.62
+C01757,San Diego,CA,US,shopping_heavy,3085.5
+C01758,Miami,FL,US,shopping_heavy,1326.12
+C01759,Nashville,TN,US,budget,2999.44
+C01760,Nashville,TN,US,everyday,4491.37
+C01761,Raleigh,NC,US,everyday,4493.24
+C01762,Phoenix,AZ,US,shopping_heavy,2069.28
+C01763,Houston,TX,US,shopping_heavy,1702.26
+C01764,Dallas,TX,US,everyday,4012.39
+C01765,Dallas,TX,US,everyday,4737.83
+C01766,Orlando,FL,US,family,3161.48
+C01767,Indianapolis,IN,US,everyday,2298.14
+C01768,Tampa,FL,US,budget,4005.63
+C01769,Columbus,OH,US,budget,1556.26
+C01770,Austin,TX,US,travel_heavy,3717.83
+C01771,Fort Worth,TX,US,everyday,1873.64
+C01772,Philadelphia,PA,US,travel_heavy,5819.84
+C01773,Detroit,MI,US,everyday,1515.87
+C01774,Indianapolis,IN,US,budget,7542.94
+C01775,Detroit,MI,US,everyday,2182.81
+C01776,New York,NY,US,everyday,2165.9
+C01777,Indianapolis,IN,US,everyday,1647.57
+C01778,Phoenix,AZ,US,everyday,3706.74
+C01779,Nashville,TN,US,everyday,3195.54
+C01780,Portland,OR,US,family,3129.64
+C01781,Seattle,WA,US,budget,4843.83
+C01782,Detroit,MI,US,budget,2841.91
+C01783,Detroit,MI,US,shopping_heavy,2864.58
+C01784,Las Vegas,NV,US,budget,1417.31
+C01785,Chicago,IL,US,everyday,2349.5
+C01786,Jacksonville,FL,US,everyday,2591.37
+C01787,San Diego,CA,US,family,1630.0
+C01788,Boston,MA,US,everyday,1200.0
+C01789,Indianapolis,IN,US,everyday,3136.19
+C01790,Seattle,WA,US,shopping_heavy,3195.86
+C01791,Orlando,FL,US,shopping_heavy,3962.99
+C01792,Phoenix,AZ,US,budget,5569.84
+C01793,New York,NY,US,budget,4677.58
+C01794,Gainesville,FL,US,family,2347.79
+C01795,New York,NY,US,everyday,2604.36
+C01796,New York,NY,US,shopping_heavy,2096.29
+C01797,Philadelphia,PA,US,travel_heavy,3183.44
+C01798,San Antonio,TX,US,budget,3377.39
+C01799,Seattle,WA,US,everyday,3900.12
+C01800,Los Angeles,CA,US,everyday,3029.29
+C01801,Chicago,IL,US,shopping_heavy,2519.72
+C01802,San Antonio,TX,US,everyday,2329.61
+C01803,Tampa,FL,US,family,4512.17
+C01804,Houston,TX,US,family,3979.14
+C01805,San Antonio,TX,US,family,2002.04
+C01806,Las Vegas,NV,US,budget,2517.36
+C01807,Gainesville,FL,US,everyday,2460.59
+C01808,Orlando,FL,US,shopping_heavy,2968.72
+C01809,Boston,MA,US,everyday,3404.79
+C01810,Denver,CO,US,everyday,2173.24
+C01811,Denver,CO,US,everyday,1471.8
+C01812,Los Angeles,CA,US,everyday,3825.56
+C01813,Las Vegas,NV,US,everyday,6252.74
+C01814,Denver,CO,US,everyday,2527.26
+C01815,Washington,DC,US,family,2319.35
+C01816,Los Angeles,CA,US,travel_heavy,1363.85
+C01817,Las Vegas,NV,US,everyday,6495.06
+C01818,Chicago,IL,US,budget,6491.77
+C01819,Philadelphia,PA,US,family,1759.11
+C01820,Tampa,FL,US,everyday,3308.16
+C01821,Denver,CO,US,everyday,2334.14
+C01822,Charlotte,NC,US,shopping_heavy,3279.51
+C01823,Dallas,TX,US,budget,4540.61
+C01824,Tampa,FL,US,family,5379.91
+C01825,Indianapolis,IN,US,everyday,2560.15
+C01826,Seattle,WA,US,family,2765.36
+C01827,Atlanta,GA,US,family,2281.4
+C01828,Seattle,WA,US,everyday,4273.79
+C01829,Jacksonville,FL,US,travel_heavy,3321.57
+C01830,Miami,FL,US,shopping_heavy,1273.5
+C01831,Las Vegas,NV,US,budget,1397.51
+C01832,Charlotte,NC,US,everyday,4096.54
+C01833,Raleigh,NC,US,budget,1727.86
+C01834,Columbus,OH,US,shopping_heavy,2243.38
+C01835,Atlanta,GA,US,everyday,1393.89
+C01836,Austin,TX,US,everyday,1416.48
+C01837,Columbus,OH,US,shopping_heavy,2320.77
+C01838,San Diego,CA,US,everyday,2840.44
+C01839,Portland,OR,US,everyday,2322.17
+C01840,San Antonio,TX,US,family,3690.82
+C01841,Chicago,IL,US,everyday,2046.05
+C01842,Columbus,OH,US,everyday,1598.76
+C01843,Chicago,IL,US,budget,3583.01
+C01844,Los Angeles,CA,US,family,3760.45
+C01845,Chicago,IL,US,budget,2373.67
+C01846,New York,NY,US,family,1576.8
+C01847,Columbus,OH,US,everyday,3853.88
+C01848,New York,NY,US,budget,3333.9
+C01849,Austin,TX,US,budget,2771.42
+C01850,New York,NY,US,shopping_heavy,3858.22
+C01851,Phoenix,AZ,US,travel_heavy,4278.52
+C01852,New York,NY,US,everyday,3767.0
+C01853,Tampa,FL,US,everyday,3929.02
+C01854,Philadelphia,PA,US,everyday,2499.93
+C01855,Orlando,FL,US,everyday,3011.98
+C01856,Chicago,IL,US,everyday,2850.72
+C01857,Jacksonville,FL,US,budget,1779.61
+C01858,Denver,CO,US,budget,3628.98
+C01859,Atlanta,GA,US,everyday,1952.91
+C01860,Washington,DC,US,budget,1579.66
+C01861,Denver,CO,US,everyday,5058.49
+C01862,Chicago,IL,US,shopping_heavy,2081.13
+C01863,Phoenix,AZ,US,everyday,1756.54
+C01864,New York,NY,US,everyday,3698.6
+C01865,Portland,OR,US,everyday,1200.0
+C01866,New York,NY,US,budget,2170.97
+C01867,Boston,MA,US,shopping_heavy,2859.42
+C01868,Indianapolis,IN,US,everyday,2007.7
+C01869,Indianapolis,IN,US,everyday,1618.99
+C01870,Baltimore,MD,US,family,1368.2
+C01871,Philadelphia,PA,US,shopping_heavy,4473.36
+C01872,Portland,OR,US,travel_heavy,3194.49
+C01873,Raleigh,NC,US,everyday,1627.59
+C01874,Las Vegas,NV,US,budget,3624.82
+C01875,Gainesville,FL,US,everyday,1237.01
+C01876,Charlotte,NC,US,everyday,3398.79
+C01877,Tampa,FL,US,travel_heavy,2604.24
+C01878,San Diego,CA,US,travel_heavy,5020.43
+C01879,Detroit,MI,US,budget,3204.24
+C01880,Nashville,TN,US,everyday,2243.89
+C01881,Philadelphia,PA,US,family,6038.61
+C01882,San Antonio,TX,US,travel_heavy,1932.98
+C01883,Jacksonville,FL,US,everyday,2478.94
+C01884,Indianapolis,IN,US,budget,2082.57
+C01885,Jacksonville,FL,US,family,2470.01
+C01886,Fort Worth,TX,US,everyday,3772.19
+C01887,Phoenix,AZ,US,travel_heavy,2820.16
+C01888,Philadelphia,PA,US,everyday,1531.77
+C01889,Indianapolis,IN,US,everyday,2935.49
+C01890,Miami,FL,US,budget,1735.37
+C01891,Miami,FL,US,family,2390.01
+C01892,Houston,TX,US,budget,2405.32
+C01893,Los Angeles,CA,US,shopping_heavy,2339.07
+C01894,Gainesville,FL,US,everyday,2773.5
+C01895,Las Vegas,NV,US,family,2487.6
+C01896,Miami,FL,US,everyday,1682.94
+C01897,Dallas,TX,US,everyday,1280.32
+C01898,Indianapolis,IN,US,family,2473.18
+C01899,Detroit,MI,US,travel_heavy,2544.42
+C01900,Boston,MA,US,everyday,1351.36
+C01901,Baltimore,MD,US,shopping_heavy,2142.5
+C01902,Raleigh,NC,US,everyday,3074.81
+C01903,Columbus,OH,US,everyday,6381.23
+C01904,Chicago,IL,US,travel_heavy,2319.47
+C01905,Miami,FL,US,budget,2138.11
+C01906,Jacksonville,FL,US,shopping_heavy,2283.76
+C01907,Gainesville,FL,US,everyday,2807.27
+C01908,Detroit,MI,US,budget,6769.93
+C01909,Columbus,OH,US,family,2742.16
+C01910,Denver,CO,US,travel_heavy,1294.77
+C01911,Jacksonville,FL,US,everyday,1847.06
+C01912,Chicago,IL,US,budget,2102.95
+C01913,Gainesville,FL,US,shopping_heavy,3080.05
+C01914,San Antonio,TX,US,family,3282.19
+C01915,Chicago,IL,US,travel_heavy,4209.89
+C01916,Denver,CO,US,everyday,3815.14
+C01917,Houston,TX,US,family,4378.68
+C01918,Philadelphia,PA,US,family,3250.72
+C01919,Tampa,FL,US,everyday,3469.45
+C01920,Fort Worth,TX,US,budget,6306.51
+C01921,Gainesville,FL,US,shopping_heavy,2546.5
+C01922,Raleigh,NC,US,everyday,4087.73
+C01923,Las Vegas,NV,US,travel_heavy,1379.32
+C01924,Detroit,MI,US,travel_heavy,3332.87
+C01925,Boston,MA,US,budget,1772.21
+C01926,New York,NY,US,family,3681.04
+C01927,Las Vegas,NV,US,everyday,4124.51
+C01928,Jacksonville,FL,US,everyday,3476.7
+C01929,Houston,TX,US,everyday,5387.74
+C01930,New York,NY,US,everyday,5088.53
+C01931,Nashville,TN,US,everyday,2156.27
+C01932,Tampa,FL,US,everyday,3483.98
+C01933,Houston,TX,US,travel_heavy,2385.16
+C01934,Raleigh,NC,US,travel_heavy,1861.58
+C01935,Seattle,WA,US,budget,1221.76
+C01936,Orlando,FL,US,shopping_heavy,2083.51
+C01937,Seattle,WA,US,shopping_heavy,2531.31
+C01938,Orlando,FL,US,everyday,2735.0
+C01939,Portland,OR,US,budget,1782.0
+C01940,Houston,TX,US,family,4274.4
+C01941,Baltimore,MD,US,family,3110.17
+C01942,Nashville,TN,US,shopping_heavy,3104.62
+C01943,Raleigh,NC,US,budget,2787.18
+C01944,Los Angeles,CA,US,everyday,3989.08
+C01945,Detroit,MI,US,shopping_heavy,2812.46
+C01946,Portland,OR,US,shopping_heavy,3895.24
+C01947,Houston,TX,US,budget,2950.08
+C01948,Miami,FL,US,budget,2228.02
+C01949,Fort Worth,TX,US,everyday,3854.3
+C01950,Charlotte,NC,US,everyday,2208.75
+C01951,Houston,TX,US,shopping_heavy,1901.03
+C01952,Tampa,FL,US,everyday,1200.0
+C01953,Philadelphia,PA,US,family,2900.99
+C01954,Tampa,FL,US,everyday,1739.62
+C01955,Gainesville,FL,US,budget,3078.08
+C01956,Indianapolis,IN,US,budget,2996.87
+C01957,Raleigh,NC,US,everyday,2783.42
+C01958,Austin,TX,US,travel_heavy,2652.13
+C01959,Orlando,FL,US,everyday,2067.57
+C01960,Chicago,IL,US,everyday,3352.85
+C01961,Raleigh,NC,US,everyday,2994.33
+C01962,Nashville,TN,US,family,2057.01
+C01963,Portland,OR,US,shopping_heavy,3675.74
+C01964,Atlanta,GA,US,budget,1655.32
+C01965,Boston,MA,US,family,6162.64
+C01966,Jacksonville,FL,US,everyday,1549.39
+C01967,Charlotte,NC,US,everyday,1255.27
+C01968,San Antonio,TX,US,family,1298.35
+C01969,Dallas,TX,US,budget,2638.92
+C01970,Chicago,IL,US,budget,2564.76
+C01971,San Antonio,TX,US,budget,3938.36
+C01972,Jacksonville,FL,US,everyday,2730.05
+C01973,Portland,OR,US,family,2066.99
+C01974,Charlotte,NC,US,everyday,3054.18
+C01975,Nashville,TN,US,travel_heavy,7212.34
+C01976,Raleigh,NC,US,family,1445.94
+C01977,Gainesville,FL,US,family,1698.07
+C01978,Indianapolis,IN,US,family,3903.81
+C01979,Charlotte,NC,US,everyday,2042.3
+C01980,Austin,TX,US,everyday,4375.21
+C01981,Fort Worth,TX,US,travel_heavy,4989.87
+C01982,Orlando,FL,US,budget,4276.24
+C01983,Baltimore,MD,US,budget,2588.44
+C01984,New York,NY,US,family,2540.88
+C01985,Los Angeles,CA,US,everyday,1757.44
+C01986,Orlando,FL,US,everyday,3641.17
+C01987,Detroit,MI,US,shopping_heavy,1985.78
+C01988,Los Angeles,CA,US,shopping_heavy,1551.19
+C01989,Indianapolis,IN,US,budget,3593.61
+C01990,Indianapolis,IN,US,family,1375.6
+C01991,Washington,DC,US,travel_heavy,3793.16
+C01992,Austin,TX,US,budget,1585.07
+C01993,Atlanta,GA,US,everyday,6223.99
+C01994,San Diego,CA,US,everyday,2743.58
+C01995,Raleigh,NC,US,everyday,1900.67
+C01996,Chicago,IL,US,everyday,2728.01
+C01997,Las Vegas,NV,US,everyday,1936.02
+C01998,Miami,FL,US,everyday,3148.58
+C01999,Orlando,FL,US,everyday,1296.32
+C02000,Boston,MA,US,family,3298.25
+C02001,Indianapolis,IN,US,everyday,2093.31
+C02002,Gainesville,FL,US,travel_heavy,1837.41
+C02003,Gainesville,FL,US,everyday,1408.96
+C02004,Raleigh,NC,US,everyday,3220.8
+C02005,Indianapolis,IN,US,shopping_heavy,1628.51
+C02006,Los Angeles,CA,US,shopping_heavy,4599.66
+C02007,Tampa,FL,US,everyday,2532.15
+C02008,Tampa,FL,US,everyday,6162.84
+C02009,Columbus,OH,US,budget,6568.8
+C02010,Orlando,FL,US,family,6213.79
+C02011,Denver,CO,US,family,1627.61
+C02012,Charlotte,NC,US,family,2371.64
+C02013,Las Vegas,NV,US,everyday,4163.45
+C02014,Fort Worth,TX,US,travel_heavy,1208.41
+C02015,Philadelphia,PA,US,budget,2282.78
+C02016,Chicago,IL,US,everyday,2513.72
+C02017,San Diego,CA,US,family,1446.29
+C02018,Las Vegas,NV,US,family,2142.57
+C02019,Charlotte,NC,US,travel_heavy,1959.74
+C02020,Jacksonville,FL,US,family,2046.23
+C02021,Las Vegas,NV,US,everyday,3788.16
+C02022,Denver,CO,US,travel_heavy,4228.25
+C02023,Miami,FL,US,everyday,1500.29
+C02024,Gainesville,FL,US,travel_heavy,2190.75
+C02025,Columbus,OH,US,everyday,2039.85
+C02026,Miami,FL,US,budget,3818.57
+C02027,San Diego,CA,US,everyday,2959.93
+C02028,Los Angeles,CA,US,everyday,3102.59
+C02029,Seattle,WA,US,family,3744.36
+C02030,New York,NY,US,travel_heavy,3080.59
+C02031,Austin,TX,US,budget,2678.43
+C02032,Orlando,FL,US,everyday,3210.62
+C02033,Detroit,MI,US,budget,1626.98
+C02034,New York,NY,US,everyday,3515.15
+C02035,Detroit,MI,US,budget,1441.97
+C02036,Baltimore,MD,US,budget,1200.0
+C02037,Detroit,MI,US,everyday,1929.9
+C02038,Miami,FL,US,everyday,1843.97
+C02039,Philadelphia,PA,US,family,2242.81
+C02040,Atlanta,GA,US,family,3882.32
+C02041,Miami,FL,US,budget,1200.0
+C02042,Fort Worth,TX,US,everyday,7739.71
+C02043,New York,NY,US,budget,2892.09
+C02044,Indianapolis,IN,US,family,3283.46
+C02045,Denver,CO,US,everyday,3108.85
+C02046,Phoenix,AZ,US,family,2285.73
+C02047,Seattle,WA,US,budget,2191.79
+C02048,Denver,CO,US,everyday,4184.79
+C02049,Baltimore,MD,US,family,3664.05
+C02050,Houston,TX,US,family,4739.22
+C02051,Indianapolis,IN,US,everyday,2642.31
+C02052,New York,NY,US,budget,1573.37
+C02053,Denver,CO,US,everyday,5061.15
+C02054,Baltimore,MD,US,everyday,1363.38
+C02055,Washington,DC,US,shopping_heavy,2100.22
+C02056,Dallas,TX,US,everyday,1380.73
+C02057,Miami,FL,US,budget,1638.79
+C02058,Charlotte,NC,US,budget,2096.19
+C02059,Detroit,MI,US,shopping_heavy,6480.44
+C02060,New York,NY,US,travel_heavy,1815.64
+C02061,Denver,CO,US,budget,1722.66
+C02062,Boston,MA,US,everyday,3334.86
+C02063,Dallas,TX,US,budget,4689.12
+C02064,Columbus,OH,US,everyday,2083.83
+C02065,Philadelphia,PA,US,everyday,2028.15
+C02066,Baltimore,MD,US,everyday,6665.14
+C02067,Phoenix,AZ,US,everyday,6265.32
+C02068,Nashville,TN,US,everyday,3413.41
+C02069,Seattle,WA,US,everyday,1998.63
+C02070,Los Angeles,CA,US,family,4060.12
+C02071,Indianapolis,IN,US,everyday,5810.12
+C02072,Portland,OR,US,travel_heavy,2312.55
+C02073,Orlando,FL,US,everyday,1503.5
+C02074,Charlotte,NC,US,everyday,1841.01
+C02075,San Antonio,TX,US,everyday,4217.4
+C02076,Phoenix,AZ,US,everyday,1961.99
+C02077,Boston,MA,US,budget,2860.04
+C02078,Boston,MA,US,everyday,1200.0
+C02079,Chicago,IL,US,everyday,2227.95
+C02080,Baltimore,MD,US,everyday,3208.21
+C02081,Chicago,IL,US,everyday,2806.45
+C02082,San Diego,CA,US,budget,3356.31
+C02083,Gainesville,FL,US,family,3202.17
+C02084,Baltimore,MD,US,shopping_heavy,1955.36
+C02085,San Antonio,TX,US,everyday,3346.97
+C02086,San Antonio,TX,US,budget,3070.35
+C02087,Indianapolis,IN,US,everyday,2295.46
+C02088,Philadelphia,PA,US,everyday,3740.69
+C02089,Los Angeles,CA,US,shopping_heavy,3565.12
+C02090,Boston,MA,US,everyday,3080.68
+C02091,Austin,TX,US,everyday,3019.36
+C02092,Indianapolis,IN,US,everyday,2304.12
+C02093,Chicago,IL,US,shopping_heavy,3255.77
+C02094,Houston,TX,US,everyday,2639.33
+C02095,New York,NY,US,travel_heavy,1200.0
+C02096,Atlanta,GA,US,everyday,3352.43
+C02097,Chicago,IL,US,family,2355.83
+C02098,Seattle,WA,US,everyday,3777.09
+C02099,Columbus,OH,US,everyday,3118.66
+C02100,Jacksonville,FL,US,family,2117.7
+C02101,Orlando,FL,US,shopping_heavy,1820.8
+C02102,Columbus,OH,US,everyday,3240.68
+C02103,Columbus,OH,US,budget,3563.99
+C02104,Miami,FL,US,budget,1739.87
+C02105,Phoenix,AZ,US,everyday,3460.8
+C02106,Nashville,TN,US,everyday,1536.56
+C02107,Columbus,OH,US,shopping_heavy,3727.11
+C02108,Phoenix,AZ,US,family,2690.71
+C02109,Houston,TX,US,budget,5627.29
+C02110,Fort Worth,TX,US,family,1862.63
+C02111,Atlanta,GA,US,shopping_heavy,1886.64
+C02112,Houston,TX,US,everyday,2316.27
+C02113,Atlanta,GA,US,everyday,2411.52
+C02114,Seattle,WA,US,everyday,2830.42
+C02115,Denver,CO,US,family,2400.83
+C02116,San Diego,CA,US,everyday,5907.47
+C02117,Seattle,WA,US,everyday,1645.95
+C02118,Boston,MA,US,everyday,3407.89
+C02119,San Diego,CA,US,everyday,2895.23
+C02120,Miami,FL,US,everyday,3161.2
+C02121,Los Angeles,CA,US,shopping_heavy,3635.99
+C02122,Nashville,TN,US,everyday,4734.72
+C02123,Las Vegas,NV,US,travel_heavy,2975.93
+C02124,Austin,TX,US,everyday,2118.19
+C02125,Detroit,MI,US,everyday,2451.24
+C02126,San Diego,CA,US,shopping_heavy,2720.57
+C02127,Seattle,WA,US,shopping_heavy,2968.5
+C02128,Las Vegas,NV,US,travel_heavy,4379.61
+C02129,Miami,FL,US,budget,1536.67
+C02130,Atlanta,GA,US,family,2363.95
+C02131,Boston,MA,US,family,2555.99
+C02132,Seattle,WA,US,everyday,4926.2
+C02133,Atlanta,GA,US,everyday,2267.31
+C02134,Boston,MA,US,everyday,3071.89
+C02135,Jacksonville,FL,US,family,2345.78
+C02136,Phoenix,AZ,US,everyday,2835.67
+C02137,Boston,MA,US,budget,1200.0
+C02138,Nashville,TN,US,everyday,3143.05
+C02139,San Antonio,TX,US,family,4904.35
+C02140,Portland,OR,US,budget,2756.55
+C02141,Boston,MA,US,everyday,2977.04
+C02142,Houston,TX,US,family,3204.26
+C02143,Tampa,FL,US,family,1726.88
+C02144,Phoenix,AZ,US,family,2391.67
+C02145,Charlotte,NC,US,everyday,1342.46
+C02146,Indianapolis,IN,US,family,2017.73
+C02147,Gainesville,FL,US,everyday,4154.98
+C02148,Phoenix,AZ,US,travel_heavy,1731.79
+C02149,San Antonio,TX,US,everyday,2698.33
+C02150,Fort Worth,TX,US,travel_heavy,3343.82
+C02151,Dallas,TX,US,travel_heavy,2120.03
+C02152,Portland,OR,US,everyday,2422.07
+C02153,Portland,OR,US,everyday,1553.0
+C02154,Portland,OR,US,everyday,1200.0
+C02155,Orlando,FL,US,everyday,1365.29
+C02156,Los Angeles,CA,US,travel_heavy,2337.57
+C02157,New York,NY,US,everyday,3733.08
+C02158,Orlando,FL,US,budget,1933.39
+C02159,Raleigh,NC,US,shopping_heavy,3604.92
+C02160,Atlanta,GA,US,budget,4873.06
+C02161,Indianapolis,IN,US,family,3360.86
+C02162,Los Angeles,CA,US,everyday,2540.94
+C02163,Tampa,FL,US,everyday,1798.47
+C02164,Nashville,TN,US,budget,3140.36
+C02165,Columbus,OH,US,family,2310.63
+C02166,Washington,DC,US,family,2907.86
+C02167,Washington,DC,US,shopping_heavy,3027.67
+C02168,Charlotte,NC,US,family,4108.86
+C02169,San Antonio,TX,US,everyday,1633.29
+C02170,Portland,OR,US,budget,3873.08
+C02171,Chicago,IL,US,family,3064.93
+C02172,San Antonio,TX,US,family,2338.02
+C02173,Seattle,WA,US,budget,2402.01
+C02174,San Antonio,TX,US,shopping_heavy,2914.04
+C02175,Atlanta,GA,US,shopping_heavy,2566.16
+C02176,Miami,FL,US,everyday,1200.0
+C02177,Raleigh,NC,US,everyday,5455.47
+C02178,Chicago,IL,US,everyday,1897.7
+C02179,Austin,TX,US,shopping_heavy,2652.92
+C02180,Gainesville,FL,US,budget,5000.98
+C02181,Los Angeles,CA,US,budget,3735.31
+C02182,Miami,FL,US,everyday,4289.59
+C02183,Detroit,MI,US,budget,3194.46
+C02184,Orlando,FL,US,shopping_heavy,1869.96
+C02185,Philadelphia,PA,US,everyday,7129.0
+C02186,Los Angeles,CA,US,budget,1462.75
+C02187,Orlando,FL,US,shopping_heavy,6573.99
+C02188,Baltimore,MD,US,travel_heavy,2340.21
+C02189,Chicago,IL,US,everyday,6459.45
+C02190,Raleigh,NC,US,everyday,1200.0
+C02191,Houston,TX,US,everyday,1434.0
+C02192,Columbus,OH,US,everyday,2973.04
+C02193,Denver,CO,US,everyday,2727.81
+C02194,San Antonio,TX,US,family,3007.12
+C02195,Nashville,TN,US,everyday,7437.21
+C02196,Washington,DC,US,everyday,1980.24
+C02197,Austin,TX,US,shopping_heavy,2204.37
+C02198,Atlanta,GA,US,everyday,2986.92
+C02199,Houston,TX,US,family,4571.08
+C02200,Detroit,MI,US,budget,2964.17
+C02201,Denver,CO,US,travel_heavy,1334.47
+C02202,Miami,FL,US,everyday,1617.42
+C02203,Detroit,MI,US,travel_heavy,3446.95
+C02204,Chicago,IL,US,travel_heavy,2184.77
+C02205,Boston,MA,US,travel_heavy,2600.31
+C02206,Baltimore,MD,US,family,2862.84
+C02207,Detroit,MI,US,everyday,4997.74
+C02208,Dallas,TX,US,everyday,4182.98
+C02209,Washington,DC,US,shopping_heavy,2200.75
+C02210,Nashville,TN,US,family,3499.62
+C02211,Portland,OR,US,everyday,2610.47
+C02212,Dallas,TX,US,family,3780.68
+C02213,Los Angeles,CA,US,everyday,2212.35
+C02214,Phoenix,AZ,US,everyday,1806.1
+C02215,New York,NY,US,everyday,1200.0
+C02216,Raleigh,NC,US,everyday,3457.01
+C02217,Gainesville,FL,US,travel_heavy,5446.61
+C02218,Austin,TX,US,family,6062.28
+C02219,Phoenix,AZ,US,everyday,3641.79
+C02220,Jacksonville,FL,US,budget,2468.12
+C02221,Austin,TX,US,shopping_heavy,3114.63
+C02222,Tampa,FL,US,shopping_heavy,5915.99
+C02223,Portland,OR,US,everyday,2480.6
+C02224,Phoenix,AZ,US,everyday,1749.91
+C02225,Austin,TX,US,travel_heavy,2338.57
+C02226,Columbus,OH,US,everyday,1805.82
+C02227,Houston,TX,US,shopping_heavy,1252.11
+C02228,Washington,DC,US,budget,4277.58
+C02229,New York,NY,US,everyday,4687.26
+C02230,Orlando,FL,US,travel_heavy,1398.24
+C02231,Charlotte,NC,US,travel_heavy,2037.74
+C02232,Atlanta,GA,US,travel_heavy,3683.03
+C02233,Portland,OR,US,everyday,5917.79
+C02234,Orlando,FL,US,everyday,2279.97
+C02235,Austin,TX,US,everyday,2289.04
+C02236,Austin,TX,US,family,2681.16
+C02237,Orlando,FL,US,shopping_heavy,3193.95
+C02238,Houston,TX,US,everyday,4466.72
+C02239,Boston,MA,US,everyday,1581.55
+C02240,Boston,MA,US,travel_heavy,4412.28
+C02241,Raleigh,NC,US,travel_heavy,3362.98
+C02242,Orlando,FL,US,family,3887.75
+C02243,San Antonio,TX,US,everyday,1979.11
+C02244,Tampa,FL,US,budget,4370.8
+C02245,Las Vegas,NV,US,family,3220.79
+C02246,Atlanta,GA,US,everyday,2131.51
+C02247,Gainesville,FL,US,everyday,1682.12
+C02248,Baltimore,MD,US,travel_heavy,1264.52
+C02249,San Diego,CA,US,everyday,2881.05
+C02250,San Diego,CA,US,everyday,3924.49
+C02251,Phoenix,AZ,US,budget,1200.0
+C02252,Baltimore,MD,US,everyday,5526.39
+C02253,Fort Worth,TX,US,everyday,2733.64
+C02254,Fort Worth,TX,US,everyday,1875.74
+C02255,San Antonio,TX,US,everyday,1567.99
+C02256,Tampa,FL,US,shopping_heavy,1377.24
+C02257,Miami,FL,US,budget,2523.37
+C02258,Seattle,WA,US,everyday,4764.95
+C02259,Portland,OR,US,family,4206.46
+C02260,Jacksonville,FL,US,everyday,6240.29
+C02261,Chicago,IL,US,travel_heavy,3730.42
+C02262,Detroit,MI,US,family,2198.57
+C02263,Washington,DC,US,everyday,4312.98
+C02264,Los Angeles,CA,US,budget,1832.02
+C02265,Washington,DC,US,shopping_heavy,2021.55
+C02266,Denver,CO,US,family,3014.88
+C02267,San Antonio,TX,US,travel_heavy,2329.92
+C02268,Tampa,FL,US,everyday,1766.81
+C02269,Boston,MA,US,family,1897.54
+C02270,Nashville,TN,US,travel_heavy,2068.66
+C02271,Phoenix,AZ,US,everyday,2122.13
+C02272,Boston,MA,US,family,4539.01
+C02273,Phoenix,AZ,US,travel_heavy,1762.29
+C02274,Phoenix,AZ,US,travel_heavy,1798.67
+C02275,San Diego,CA,US,everyday,1764.65
+C02276,Miami,FL,US,everyday,2233.19
+C02277,San Diego,CA,US,everyday,3456.98
+C02278,Seattle,WA,US,budget,2201.72
+C02279,Los Angeles,CA,US,shopping_heavy,1702.38
+C02280,Boston,MA,US,travel_heavy,1888.07
+C02281,Jacksonville,FL,US,everyday,2787.15
+C02282,Boston,MA,US,everyday,3280.29
+C02283,Gainesville,FL,US,budget,1334.57
+C02284,Fort Worth,TX,US,shopping_heavy,2832.95
+C02285,Tampa,FL,US,everyday,2257.91
+C02286,Nashville,TN,US,everyday,1200.0
+C02287,Philadelphia,PA,US,everyday,1964.55
+C02288,Tampa,FL,US,everyday,2861.8
+C02289,Boston,MA,US,everyday,2989.58
+C02290,Dallas,TX,US,shopping_heavy,3026.86
+C02291,Tampa,FL,US,everyday,3099.97
+C02292,Gainesville,FL,US,everyday,1200.0
+C02293,Portland,OR,US,budget,3873.22
+C02294,Orlando,FL,US,budget,2470.89
+C02295,Columbus,OH,US,budget,2351.48
+C02296,Dallas,TX,US,shopping_heavy,2730.13
+C02297,Columbus,OH,US,everyday,3067.88
+C02298,Boston,MA,US,everyday,2329.96
+C02299,Portland,OR,US,travel_heavy,2511.16
+C02300,Orlando,FL,US,shopping_heavy,1277.9
+C02301,Los Angeles,CA,US,budget,3513.24
+C02302,Philadelphia,PA,US,everyday,1697.15
+C02303,Philadelphia,PA,US,everyday,1932.94
+C02304,Phoenix,AZ,US,shopping_heavy,1494.3
+C02305,Atlanta,GA,US,family,2605.34
+C02306,Houston,TX,US,everyday,1449.48
+C02307,Philadelphia,PA,US,everyday,2027.24
+C02308,Portland,OR,US,everyday,2818.99
+C02309,Portland,OR,US,everyday,3760.47
+C02310,Jacksonville,FL,US,budget,1756.09
+C02311,Denver,CO,US,everyday,1218.92
+C02312,Portland,OR,US,shopping_heavy,3650.55
+C02313,San Antonio,TX,US,travel_heavy,2678.51
+C02314,Washington,DC,US,everyday,4768.12
+C02315,Chicago,IL,US,everyday,4599.47
+C02316,Orlando,FL,US,shopping_heavy,6309.77
+C02317,Dallas,TX,US,everyday,2110.5
+C02318,Charlotte,NC,US,shopping_heavy,3273.99
+C02319,Chicago,IL,US,family,4254.55
+C02320,San Diego,CA,US,travel_heavy,1875.97
+C02321,Seattle,WA,US,travel_heavy,2311.88
+C02322,Dallas,TX,US,everyday,2713.18
+C02323,San Diego,CA,US,shopping_heavy,2955.13
+C02324,Chicago,IL,US,family,2886.25
+C02325,Nashville,TN,US,everyday,3148.21
+C02326,Fort Worth,TX,US,budget,2137.78
+C02327,Gainesville,FL,US,everyday,4028.53
+C02328,Detroit,MI,US,budget,1539.66
+C02329,Las Vegas,NV,US,budget,2182.16
+C02330,Dallas,TX,US,family,3831.98
+C02331,Charlotte,NC,US,everyday,1436.24
+C02332,Seattle,WA,US,everyday,2151.66
+C02333,Phoenix,AZ,US,everyday,2857.04
+C02334,Fort Worth,TX,US,everyday,2353.74
+C02335,Tampa,FL,US,everyday,2099.31
+C02336,Seattle,WA,US,everyday,1888.76
+C02337,Orlando,FL,US,everyday,1491.56
+C02338,Detroit,MI,US,everyday,2430.92
+C02339,Houston,TX,US,everyday,1603.4
+C02340,Tampa,FL,US,everyday,1957.35
+C02341,Atlanta,GA,US,travel_heavy,5578.41
+C02342,Las Vegas,NV,US,everyday,2544.15
+C02343,Tampa,FL,US,everyday,2859.45
+C02344,Portland,OR,US,shopping_heavy,3322.62
+C02345,Washington,DC,US,everyday,3108.84
+C02346,Charlotte,NC,US,everyday,1651.46
+C02347,Columbus,OH,US,everyday,2027.32
+C02348,Portland,OR,US,budget,6827.91
+C02349,Columbus,OH,US,travel_heavy,3603.68
+C02350,Austin,TX,US,everyday,3506.36
+C02351,Chicago,IL,US,everyday,2044.15
+C02352,Denver,CO,US,everyday,2644.87
+C02353,Los Angeles,CA,US,everyday,1788.76
+C02354,Indianapolis,IN,US,everyday,3509.59
+C02355,Gainesville,FL,US,everyday,3342.7
+C02356,Charlotte,NC,US,everyday,2824.93
+C02357,Houston,TX,US,budget,3408.33
+C02358,Fort Worth,TX,US,everyday,1447.23
+C02359,Raleigh,NC,US,travel_heavy,4590.04
+C02360,Philadelphia,PA,US,family,2485.43
+C02361,Dallas,TX,US,everyday,5831.18
+C02362,Denver,CO,US,shopping_heavy,1928.03
+C02363,Houston,TX,US,family,2665.38
+C02364,Jacksonville,FL,US,family,2275.41
+C02365,Boston,MA,US,everyday,4022.47
+C02366,San Antonio,TX,US,everyday,1715.33
+C02367,Las Vegas,NV,US,everyday,8500.0
+C02368,Atlanta,GA,US,everyday,4300.1
+C02369,Jacksonville,FL,US,everyday,2911.78
+C02370,Los Angeles,CA,US,travel_heavy,2445.17
+C02371,Denver,CO,US,everyday,3935.01
+C02372,Portland,OR,US,everyday,2079.74
+C02373,New York,NY,US,family,2947.61
+C02374,Indianapolis,IN,US,everyday,3108.93
+C02375,Columbus,OH,US,travel_heavy,3891.82
+C02376,Seattle,WA,US,family,2880.66
+C02377,Washington,DC,US,family,3901.53
+C02378,Jacksonville,FL,US,everyday,4486.79
+C02379,San Diego,CA,US,everyday,4175.76
+C02380,San Antonio,TX,US,family,1551.55
+C02381,New York,NY,US,everyday,3396.97
+C02382,Portland,OR,US,everyday,1750.14
+C02383,Tampa,FL,US,budget,2494.24
+C02384,Atlanta,GA,US,family,1755.99
+C02385,San Antonio,TX,US,family,3920.19
+C02386,San Diego,CA,US,family,3833.51
+C02387,Houston,TX,US,everyday,1680.55
+C02388,Houston,TX,US,travel_heavy,8318.08
+C02389,Houston,TX,US,budget,2543.22
+C02390,Detroit,MI,US,everyday,2280.38
+C02391,Seattle,WA,US,budget,1200.0
+C02392,Philadelphia,PA,US,family,3311.17
+C02393,Detroit,MI,US,everyday,2682.23
+C02394,Houston,TX,US,budget,5062.7
+C02395,Jacksonville,FL,US,everyday,2024.64
+C02396,Raleigh,NC,US,everyday,5855.62
+C02397,Denver,CO,US,everyday,2585.79
+C02398,Boston,MA,US,family,4469.65
+C02399,Fort Worth,TX,US,shopping_heavy,1890.66
+C02400,Los Angeles,CA,US,everyday,2121.41
+C02401,New York,NY,US,everyday,1228.87
+C02402,Philadelphia,PA,US,shopping_heavy,2431.39
+C02403,Gainesville,FL,US,family,2618.11
+C02404,Chicago,IL,US,everyday,4508.63
+C02405,Columbus,OH,US,everyday,1660.44
+C02406,Baltimore,MD,US,everyday,5474.77
+C02407,Orlando,FL,US,everyday,1200.0
+C02408,Austin,TX,US,family,2548.7
+C02409,Las Vegas,NV,US,budget,2699.47
+C02410,Charlotte,NC,US,family,3615.95
+C02411,Dallas,TX,US,family,2626.16
+C02412,Charlotte,NC,US,family,1812.99
+C02413,Chicago,IL,US,everyday,2974.87
+C02414,Chicago,IL,US,everyday,2916.2
+C02415,Tampa,FL,US,shopping_heavy,2990.32
+C02416,Gainesville,FL,US,everyday,1200.0
+C02417,Atlanta,GA,US,everyday,2666.74
+C02418,New York,NY,US,everyday,2550.96
+C02419,Baltimore,MD,US,shopping_heavy,3160.9
+C02420,Philadelphia,PA,US,everyday,3020.76
+C02421,Indianapolis,IN,US,everyday,5136.49
+C02422,Los Angeles,CA,US,everyday,3076.73
+C02423,Denver,CO,US,everyday,3808.13
+C02424,Phoenix,AZ,US,shopping_heavy,3287.31
+C02425,Philadelphia,PA,US,shopping_heavy,1665.48
+C02426,San Antonio,TX,US,everyday,4766.48
+C02427,Portland,OR,US,travel_heavy,2397.67
+C02428,Baltimore,MD,US,shopping_heavy,5411.34
+C02429,Philadelphia,PA,US,everyday,3265.49
+C02430,Washington,DC,US,budget,2916.49
+C02431,Washington,DC,US,family,1432.64
+C02432,Seattle,WA,US,everyday,1418.14
+C02433,Chicago,IL,US,budget,3501.98
+C02434,Tampa,FL,US,family,1442.41
+C02435,Houston,TX,US,family,1932.01
+C02436,Seattle,WA,US,family,3913.2
+C02437,San Diego,CA,US,shopping_heavy,2193.68
+C02438,Seattle,WA,US,shopping_heavy,3672.14
+C02439,Nashville,TN,US,everyday,2598.54
+C02440,Gainesville,FL,US,family,1219.12
+C02441,Phoenix,AZ,US,budget,4854.96
+C02442,Dallas,TX,US,budget,1853.77
+C02443,Houston,TX,US,everyday,1987.04
+C02444,Las Vegas,NV,US,everyday,2684.75
+C02445,Jacksonville,FL,US,travel_heavy,2125.66
+C02446,Detroit,MI,US,everyday,4828.35
+C02447,Los Angeles,CA,US,everyday,2184.75
+C02448,Raleigh,NC,US,family,3096.39
+C02449,Las Vegas,NV,US,everyday,4047.24
+C02450,Jacksonville,FL,US,shopping_heavy,3973.49
+C02451,Houston,TX,US,everyday,3765.04
+C02452,Atlanta,GA,US,family,2802.96
+C02453,Los Angeles,CA,US,budget,4277.14
+C02454,Charlotte,NC,US,everyday,2513.43
+C02455,Raleigh,NC,US,everyday,1200.0
+C02456,Atlanta,GA,US,budget,2467.86
+C02457,Denver,CO,US,everyday,2754.76
+C02458,Los Angeles,CA,US,everyday,2171.06
+C02459,Atlanta,GA,US,budget,6548.3
+C02460,Austin,TX,US,everyday,3133.65
+C02461,Boston,MA,US,family,4349.18
+C02462,Tampa,FL,US,shopping_heavy,4362.54
+C02463,Dallas,TX,US,shopping_heavy,1780.64
+C02464,Atlanta,GA,US,everyday,4357.27
+C02465,Seattle,WA,US,everyday,1790.71
+C02466,Seattle,WA,US,everyday,5892.74
+C02467,Portland,OR,US,everyday,2885.37
+C02468,Houston,TX,US,everyday,5446.89
+C02469,Fort Worth,TX,US,budget,1531.14
+C02470,Houston,TX,US,everyday,2826.1
+C02471,Los Angeles,CA,US,travel_heavy,4050.3
+C02472,Fort Worth,TX,US,everyday,1200.0
+C02473,Atlanta,GA,US,everyday,2486.27
+C02474,Dallas,TX,US,everyday,1248.78
+C02475,Tampa,FL,US,everyday,4347.2
+C02476,San Antonio,TX,US,family,3080.58
+C02477,Indianapolis,IN,US,shopping_heavy,1562.13
+C02478,Indianapolis,IN,US,travel_heavy,3309.99
+C02479,Boston,MA,US,family,2177.34
+C02480,San Diego,CA,US,everyday,2311.24
+C02481,Houston,TX,US,everyday,4168.35
+C02482,Miami,FL,US,everyday,5412.74
+C02483,Indianapolis,IN,US,shopping_heavy,2729.33
+C02484,Charlotte,NC,US,shopping_heavy,3424.9
+C02485,Atlanta,GA,US,family,3505.57
+C02486,Dallas,TX,US,budget,3088.29
+C02487,San Antonio,TX,US,everyday,5478.32
+C02488,Washington,DC,US,everyday,3568.0
+C02489,Raleigh,NC,US,travel_heavy,5206.66
+C02490,Atlanta,GA,US,everyday,1437.45
+C02491,Houston,TX,US,family,4207.56
+C02492,Los Angeles,CA,US,everyday,5553.43
+C02493,New York,NY,US,travel_heavy,1200.0
+C02494,Jacksonville,FL,US,everyday,3624.1
+C02495,Las Vegas,NV,US,shopping_heavy,3186.53
+C02496,Chicago,IL,US,everyday,3716.23
+C02497,Tampa,FL,US,travel_heavy,3524.34
+C02498,Raleigh,NC,US,everyday,2391.22
+C02499,Chicago,IL,US,shopping_heavy,1801.6
+C02500,Raleigh,NC,US,shopping_heavy,2374.97

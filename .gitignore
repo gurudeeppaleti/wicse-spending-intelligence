@@ -1,0 +1,31 @@
+# Secrets
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Test / tool cache
+.pytest_cache/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Local backup files
+backend/*_backup.py
+frontend/*_backup.py
+
+# Large generated dataset
+data/transactions_900k.csv.gz
+
+# Local dataset/demo bundles
+wicse_credit_card_900k_bundle.zip
+wicse_week1_demo_code.zip

@@ -1,0 +1,12 @@
+check,result
+exactly_900000_rows,PASS
+900000_unique_transaction_ids,PASS
+2500_customers_present,PASS
+timestamps_within_range,PASS
+purchase_amounts_positive,PASS
+refund_amounts_negative,PASS
+13500_ground_truth_rows,PASS
+ground_truth_ids_unique,PASS
+ground_truth_ids_exist,PASS
+all_card_ids_valid,PASS
+all_merchant_ids_valid,PASS
