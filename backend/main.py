@@ -1,10 +1,16 @@
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
+from typing import Optional
+import hashlib
 import json
+import secrets
+import requests
 
+import bcrypt
 import httpx
 import psycopg
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel
+from backend.financial_agent import answer_financial_question
 
 
 # ============================================================
@@ -17,7 +23,7 @@ app = FastAPI(
         "Evidence-grounded customer spending intelligence API "
         "using PostgreSQL analytics, FastAPI, and a local LLM."
     ),
-    version="0.5.0",
+    version="0.8.0",
 )
 
 
@@ -42,6 +48,94 @@ def get_connection():
 class QuestionRequest(BaseModel):
     month: date
     question: str
+
+
+class LoginRequest(BaseModel):
+    login: str
+    password: str
+    remember_me: bool = False
+
+
+class RecoveryRequest(BaseModel):
+    email: str
+
+
+# ============================================================
+# Authentication Helpers
+# ============================================================
+
+def hash_token(token: str) -> str:
+    return hashlib.sha256(token.encode("utf-8")).hexdigest()
+
+
+def extract_bearer_token(authorization: Optional[str]) -> str:
+    if not authorization:
+        raise HTTPException(status_code=401, detail="Authentication required.")
+
+    scheme, _, token = authorization.partition(" ")
+
+    if scheme.lower() != "bearer" or not token.strip():
+        raise HTTPException(status_code=401, detail="Invalid authentication header.")
+
+    return token.strip()
+
+
+def get_authenticated_user(authorization: Optional[str]):
+    token = extract_bearer_token(authorization)
+    token_hash = hash_token(token)
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+            cur.execute(
+                """
+                SELECT
+                    u.user_id,
+                    u.customer_id,
+                    u.username,
+                    u.email,
+                    u.first_name,
+                    u.last_name,
+                    u.is_active,
+                    s.session_id,
+                    s.expires_at
+                FROM auth_sessions s
+                JOIN users u ON u.user_id = s.user_id
+                WHERE s.token_hash = %s
+                  AND s.revoked_at IS NULL
+                  AND s.expires_at > NOW()
+                  AND u.is_active = TRUE;
+                """,
+                (token_hash,),
+            )
+
+            row = cur.fetchone()
+
+            if row is None:
+                raise HTTPException(
+                    status_code=401,
+                    detail="Your session is invalid or has expired.",
+                )
+
+            cur.execute(
+                """
+                UPDATE auth_sessions
+                SET last_used_at = NOW()
+                WHERE session_id = %s;
+                """,
+                (row[7],),
+            )
+
+    return {
+        "user_id": row[0],
+        "customer_id": row[1],
+        "username": row[2],
+        "email": row[3],
+        "first_name": row[4],
+        "last_name": row[5],
+        "is_active": row[6],
+        "session_id": row[7],
+        "expires_at": row[8],
+    }
 
 
 # ============================================================
@@ -372,7 +466,7 @@ def root():
     return {
         "message": "WiCSE Spending Intelligence API",
         "status": "running",
-        "version": "0.5.0",
+        "version": "0.8.0",
         "local_llm": OLLAMA_MODEL,
     }
 
@@ -403,6 +497,286 @@ def health():
                 f"Database connection failed: {exc}"
             ),
         )
+
+
+# ============================================================
+# Authentication Endpoints
+# ============================================================
+
+@app.post("/auth/login")
+def login(request: LoginRequest):
+    login_value = request.login.strip().lower()
+
+    if not login_value or not request.password:
+        raise HTTPException(status_code=400, detail="Login and password are required.")
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+            cur.execute(
+                """
+                SELECT
+                    user_id,
+                    customer_id,
+                    username,
+                    email,
+                    password_hash,
+                    first_name,
+                    last_name,
+                    is_active,
+                    failed_login_attempts,
+                    locked_until
+                FROM users
+                WHERE LOWER(username) = %s
+                   OR LOWER(email) = %s
+                LIMIT 1;
+                """,
+                (login_value, login_value),
+            )
+
+            user = cur.fetchone()
+
+            if user is None:
+                raise HTTPException(status_code=401, detail="Invalid username/email or password.")
+
+            (
+                user_id,
+                customer_id,
+                username,
+                email,
+                password_hash,
+                first_name,
+                last_name,
+                is_active,
+                failed_attempts,
+                locked_until,
+            ) = user
+
+            if not is_active:
+                raise HTTPException(status_code=403, detail="This account is not active.")
+
+            now = datetime.now(timezone.utc)
+
+            if locked_until is not None and locked_until > now:
+                raise HTTPException(
+                    status_code=423,
+                    detail="This account is temporarily locked. Please try again later.",
+                )
+
+            password_ok = bcrypt.checkpw(
+                request.password.encode("utf-8"),
+                password_hash.encode("utf-8"),
+            )
+
+            if not password_ok:
+                new_failed_attempts = int(failed_attempts or 0) + 1
+
+                if new_failed_attempts >= 5:
+                    cur.execute(
+                        """
+                        UPDATE users
+                        SET failed_login_attempts = 0,
+                            locked_until = NOW() + INTERVAL '15 minutes',
+                            updated_at = NOW()
+                        WHERE user_id = %s;
+                        """,
+                        (user_id,),
+                    )
+                else:
+                    cur.execute(
+                        """
+                        UPDATE users
+                        SET failed_login_attempts = %s,
+                            updated_at = NOW()
+                        WHERE user_id = %s;
+                        """,
+                        (new_failed_attempts, user_id),
+                    )
+
+                raise HTTPException(status_code=401, detail="Invalid username/email or password.")
+
+            cur.execute(
+                """
+                UPDATE users
+                SET failed_login_attempts = 0,
+                    locked_until = NULL,
+                    last_login_at = NOW(),
+                    updated_at = NOW()
+                WHERE user_id = %s;
+                """,
+                (user_id,),
+            )
+
+            raw_token = secrets.token_urlsafe(48)
+            token_hash = hash_token(raw_token)
+            session_days = 30 if request.remember_me else 1
+            expires_at = now + timedelta(days=session_days)
+
+            cur.execute(
+                """
+                INSERT INTO auth_sessions (
+                    user_id,
+                    token_hash,
+                    remember_me,
+                    expires_at,
+                    last_used_at
+                )
+                VALUES (%s, %s, %s, %s, NOW());
+                """,
+                (user_id, token_hash, request.remember_me, expires_at),
+            )
+
+    return {
+        "access_token": raw_token,
+        "token_type": "bearer",
+        "expires_at": expires_at,
+        "remember_me": request.remember_me,
+        "user": {
+            "user_id": user_id,
+            "username": username,
+            "email": email,
+            "first_name": first_name,
+            "last_name": last_name,
+        },
+    }
+
+
+@app.get("/auth/me")
+def auth_me(authorization: Optional[str] = Header(default=None)):
+    user = get_authenticated_user(authorization)
+
+    return {
+        "user_id": user["user_id"],
+        "username": user["username"],
+        "email": user["email"],
+        "first_name": user["first_name"],
+        "last_name": user["last_name"],
+    }
+
+
+@app.post("/auth/logout")
+def auth_logout(authorization: Optional[str] = Header(default=None)):
+    token = extract_bearer_token(authorization)
+    token_hash = hash_token(token)
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+            cur.execute(
+                """
+                UPDATE auth_sessions
+                SET revoked_at = NOW()
+                WHERE token_hash = %s
+                  AND revoked_at IS NULL;
+                """,
+                (token_hash,),
+            )
+
+    return {"status": "signed_out"}
+
+
+@app.post("/auth/forgot-username")
+def forgot_username(request: RecoveryRequest):
+    email = request.email.strip().lower()
+
+    if email:
+        with get_connection() as conn:
+            with conn.cursor() as cur:
+                cur.execute(
+                    """
+                    INSERT INTO account_recovery_requests (email, recovery_type)
+                    VALUES (%s, 'forgot_username');
+                    """,
+                    (email,),
+                )
+
+    return {
+        "message": (
+            "If an account matches that email, username recovery instructions will be sent."
+        )
+    }
+
+
+@app.post("/auth/forgot-password")
+def forgot_password(request: RecoveryRequest):
+    email = request.email.strip().lower()
+
+    if email:
+        with get_connection() as conn:
+            with conn.cursor() as cur:
+                cur.execute(
+                    """
+                    INSERT INTO account_recovery_requests (email, recovery_type)
+                    VALUES (%s, 'forgot_password');
+                    """,
+                    (email,),
+                )
+
+    return {
+        "message": (
+            "If an account matches that email, password recovery instructions will be sent."
+        )
+    }
+
+
+# ============================================================
+# Authenticated Customer Endpoints
+#
+# These endpoints derive customer_id from the authenticated
+# session. The frontend never needs to ask the user for a
+# customer ID or send another customer's ID.
+# ============================================================
+
+@app.get("/me/insights/{month}")
+def my_monthly_insight(
+    month: date,
+    authorization: Optional[str] = Header(default=None),
+):
+    user = get_authenticated_user(authorization)
+
+    return customer_monthly_insight(
+        user["customer_id"],
+        month,
+    )
+
+
+@app.get("/me/unusual/{month}")
+def my_unusual_spending(
+    month: date,
+    authorization: Optional[str] = Header(default=None),
+):
+    user = get_authenticated_user(authorization)
+
+    return customer_unusual_spending(
+        user["customer_id"],
+        month,
+    )
+
+
+@app.get("/me/transactions")
+def my_category_transactions(
+    month: date,
+    category: str,
+    authorization: Optional[str] = Header(default=None),
+):
+    user = get_authenticated_user(authorization)
+
+    return customer_category_transactions(
+        user["customer_id"],
+        month,
+        category,
+    )
+
+
+@app.post("/me/ask")
+def ask_my_spending_question(
+    request: QuestionRequest,
+    authorization: Optional[str] = Header(default=None),
+):
+    user = get_authenticated_user(authorization)
+
+    return ask_customer_question(
+        user["customer_id"],
+        request,
+    )
 
 
 # ============================================================
@@ -560,564 +934,56 @@ def ask_customer_question(
     request: QuestionRequest,
 ):
     try:
-
-        # ====================================================
-        # Detect Intent First
-        # ====================================================
-
-        intent = detect_intent(
-            request.question
-        )
-
-        # ====================================================
-        # Unusual Spending Intent
-        #
-        # This uses the separate verified historical baseline
-        # payload rather than the month-over-month payload.
-        # ====================================================
-
-        if intent == "unusual_spending":
-
-            unusual = fetch_unusual_spending(
-                customer_id,
-                request.month,
-            )
-
-            if unusual is None:
-                raise HTTPException(
-                    status_code=404,
-                    detail=(
-                        "No unusual-spending analysis "
-                        "is available."
-                    ),
-                )
-
-            unusual_summary = unusual[
-                "summary"
-            ]
-
-            unusual_categories = unusual.get(
-                "unusual_categories",
-                [],
-            )
-
-            unusual_count = int(
-                unusual_summary[
-                    "unusual_category_count"
-                ]
-            )
-
-            # -----------------------------------------------
-            # No unusual categories
-            # -----------------------------------------------
-
-            if unusual_count == 0:
-
-                rule_based_answer = (
-                    "I did not find any materially unusual "
-                    f"spending categories in "
-                    f"{request.month.strftime('%B %Y')} "
-                    "based on your recent six-month "
-                    "spending pattern."
-                )
-
-            # -----------------------------------------------
-            # One or more unusual categories
-            # -----------------------------------------------
-
-            else:
-
-                category_descriptions = []
-
-                for item in unusual_categories[:3]:
-
-                    category_descriptions.append(
-                        (
-                            f"{item['category']} was "
-                            f"${float(item['current_spend']):,.2f} "
-                            f"compared with a recent historical "
-                            f"average of "
-                            f"${float(item['historical_average']):,.2f}"
-                        )
-                    )
-
-                category_text = "; ".join(
-                    category_descriptions
-                )
-
-                category_word = (
-                    "category"
-                    if unusual_count == 1
-                    else "categories"
-                )
-
-                rule_based_answer = (
-                    f"{unusual_count} spending "
-                    f"{category_word} stood out compared "
-                    f"with your recent spending pattern. "
-                    f"{category_text}. "
-                    f"Together, the unusual categories "
-                    f"represented "
-                    f"{float(unusual_summary['unusual_spend_share_pct']):.2f}% "
-                    f"of your "
-                    f"{request.month.strftime('%B %Y')} "
-                    f"spending."
-                )
-
-            # Compact evidence for local AI.
-            evidence = {
-                "current_month_spend":
-                    unusual_summary[
-                        "current_month_spend"
-                    ],
-
-                "unusual_category_count":
-                    unusual_summary[
-                        "unusual_category_count"
-                    ],
-
-                "unusual_category_spend":
-                    unusual_summary[
-                        "unusual_category_spend"
-                    ],
-
-                "unusual_spend_share_pct":
-                    unusual_summary[
-                        "unusual_spend_share_pct"
-                    ],
-
-                "unusual_categories":
-                    unusual_categories[:3],
-
-                "baseline_description":
-                    "Recent six-month customer spending pattern",
-
-                "important_note":
-                    "Unusual spending does not imply fraud.",
-            }
-
-            answer, answer_source = (
-                generate_local_llm_answer(
-                    question=request.question,
-                    intent=intent,
-                    evidence=evidence,
-                    rule_based_answer=(
-                        rule_based_answer
-                    ),
-                )
-            )
-
-            return {
-                "customer_id": customer_id,
-                "month": request.month,
-                "question": request.question,
-                "intent": intent,
-                "answer": answer,
-                "answer_source": answer_source,
-                "evidence": evidence,
-            }
-
-        # ====================================================
-        # Retrieve Standard Monthly Insight
-        # ====================================================
-
-        with get_connection() as conn:
-            with conn.cursor() as cur:
-
-                cur.execute(
-                    """
-                    SELECT get_customer_monthly_insight(
-                        %s,
-                        %s
-                    );
-                    """,
-                    (
-                        customer_id,
-                        request.month,
-                    ),
-                )
-
-                row = cur.fetchone()
-
-                cur.execute(
-                    """
-                    SELECT DISTINCT merchant_category
-                    FROM merchants
-                    ORDER BY merchant_category;
-                    """
-                )
-
-                categories = [
-                    category_row[0]
-                    for category_row
-                    in cur.fetchall()
-                ]
-
-        if row is None or row[0] is None:
-            raise HTTPException(
-                status_code=404,
-                detail="No insight data found.",
-            )
-
-        insight = row[0]
-
-        summary = insight[
-            "summary"
-        ]
-
-        # ====================================================
-        # Verified Summary Values
-        # ====================================================
-
-        previous_spend = summary[
-            "previous_month_spend"
-        ]
-
-        current_spend = summary[
-            "current_month_spend"
-        ]
-
-        change_usd = summary[
-            "change_usd"
-        ]
-
-        change_pct = summary[
-            "change_pct"
-        ]
-
-        monthly_target = summary[
-            "monthly_target"
-        ]
-
-        target_used_pct = summary[
-            "target_used_pct"
-        ]
-
-        remaining_to_target = summary[
-            "remaining_to_target"
-        ]
-
-        increases = insight.get(
-            "top_category_increases",
-            [],
-        )
-
-        decreases = insight.get(
-            "top_category_decreases",
-            [],
-        )
-
-        # ====================================================
-        # Transaction Drill-Down
-        # ====================================================
-
-        if intent == "transaction_drilldown":
-
-            category = find_category_in_question(
-                request.question,
-                categories,
-            )
-
-            if category is None:
-
-                return {
-                    "customer_id": customer_id,
-                    "month": request.month,
-                    "question": request.question,
-                    "intent": intent,
-                    "answer": (
-                        "I can show transaction details, "
-                        "but I need a spending category. "
-                        "For example: "
-                        "'Show me my Clothing transactions.'"
-                    ),
-                    "answer_source": "verified_backend",
-                    "evidence": {},
-                }
-
-            transactions, total_spend = (
-                fetch_category_transactions(
-                    customer_id,
-                    request.month,
-                    category,
-                )
-            )
-
-            if not transactions:
-
-                answer = (
-                    f"No purchase transactions were found "
-                    f"for {category} in "
-                    f"{request.month.strftime('%B %Y')}."
-                )
-
-            else:
-
-                purchase_word = (
-                    "purchase"
-                    if len(transactions) == 1
-                    else "purchases"
-                )
-
-                answer = (
-                    f"You had "
-                    f"{len(transactions)} "
-                    f"{category} "
-                    f"{purchase_word} totaling "
-                    f"${total_spend:,.2f} in "
-                    f"{request.month.strftime('%B %Y')}."
-                )
-
-            evidence = {
-                "category": category,
-                "transaction_count": len(
-                    transactions
-                ),
-                "total_spend": total_spend,
-                "transactions": transactions,
-            }
-
-            return {
-                "customer_id": customer_id,
-                "month": request.month,
-                "question": request.question,
-                "intent": intent,
-                "answer": answer,
-                "answer_source": "verified_backend",
-                "evidence": evidence,
-            }
-
-        # ====================================================
-        # Budget Status
-        # ====================================================
-
-        elif intent == "budget_status":
-
-            rule_based_answer = (
-                f"You have spent "
-                f"${float(current_spend):,.2f} "
-                f"of your "
-                f"${float(monthly_target):,.2f} "
-                f"monthly spending target. "
-                f"You have used "
-                f"{float(target_used_pct):.2f}% "
-                f"of the target and have "
-                f"${float(remaining_to_target):,.2f} "
-                f"remaining."
-            )
-
-            evidence = {
-                "current_month_spend":
-                    current_spend,
-
-                "monthly_target":
-                    monthly_target,
-
-                "target_used_pct":
-                    target_used_pct,
-
-                "remaining_to_target":
-                    remaining_to_target,
-            }
-
-        # ====================================================
-        # Category Changes
-        # ====================================================
-
-        elif intent == "category_changes":
-
-            top_increases = ", ".join(
-                (
-                    f"{item['category']} "
-                    f"(+${float(item['change_usd']):,.2f})"
-                )
-                for item in increases[:3]
-            )
-
-            top_decreases = ", ".join(
-                (
-                    f"{item['category']} "
-                    f"(-${abs(float(item['change_usd'])):,.2f})"
-                )
-                for item in decreases[:3]
-            )
-
-            rule_based_answer = ""
-
-            if top_increases:
-
-                rule_based_answer += (
-                    "The largest category increases were "
-                    f"{top_increases}."
-                )
-
-            if top_decreases:
-
-                if rule_based_answer:
-                    rule_based_answer += " "
-
-                rule_based_answer += (
-                    "The largest category decreases were "
-                    f"{top_decreases}."
-                )
-
-            evidence = {
-                "top_category_increases":
-                    increases[:3],
-
-                "top_category_decreases":
-                    decreases[:3],
-            }
-
-        # ====================================================
-        # Month-over-Month Spending Change
-        # ====================================================
-
-        else:
-
-            if previous_spend is None:
-
-                rule_based_answer = (
-                    "Previous-month spending data is not "
-                    "available, so a month-over-month "
-                    "comparison cannot be calculated."
-                )
-
-            elif float(change_usd) >= 0:
-
-                top_increases = ", ".join(
-                    (
-                        f"{item['category']} "
-                        f"(+${float(item['change_usd']):,.2f})"
-                    )
-                    for item in increases[:3]
-                )
-
-                top_decreases = ", ".join(
-                    (
-                        f"{item['category']} "
-                        f"(-${abs(float(item['change_usd'])):,.2f})"
-                    )
-                    for item in decreases[:3]
-                )
-
-                rule_based_answer = (
-                    f"Your purchase spending increased by "
-                    f"${float(change_usd):,.2f} "
-                    f"({float(change_pct):.2f}%), "
-                    f"from "
-                    f"${float(previous_spend):,.2f} "
-                    f"to "
-                    f"${float(current_spend):,.2f}."
-                )
-
-                if top_increases:
-
-                    rule_based_answer += (
-                        " The largest positive category "
-                        f"changes were {top_increases}."
-                    )
-
-                if top_decreases:
-
-                    rule_based_answer += (
-                        " This increase was partly offset by "
-                        f"{top_decreases}."
-                    )
-
-            else:
-
-                top_decreases = ", ".join(
-                    (
-                        f"{item['category']} "
-                        f"(-${abs(float(item['change_usd'])):,.2f})"
-                    )
-                    for item in decreases[:3]
-                )
-
-                top_increases = ", ".join(
-                    (
-                        f"{item['category']} "
-                        f"(+${float(item['change_usd']):,.2f})"
-                    )
-                    for item in increases[:3]
-                )
-
-                rule_based_answer = (
-                    f"Your purchase spending decreased by "
-                    f"${abs(float(change_usd)):,.2f} "
-                    f"({abs(float(change_pct)):.2f}%), "
-                    f"from "
-                    f"${float(previous_spend):,.2f} "
-                    f"to "
-                    f"${float(current_spend):,.2f}."
-                )
-
-                if top_decreases:
-
-                    rule_based_answer += (
-                        " The largest category decreases "
-                        f"were {top_decreases}."
-                    )
-
-                if top_increases:
-
-                    rule_based_answer += (
-                        " Some increases occurred in "
-                        f"{top_increases}, but they were "
-                        "outweighed by the decreases."
-                    )
-
-            evidence = {
-                "previous_month_spend":
-                    previous_spend,
-
-                "current_month_spend":
-                    current_spend,
-
-                "change_usd":
-                    change_usd,
-
-                "change_pct":
-                    change_pct,
-
-                "top_category_increases":
-                    increases[:3],
-
-                "top_category_decreases":
-                    decreases[:3],
-            }
-
-        # ====================================================
-        # Local AI Explanation
-        # ====================================================
-
-        answer, answer_source = (
-            generate_local_llm_answer(
-                question=request.question,
-                intent=intent,
-                evidence=evidence,
-                rule_based_answer=(
-                    rule_based_answer
-                ),
-            )
+        result = answer_financial_question(
+            customer_id=customer_id,
+            month=request.month,
+            question=request.question,
         )
 
         return {
             "customer_id": customer_id,
             "month": request.month,
             "question": request.question,
-            "intent": intent,
-            "answer": answer,
-            "answer_source": answer_source,
-            "evidence": evidence,
+            "intent": "ai_financial_agent",
+            "answer": result["answer"],
+            "answer_source": "local_ai_financial_agent",
+            "agent_mode": result.get(
+                "agent_mode",
+                "local_financial_reasoning",
+            ),
+            "model": result.get(
+                "model",
+                "qwen2.5:3b",
+            ),
+            "evidence": result.get(
+                "evidence",
+                {},
+            ),
         }
 
     except HTTPException:
         raise
 
+    except requests.exceptions.ConnectionError:
+        raise HTTPException(
+            status_code=503,
+            detail=(
+                "The local AI service is unavailable. "
+                "Make sure Ollama is running."
+            ),
+        )
+
+    except requests.exceptions.Timeout:
+        raise HTTPException(
+            status_code=504,
+            detail=(
+                "The local AI service took too long to respond."
+            ),
+        )
+
     except Exception as exc:
         raise HTTPException(
             status_code=500,
-            detail=str(exc),
+            detail=f"AI financial agent error: {exc}",
         )
+
