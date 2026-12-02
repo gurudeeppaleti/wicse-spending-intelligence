@@ -30,10 +30,7 @@ def percentage_change(old_value, new_value):
         return None
 
     return q2(
-        (
-            (new_value - old_value)
-            / old_value
-        )
+        ((new_value - old_value) / old_value)
         * Decimal("100")
     )
 
@@ -62,7 +59,7 @@ def ollama_chat(messages, timeout=90):
             "messages": messages,
             "options": {
                 "temperature": 0.0,
-                "num_predict": 300,
+                "num_predict": 220,
             },
         },
         timeout=timeout,
@@ -89,10 +86,6 @@ class FinancialTools:
     def __init__(self, customer_id):
         self.customer_id = customer_id
 
-    # --------------------------------------------------------
-    # Available merchant categories
-    # --------------------------------------------------------
-
     def get_categories(self):
         with psycopg.connect(DB_DSN) as conn:
             with conn.cursor() as cur:
@@ -111,10 +104,6 @@ class FinancialTools:
             row[0]
             for row in rows
         ]
-
-    # --------------------------------------------------------
-    # Monthly spending
-    # --------------------------------------------------------
 
     def get_monthly_spend(self, month):
         with psycopg.connect(DB_DSN) as conn:
@@ -152,25 +141,15 @@ class FinancialTools:
                 float(q2(row[1])),
         }
 
-    # --------------------------------------------------------
-    # Month comparison
-    # --------------------------------------------------------
-
     def compare_months(self, month):
-        prior_month = previous_month(
+        prior_month = previous_month(month)
+
+        previous_data = self.get_monthly_spend(
+            prior_month
+        )
+
+        current_data = self.get_monthly_spend(
             month
-        )
-
-        previous_data = (
-            self.get_monthly_spend(
-                prior_month
-            )
-        )
-
-        current_data = (
-            self.get_monthly_spend(
-                month
-            )
         )
 
         previous_spend = Decimal(
@@ -222,17 +201,9 @@ class FinancialTools:
             ),
         }
 
-    # --------------------------------------------------------
-    # Category spending
-    # --------------------------------------------------------
-
-    def get_category_spending(
-        self,
-        month,
-    ):
+    def get_category_spending(self, month):
         with psycopg.connect(DB_DSN) as conn:
             with conn.cursor() as cur:
-
                 cur.execute(
                     """
                     SELECT
@@ -268,17 +239,9 @@ class FinancialTools:
             for row in rows
         ]
 
-    # --------------------------------------------------------
-    # Category month-over-month changes
-    # --------------------------------------------------------
-
-    def get_category_changes(
-        self,
-        month,
-    ):
+    def get_category_changes(self, month):
         with psycopg.connect(DB_DSN) as conn:
             with conn.cursor() as cur:
-
                 cur.execute(
                     """
                     SELECT
@@ -302,8 +265,6 @@ class FinancialTools:
         results = []
 
         for row in rows:
-            category = row[0]
-
             previous_spend = q2(
                 row[1] or 0
             )
@@ -324,7 +285,7 @@ class FinancialTools:
             results.append(
                 {
                     "category":
-                        category,
+                        row[0],
 
                     "previous_spend_usd":
                         float(
@@ -343,8 +304,7 @@ class FinancialTools:
 
                     "change_pct": (
                         float(change_pct)
-                        if change_pct
-                        is not None
+                        if change_pct is not None
                         else None
                     ),
                 }
@@ -352,17 +312,9 @@ class FinancialTools:
 
         return results
 
-    # --------------------------------------------------------
-    # Budget / spending target
-    # --------------------------------------------------------
-
-    def get_budget_status(
-        self,
-        month,
-    ):
+    def get_budget_status(self, month):
         with psycopg.connect(DB_DSN) as conn:
             with conn.cursor() as cur:
-
                 cur.execute(
                     """
                     SELECT
@@ -387,37 +339,21 @@ class FinancialTools:
 
         return {
             "current_spend_usd":
-                float(
-                    q2(row[0])
-                ),
+                float(q2(row[0])),
 
             "monthly_target_usd":
-                float(
-                    q2(row[1])
-                ),
+                float(q2(row[1])),
 
             "target_used_pct":
-                float(
-                    row[2]
-                ),
+                float(row[2]),
 
             "remaining_to_target_usd":
-                float(
-                    q2(row[3])
-                ),
+                float(q2(row[3])),
         }
 
-    # --------------------------------------------------------
-    # Behavioral unusual-spending signals
-    # --------------------------------------------------------
-
-    def get_unusual_spending(
-        self,
-        month,
-    ):
+    def get_unusual_spending(self, month):
         with psycopg.connect(DB_DSN) as conn:
             with conn.cursor() as cur:
-
                 cur.execute(
                     """
                     SELECT
@@ -433,8 +369,7 @@ class FinancialTools:
                     WHERE customer_id = %s
                       AND month = %s
                       AND is_unusual = TRUE
-                    ORDER BY
-                        difference_from_average DESC;
+                    ORDER BY difference_from_average DESC;
                     """,
                     (
                         self.customer_id,
@@ -453,19 +388,13 @@ class FinancialTools:
                         row[0],
 
                     "current_spend_usd":
-                        float(
-                            q2(row[1])
-                        ),
+                        float(q2(row[1])),
 
                     "historical_average_usd":
-                        float(
-                            q2(row[2])
-                        ),
+                        float(q2(row[2])),
 
                     "difference_from_average_usd":
-                        float(
-                            q2(row[3])
-                        ),
+                        float(q2(row[3])),
 
                     "ratio_to_average": (
                         float(row[4])
@@ -491,10 +420,6 @@ class FinancialTools:
             )
 
         return results
-
-    # --------------------------------------------------------
-    # Transaction drill-down
-    # --------------------------------------------------------
 
     def get_transactions(
         self,
@@ -522,9 +447,8 @@ class FinancialTools:
 
         if category:
             query += """
-                AND LOWER(
-                    merchant_category
-                ) = LOWER(%s)
+                AND LOWER(merchant_category)
+                    = LOWER(%s)
             """
 
             params.append(
@@ -542,7 +466,6 @@ class FinancialTools:
 
         with psycopg.connect(DB_DSN) as conn:
             with conn.cursor() as cur:
-
                 cur.execute(
                     query,
                     tuple(params),
@@ -562,9 +485,7 @@ class FinancialTools:
                     row[2],
 
                 "amount_usd":
-                    float(
-                        q2(row[3])
-                    ),
+                    float(q2(row[3])),
 
                 "channel":
                     row[4],
@@ -581,17 +502,13 @@ def detect_category(
     question,
     categories,
 ):
-    question_lower = (
-        question.lower()
-    )
+    question_lower = question.lower()
 
-    sorted_categories = sorted(
+    for category in sorted(
         categories,
         key=len,
         reverse=True,
-    )
-
-    for category in sorted_categories:
+    ):
         if (
             category.lower()
             in question_lower
@@ -602,23 +519,51 @@ def detect_category(
 
 
 # ============================================================
-# Safe Deterministic Fallback Router
+# Fast Router
 # ============================================================
 
-def fallback_tool_router(
-    question,
-):
-    q = question.lower()
+def fast_route(question):
+    q = question.lower().strip()
+
+    # Proactive dashboard insight:
+    # compare this month with last month, identify the largest
+    # category contributors, and check unusual spending patterns.
+    if "proactive insight" in q or "dashboard insight" in q:
+        return [
+            "month_comparison",
+            "category_changes",
+            "unusual_spending",
+        ]
+
+    if any(
+        phrase in q
+        for phrase in [
+            "why did i spend more",
+            "why did my spending increase",
+            "why was my spending higher",
+            "spending increase",
+            "spent more",
+            "spend more",
+            "compared to last month",
+            "compared with last month",
+            "change from last month",
+        ]
+    ):
+        return [
+            "month_comparison",
+            "category_changes",
+        ]
 
     if any(
         phrase in q
         for phrase in [
             "unusual",
             "abnormal",
-            "normal spending",
-            "usual spending",
-            "spike",
             "unexpected",
+            "outside my normal",
+            "outside my usual",
+            "spike",
+            "spikes",
             "stand out",
         ]
     ):
@@ -633,7 +578,10 @@ def fallback_tool_router(
             "budget",
             "remaining",
             "left to spend",
-            "how much have i used",
+            "how much is left",
+            "how much do i have left",
+            "percent used",
+            "percentage used",
         ]
     ):
         return [
@@ -647,8 +595,9 @@ def fallback_tool_router(
             "transactions",
             "purchase",
             "purchases",
-            "show me",
             "merchant",
+            "show me",
+            "show my",
         ]
     ):
         return [
@@ -664,6 +613,8 @@ def fallback_tool_router(
             "decreased the most",
             "biggest increase",
             "biggest decrease",
+            "what increased",
+            "what decreased",
         ]
     ):
         return [
@@ -673,34 +624,40 @@ def fallback_tool_router(
     if any(
         phrase in q
         for phrase in [
-            "why did i spend more",
-            "why did my spending increase",
-            "spending increase",
-            "spend more",
-            "compared with last month",
-            "compared to last month",
-            "change from last month",
+            "how much did i spend on",
+            "how much have i spent on",
+            "how much did i pay on",
+            "spent on",
+            "spend on",
+            "spending on",
         ]
     ):
         return [
-            "month_comparison",
-            "category_changes",
+            "category_spending",
+            "transactions",
         ]
 
-    return [
-        "monthly_spend",
-        "category_spending",
-        "budget_status",
-    ]
+    if any(
+        phrase in q
+        for phrase in [
+            "how much did i spend",
+            "total spending",
+            "total spend",
+            "spending this month",
+        ]
+    ):
+        return [
+            "monthly_spend"
+        ]
+
+    return None
 
 
 # ============================================================
-# AI Tool Planner
+# AI Fallback Router
 # ============================================================
 
-def choose_tools_with_ai(
-    question,
-):
+def choose_tools_with_ai(question):
     allowed_tools = [
         "monthly_spend",
         "month_comparison",
@@ -712,63 +669,24 @@ def choose_tools_with_ai(
     ]
 
     prompt = """
-You are the planning component of a financial
-spending-analysis agent.
-
-Choose ONLY the financial tools required to answer
+Choose only the financial tools required to answer
 the customer's question.
 
 Available tools:
 
 monthly_spend
-- current month's total purchase spending
-
 month_comparison
-- compares current month with previous month
-
 category_spending
-- current month's spending by category
-
 category_changes
-- month-over-month category increases and decreases
-
 budget_status
-- monthly spending target, percent used, and remaining amount
-
 unusual_spending
-- categories that differ materially from recent history
-
 transactions
-- purchase-level transaction details
 
-Important routing rules:
-
-If the customer asks WHY spending increased,
-choose:
-month_comparison + category_changes
-
-Do NOT choose unusual_spending just because
-a category increased.
-
-If the customer explicitly asks what was unusual,
-abnormal, unexpected, outside normal behavior,
-or a spending spike, choose unusual_spending.
-
-If the customer asks about a spending target,
-budget, remaining amount, or percent used,
-choose budget_status.
-
-If the customer asks to show purchases,
-transactions, merchants, or transaction details,
-choose transactions.
-
-Return JSON only.
-
-Exact format:
+Return JSON only:
 
 {"tools":["tool_name"]}
 
-Customer question:
+Question:
 """ + question
 
     try:
@@ -777,8 +695,7 @@ Customer question:
                 {
                     "role": "system",
                     "content": (
-                        "Return valid JSON only. "
-                        "Do not explain your choice."
+                        "Return valid JSON only."
                     ),
                 },
                 {
@@ -786,40 +703,34 @@ Customer question:
                     "content": prompt,
                 },
             ],
-            timeout=30,
+            timeout=25,
         )
 
-        parsed = json.loads(
-            raw
-        )
+        parsed = json.loads(raw)
 
-        proposed = parsed.get(
+        selected = []
+
+        for name in parsed.get(
             "tools",
             [],
-        )
-
-        valid = []
-
-        for tool_name in proposed:
+        ):
             if (
-                tool_name
-                in allowed_tools
-                and tool_name
-                not in valid
+                name in allowed_tools
+                and name not in selected
             ):
-                valid.append(
-                    tool_name
-                )
+                selected.append(name)
 
-        if valid:
-            return valid
+        if selected:
+            return selected
 
     except Exception:
         pass
 
-    return fallback_tool_router(
-        question
-    )
+    return [
+        "monthly_spend",
+        "category_spending",
+        "budget_status",
+    ]
 
 
 # ============================================================
@@ -836,86 +747,92 @@ def execute_tools(
         customer_id
     )
 
-    categories = (
-        tools.get_categories()
-    )
-
-    detected_category = (
-        detect_category(
-            question,
-            categories,
-        )
-    )
-
     evidence = {}
+
+    detected_category = None
+
+    if (
+        "transactions" in selected_tools
+        or "category_spending" in selected_tools
+    ):
+        categories = (
+            tools.get_categories()
+        )
+
+        detected_category = (
+            detect_category(
+                question,
+                categories,
+            )
+        )
 
     for tool_name in selected_tools:
 
         if tool_name == "monthly_spend":
             evidence[
                 "monthly_spend"
-            ] = (
-                tools.get_monthly_spend(
-                    month
-                )
+            ] = tools.get_monthly_spend(
+                month
             )
 
         elif tool_name == "month_comparison":
             evidence[
                 "month_comparison"
-            ] = (
-                tools.compare_months(
-                    month
-                )
+            ] = tools.compare_months(
+                month
             )
 
         elif tool_name == "category_spending":
-            evidence[
-                "category_spending"
-            ] = (
+            category_rows = (
                 tools.get_category_spending(
                     month
                 )
             )
 
+            if detected_category:
+                category_rows = [
+                    item
+                    for item in category_rows
+                    if item["category"].lower()
+                    == detected_category.lower()
+                ]
+
+            evidence[
+                "category_spending"
+            ] = category_rows
+
+            evidence[
+                "requested_category"
+            ] = detected_category
+
         elif tool_name == "category_changes":
             evidence[
                 "category_changes"
-            ] = (
-                tools.get_category_changes(
-                    month
-                )
+            ] = tools.get_category_changes(
+                month
             )
 
         elif tool_name == "budget_status":
             evidence[
                 "budget_status"
-            ] = (
-                tools.get_budget_status(
-                    month
-                )
+            ] = tools.get_budget_status(
+                month
             )
 
         elif tool_name == "unusual_spending":
             evidence[
                 "unusual_spending"
-            ] = (
-                tools.get_unusual_spending(
-                    month
-                )
+            ] = tools.get_unusual_spending(
+                month
             )
 
         elif tool_name == "transactions":
             evidence[
                 "transactions"
-            ] = (
-                tools.get_transactions(
-                    month,
-                    category=(
-                        detected_category
-                    ),
-                    limit=20,
-                )
+            ] = tools.get_transactions(
+                month,
+                category=detected_category,
+                limit=20,
             )
 
             evidence[
@@ -926,7 +843,326 @@ def execute_tools(
 
 
 # ============================================================
-# Local AI Explanation
+# Evidence Builder
+# ============================================================
+
+def build_evidence_summary(
+    selected_tools,
+    evidence,
+):
+    summary = []
+
+    comparison = evidence.get(
+        "month_comparison"
+    )
+
+    if comparison:
+        summary.append(
+            {
+                "label":
+                    "Previous month spending",
+
+                "value":
+                    comparison[
+                        "previous_spend_usd"
+                    ],
+
+                "format":
+                    "currency",
+            }
+        )
+
+        summary.append(
+            {
+                "label":
+                    "Current month spending",
+
+                "value":
+                    comparison[
+                        "current_spend_usd"
+                    ],
+
+                "format":
+                    "currency",
+            }
+        )
+
+        summary.append(
+            {
+                "label":
+                    "Spending change",
+
+                "value":
+                    comparison[
+                        "change_usd"
+                    ],
+
+                "format":
+                    "currency_signed",
+            }
+        )
+
+        summary.append(
+            {
+                "label":
+                    "Percentage change",
+
+                "value":
+                    comparison[
+                        "change_pct"
+                    ],
+
+                "format":
+                    "percent_signed",
+            }
+        )
+
+    monthly = evidence.get(
+        "monthly_spend"
+    )
+
+    if monthly:
+        summary.append(
+            {
+                "label":
+                    "Monthly spending",
+
+                "value":
+                    monthly[
+                        "total_spend_usd"
+                    ],
+
+                "format":
+                    "currency",
+            }
+        )
+
+        summary.append(
+            {
+                "label":
+                    "Purchase transactions",
+
+                "value":
+                    monthly[
+                        "purchase_transactions"
+                    ],
+
+                "format":
+                    "integer",
+            }
+        )
+
+    category_spending = evidence.get(
+        "category_spending"
+    )
+
+    if category_spending:
+        for item in category_spending[:5]:
+            summary.append(
+                {
+                    "label":
+                        item["category"]
+                        + " spending",
+
+                    "value":
+                        item["spend_usd"],
+
+                    "format":
+                        "currency",
+                }
+            )
+
+            summary.append(
+                {
+                    "label":
+                        item["category"]
+                        + " transactions",
+
+                    "value":
+                        item["transaction_count"],
+
+                    "format":
+                        "integer",
+                }
+            )
+
+    changes = evidence.get(
+        "category_changes"
+    )
+
+    if changes:
+        positive_changes = [
+            item
+            for item in changes
+            if item["change_usd"] > 0
+        ]
+
+        for item in positive_changes[:3]:
+            summary.append(
+                {
+                    "label":
+                        item["category"]
+                        + " change",
+
+                    "value":
+                        item["change_usd"],
+
+                    "format":
+                        "currency_signed",
+                }
+            )
+
+    budget = evidence.get(
+        "budget_status"
+    )
+
+    if budget:
+        summary.extend(
+            [
+                {
+                    "label":
+                        "Monthly target",
+
+                    "value":
+                        budget[
+                            "monthly_target_usd"
+                        ],
+
+                    "format":
+                        "currency",
+                },
+                {
+                    "label":
+                        "Spent so far",
+
+                    "value":
+                        budget[
+                            "current_spend_usd"
+                        ],
+
+                    "format":
+                        "currency",
+                },
+                {
+                    "label":
+                        "Target used",
+
+                    "value":
+                        budget[
+                            "target_used_pct"
+                        ],
+
+                    "format":
+                        "percent",
+                },
+                {
+                    "label":
+                        "Remaining to target",
+
+                    "value":
+                        budget[
+                            "remaining_to_target_usd"
+                        ],
+
+                    "format":
+                        "currency",
+                },
+            ]
+        )
+
+    unusual = evidence.get(
+        "unusual_spending"
+    )
+
+    if unusual:
+        for item in unusual[:3]:
+            summary.append(
+                {
+                    "label":
+                        item["category"]
+                        + " current spending",
+
+                    "value":
+                        item[
+                            "current_spend_usd"
+                        ],
+
+                    "format":
+                        "currency",
+                }
+            )
+
+            summary.append(
+                {
+                    "label":
+                        item["category"]
+                        + " recent average",
+
+                    "value":
+                        item[
+                            "historical_average_usd"
+                        ],
+
+                    "format":
+                        "currency",
+                }
+            )
+
+    transactions = evidence.get(
+        "transactions"
+    )
+
+    if transactions:
+        for item in transactions[:5]:
+            summary.append(
+                {
+                    "label":
+                        (
+                            item["merchant"]
+                            + " — "
+                            + item["category"]
+                        ),
+
+                    "value":
+                        item["amount_usd"],
+
+                    "format":
+                        "currency",
+                }
+            )
+
+    has_evidence = bool(summary)
+
+    if not has_evidence:
+        summary.append(
+            {
+                "label": "Evidence status",
+                "value": "No supporting spending records were available for this question.",
+                "format": "text",
+            }
+        )
+
+    return {
+        "items":
+            summary,
+
+        "verified":
+            has_evidence,
+
+        "verification_label":
+            (
+                "Verified from your spending data"
+                if has_evidence
+                else "No supporting spending evidence found"
+            ),
+
+        "selected_tools":
+            selected_tools,
+    }
+
+
+# ============================================================
+# AI Explanation
 # ============================================================
 
 def explain_verified_facts(
@@ -935,61 +1171,87 @@ def explain_verified_facts(
     selected_tools,
     evidence,
 ):
+    supported_evidence_keys = (
+        "month_comparison",
+        "monthly_spend",
+        "category_spending",
+        "category_changes",
+        "budget_status",
+        "unusual_spending",
+        "transactions",
+    )
+
+    has_verified_facts = any(
+        bool(evidence.get(key))
+        for key in supported_evidence_keys
+    )
+
+    if not has_verified_facts:
+        return (
+            "I couldn't find supporting spending records for that question. "
+            "Try asking about another month, category, transaction, or spending period."
+        )
+
     system_prompt = """
 You are a customer-facing AI spending assistant.
 
-Another part of the system has already selected
-the correct tools and calculated the financial facts.
-
-Use ONLY the verified tool results supplied below.
+Use only the verified financial facts supplied to you.
 
 Rules:
 
-1. Never invent dollar amounts, percentages,
-   categories, transactions, dates, or merchants.
+1. Never invent numbers, categories, merchants,
+   transactions, percentages, or dates.
 
-2. Never modify supplied financial values.
+2. Never change supplied financial values.
 
-3. For "why did spending increase?":
-   - use month_comparison for the overall change
-   - use category_changes for the largest positive contributors
-   - do not substitute unusual-spending signals
+3. If explaining why spending increased,
+   use month_comparison for the overall change and
+   category_changes for the largest positive contributors.
 
-4. A category increasing month-over-month does not
-   automatically mean it is behaviorally unusual.
+4. Do not treat unusual spending as the cause of a
+   month-over-month increase unless the question explicitly
+   asks about unusual behavior.
 
-5. Unusual spending means deviation from recent
-   customer behavior. It does not mean fraud.
+5. Unusual spending means behavioral deviation from recent
+   history. It does not mean fraud.
 
-6. Do not give investment, credit, or financial advice.
+6. Do not provide financial advice unless explicitly asked.
 
-7. Do not tell the customer to reduce spending
-   unless the customer explicitly asks for advice.
+7. Keep the response concise.
 
-8. If transactions were requested and no specific
-   category was identified, explain that the displayed
-   transactions are the largest purchases for the month.
+8. Prefer 2 to 4 short sentences.
 
-9. Keep the answer concise and natural.
+9. Do not mention SQL, databases, JSON, APIs, prompts,
+   tools, Ollama, or language models.
 
-10. Prefer 2 to 4 short sentences.
+10. Use "largest positive contributors" only when discussing
+    month-over-month category increases.
 
-11. Do not mention databases, SQL, JSON, APIs,
-    prompts, Ollama, tools, or language models.
+    For individual transactions, use phrases such as
+    "largest transaction" or "largest purchase".
+    Never call an individual transaction a
+    "largest positive contributor".
 
-12. Use the phrase "largest positive contributors"
-    when describing category increases.
+11. Pay strict attention to units:
+    - fields ending in _usd are dollar amounts and MUST use $
+    - fields ending in _pct are percentages and MUST use %
+    - change_usd is NEVER a percentage
+    - change_pct is NEVER a dollar amount
+
+12. For category_changes, describe change_usd using currency.
+    Example: +992.85 change_usd must be written as +$992.85,
+    never +992.85%.
+
+13. Before returning the answer, verify that every $ and %
+    matches the unit of the supplied field.
 """
 
     user_content = {
-        "customer_question":
+        "question":
             question,
 
         "month":
             month.isoformat(),
-
-        "selected_financial_tools":
-            selected_tools,
 
         "verified_financial_facts":
             evidence,
@@ -1011,7 +1273,7 @@ Rules:
                     ),
             },
         ],
-        timeout=90,
+        timeout=60,
     )
 
     if answer:
@@ -1024,50 +1286,105 @@ Rules:
 
 
 # ============================================================
-# Main Agent Entry Point
+# Main Financial Agent
 # ============================================================
+
+
+def generate_proactive_insight(customer_id, month):
+    """
+    Generate one verified dashboard insight for the selected month.
+
+    Uses:
+    - month comparison
+    - category changes
+    - unusual spending signals
+    """
+    question = "Generate a proactive dashboard insight"
+
+    selected_tools = [
+        "month_comparison",
+        "category_changes",
+        "unusual_spending",
+    ]
+
+    evidence = execute_tools(
+        customer_id=customer_id,
+        month=month,
+        selected_tools=selected_tools,
+        question=question,
+    )
+
+    evidence_summary = build_evidence_summary(
+        selected_tools,
+        evidence,
+    )
+
+    answer = explain_verified_facts(
+        question=question,
+        month=month,
+        evidence=evidence,
+        selected_tools=selected_tools,
+    )
+
+    return {
+        "answer": answer,
+        "evidence": evidence,
+        "evidence_summary": evidence_summary,
+        "selected_tools": selected_tools,
+        "routing_mode": "proactive_deterministic",
+        "model": OLLAMA_MODEL,
+        "agent_mode": "proactive_verified_financial_agent",
+    }
+
 
 def answer_financial_question(
     customer_id,
     month,
     question,
 ):
-    # --------------------------------------------------------
-    # Step 1:
-    # Local AI decides which financial capabilities are needed.
-    # --------------------------------------------------------
-
-    selected_tools = (
-        choose_tools_with_ai(
-            question
-        )
+    # Fast deterministic routing first.
+    selected_tools = fast_route(
+        question
     )
 
-    # --------------------------------------------------------
-    # Step 2:
-    # PostgreSQL + Python calculate exact financial facts.
-    # --------------------------------------------------------
+    routing_mode = (
+        "fast_deterministic"
+    )
 
+    # Only use AI planning for questions
+    # the fast router does not recognize.
+    if selected_tools is None:
+        selected_tools = (
+            choose_tools_with_ai(
+                question
+            )
+        )
+
+        routing_mode = (
+            "ai_fallback"
+        )
+
+    # Exact calculations.
     evidence = execute_tools(
         customer_id=customer_id,
         month=month,
         question=question,
-        selected_tools=(
-            selected_tools
-        ),
+        selected_tools=selected_tools,
     )
 
-    # --------------------------------------------------------
-    # Step 3:
-    # Local AI reasons over only the verified relevant facts.
-    # --------------------------------------------------------
+    # Structured evidence for UI/auditability.
+    evidence_summary = (
+        build_evidence_summary(
+            selected_tools,
+            evidence,
+        )
+    )
 
+    # One local AI call for the final explanation.
     answer = explain_verified_facts(
         question=question,
         month=month,
-        selected_tools=(
-            selected_tools
-        ),
+        selected_tools=selected_tools,
         evidence=evidence,
     )
 
@@ -1078,12 +1395,18 @@ def answer_financial_question(
         "evidence":
             evidence,
 
+        "evidence_summary":
+            evidence_summary,
+
         "selected_tools":
             selected_tools,
+
+        "routing_mode":
+            routing_mode,
 
         "model":
             OLLAMA_MODEL,
 
         "agent_mode":
-            "local_tool_routing_financial_agent",
+            "fast_evidence_financial_agent",
     }

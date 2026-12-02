@@ -2,6 +2,7 @@ import datetime as dt
 import subprocess
 import tempfile
 from pathlib import Path
+from textwrap import dedent
 
 import pandas as pd
 import requests
@@ -172,39 +173,67 @@ st.markdown(
         }
 
         /* Login */
+
         .login-shell {
             max-width: 1180px;
-            margin: 2rem auto 0 auto;
+            margin: 1.5rem auto 0 auto;
+            padding-bottom: 2rem;
         }
 
         .login-brand {
             display: flex;
             align-items: center;
-            gap: 0.7rem;
+            gap: 0.75rem;
             color: var(--navy-950);
-            font-weight: 800;
+            font-weight: 820;
             font-size: 1.05rem;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        .login-brand .brand-mark {
+            width: 2rem;
+            height: 2rem;
+            border-radius: 12px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(
+                135deg,
+                #2563eb 0%,
+                #123b68 100%
+            );
+            color: white;
+            box-shadow: 0 10px 24px rgba(37, 99, 235, 0.24);
         }
 
         .login-hero {
+            position: relative;
+            overflow: hidden;
             background:
                 radial-gradient(
-                    circle at 88% 18%,
-                    rgba(94, 165, 255, 0.30),
-                    transparent 28%
+                    circle at 88% 14%,
+                    rgba(114, 190, 255, 0.34),
+                    transparent 26%
+                ),
+                radial-gradient(
+                    circle at 12% 88%,
+                    rgba(38, 105, 175, 0.24),
+                    transparent 30%
                 ),
                 linear-gradient(
                     145deg,
-                    #071B2E 0%,
-                    #103A5F 60%,
-                    #15548C 100%
+                    #061827 0%,
+                    #0d3456 54%,
+                    #1765aa 100%
                 );
             color: white;
-            border-radius: 28px;
-            padding: 2rem;
-            min-height: 430px;
-            box-shadow: 0 24px 48px rgba(7, 27, 46, 0.16);
+            border-radius: 30px;
+            padding: 2.5rem;
+            min-height: 555px;
+            box-shadow:
+                0 28px 70px rgba(7, 27, 46, 0.18),
+                inset 0 1px 0 rgba(255, 255, 255, 0.08);
         }
 
         .login-hero * {
@@ -212,53 +241,294 @@ st.markdown(
         }
 
         .login-kicker {
-            opacity: 0.72;
+            display: inline-flex;
+            align-items: center;
+            padding: 0.42rem 0.72rem;
+            border-radius: 999px;
+            border: 1px solid rgba(255,255,255,0.16);
+            background: rgba(255,255,255,0.10);
             text-transform: uppercase;
-            letter-spacing: 0.09em;
-            font-size: 0.72rem;
-            font-weight: 760;
+            letter-spacing: 0.11em;
+            font-size: 0.69rem;
+            font-weight: 780;
         }
 
         .login-title {
-            margin-top: 0.9rem;
-            font-size: 3rem;
-            line-height: 1.04;
-            font-weight: 820;
-            letter-spacing: -0.05em;
-            max-width: 600px;
+            margin-top: 1.05rem;
+            font-size: clamp(2.55rem, 4vw, 3.35rem);
+            line-height: 1.01;
+            font-weight: 840;
+            letter-spacing: -0.055em;
+            max-width: 560px;
         }
 
         .login-copy {
-            margin-top: 1rem;
-            max-width: 560px;
-            opacity: 0.84;
-            font-size: 0.96rem;
-            line-height: 1.6;
+            margin-top: 1.05rem;
+            max-width: 535px;
+            opacity: 0.86;
+            font-size: 0.98rem;
+            line-height: 1.68;
         }
 
-        .login-points {
-            margin-top: 1.6rem;
+        .hero-grid {
+            margin-top: 1.8rem;
             display: grid;
-            gap: 0.65rem;
+            gap: 0.72rem;
         }
 
-        .login-point {
+        .hero-card {
             border: 1px solid rgba(255,255,255,0.14);
             background: rgba(255,255,255,0.08);
-            border-radius: 14px;
-            padding: 0.8rem 0.9rem;
-            font-size: 0.82rem;
+            border-radius: 16px;
+            padding: 0.9rem 1rem;
+            backdrop-filter: blur(10px);
+            transition:
+                transform 160ms ease,
+                background 160ms ease,
+                border-color 160ms ease;
+        }
+
+        .hero-card:hover {
+            transform: translateY(-2px);
+            background: rgba(255,255,255,0.12);
+            border-color: rgba(255,255,255,0.22);
+        }
+
+        .hero-card-title {
+            font-size: 0.88rem;
+            font-weight: 760;
+            margin-bottom: 0.18rem;
+        }
+
+        .hero-card-copy {
+            font-size: 0.80rem;
+            line-height: 1.48;
+            opacity: 0.84;
+        }
+
+        .hero-trust {
+            margin-top: 1.4rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.55rem;
+        }
+
+        .hero-chip {
+            padding: 0.42rem 0.7rem;
+            border-radius: 999px;
+            border: 1px solid rgba(255,255,255,0.16);
+            background: rgba(255,255,255,0.07);
+            font-size: 0.73rem;
+            font-weight: 690;
+        }
+
+        .st-key-auth_panel {
+            background: rgba(255,255,255,0.92);
+            border: 1px solid rgba(15,39,64,0.08);
+            border-radius: 26px;
+            padding: 1.2rem;
+            box-shadow:
+                0 20px 52px rgba(15,39,64,0.09),
+                0 3px 10px rgba(15,39,64,0.03);
+            backdrop-filter: blur(12px);
+        }
+
+        .auth-card-title {
+            color: var(--navy-950);
+            font-size: 1.9rem;
+            line-height: 1.05;
+            font-weight: 810;
+            letter-spacing: -0.035em;
+            margin-top: 0.2rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .auth-card-copy {
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.55;
+            margin-bottom: 1rem;
+        }
+
+        .helper-note {
+            margin-top: 0.9rem;
+            color: var(--muted);
+            font-size: 0.74rem;
+            text-align: center;
         }
 
         div[data-testid="stForm"] {
             background: white;
             border: 1px solid var(--line);
-            border-radius: 22px;
-            padding: 1.3rem;
-            box-shadow: 0 16px 34px rgba(15, 39, 64, 0.07);
+            border-radius: 20px;
+            padding: 1.2rem;
+            box-shadow: 0 12px 30px rgba(15,39,64,0.05);
+        }
+
+        div[data-baseweb="tab-list"] {
+            gap: 0.25rem;
+            background: #f1f5f9;
+            border-radius: 14px;
+            padding: 0.25rem;
+            margin-bottom: 1rem;
+        }
+
+        button[data-baseweb="tab"] {
+            border-radius: 10px;
+            font-weight: 700;
+            min-height: 42px;
+        }
+
+        div[data-testid="stTextInput"] input {
+            min-height: 46px;
+            border-radius: 12px;
+        }
+
+        div[data-testid="stFormSubmitButton"] button {
+            min-height: 47px;
+            border-radius: 12px;
+            font-weight: 760;
+        }
+
+        @media (max-width: 980px) {
+            .login-shell {
+                margin-top: 0.8rem;
+            }
+
+            .login-hero {
+                min-height: auto;
+                padding: 2rem;
+            }
+
+            .login-title {
+                font-size: 2.45rem;
+            }
+        }
+
+        /* AI-first login experience */
+
+        .login-ai-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.45rem 0.72rem;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.10);
+            border: 1px solid rgba(255,255,255,0.14);
+            font-size: 0.69rem;
+            font-weight: 760;
+            letter-spacing: 0.06em;
+            margin-bottom: 1.1rem;
+        }
+
+        .login-feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.72rem;
+            margin-top: 1.8rem;
+        }
+
+        .login-feature-card {
+            border: 1px solid rgba(255,255,255,0.13);
+            background: rgba(255,255,255,0.07);
+            border-radius: 17px;
+            padding: 0.95rem;
+            min-height: 100px;
+            transition:
+                transform 180ms ease,
+                background 180ms ease,
+                border-color 180ms ease;
+        }
+
+        .login-feature-card:hover {
+            transform: translateY(-3px);
+            background: rgba(255,255,255,0.11);
+            border-color: rgba(255,255,255,0.22);
+        }
+
+        .login-feature-icon {
+            font-size: 1.05rem;
+            margin-bottom: 0.55rem;
+        }
+
+        .login-feature-title {
+            font-size: 0.78rem;
+            font-weight: 760;
+            margin-bottom: 0.22rem;
+        }
+
+        .login-feature-copy {
+            font-size: 0.69rem;
+            line-height: 1.45;
+            opacity: 0.72;
+        }
+
+        .ai-preview {
+            margin-top: 1rem;
+            padding: 1rem 1.05rem;
+            border-radius: 18px;
+            background: rgba(2, 13, 24, 0.28);
+            border: 1px solid rgba(255,255,255,0.12);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
+        }
+
+        .ai-preview-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .ai-preview-label {
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: 760;
+            opacity: 0.65;
+        }
+
+        .ai-preview-status {
+            font-size: 0.66rem;
+            padding: 0.3rem 0.5rem;
+            border-radius: 999px;
+            background: rgba(91, 214, 154, 0.12);
+            border: 1px solid rgba(91, 214, 154, 0.20);
+        }
+
+        .ai-preview-question {
+            font-size: 0.76rem;
+            opacity: 0.68;
+            margin-bottom: 0.45rem;
+        }
+
+        .ai-preview-answer {
+            font-size: 0.84rem;
+            line-height: 1.55;
+            font-weight: 600;
+        }
+
+        .ai-preview-verified {
+            margin-top: 0.7rem;
+            font-size: 0.67rem;
+            opacity: 0.62;
+        }
+
+        @media (max-width: 900px) {
+            .login-feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .login-hero {
+                min-height: auto;
+            }
         }
 
         /* Welcome */
+        .block-container {
+            padding-top: 2.2rem !important;
+        }
+
         .welcome {
             color: var(--navy-950);
             font-size: 2rem;
@@ -582,6 +852,158 @@ st.markdown(
                 display: none;
             }
         }
+
+        /* ===================================================
+           Premium auth panel polish
+        =================================================== */
+
+        .st-key-auth_panel {
+            background: rgba(255, 255, 255, 0.96);
+            border: 1px solid rgba(15, 39, 64, 0.10);
+            border-radius: 28px;
+            padding: 1.55rem;
+            box-shadow:
+                0 24px 60px rgba(15, 39, 64, 0.10),
+                0 3px 10px rgba(15, 39, 64, 0.04);
+            min-height: 520px;
+        }
+
+        .auth-card-title {
+            font-size: 1.85rem;
+            font-weight: 820;
+            letter-spacing: -0.035em;
+            color: var(--navy-950);
+            margin-top: 0.35rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .auth-card-copy {
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.55;
+            margin-bottom: 1.25rem;
+            max-width: 420px;
+        }
+
+        /* Segmented auth navigation */
+        .st-key-auth_panel div[data-baseweb="tab-list"] {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.25rem;
+            background: #F3F6F9;
+            border: 1px solid rgba(15, 39, 64, 0.06);
+            border-radius: 14px;
+            padding: 0.28rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .st-key-auth_panel button[data-baseweb="tab"] {
+            border-radius: 10px;
+            min-height: 42px;
+            padding: 0.55rem 0.4rem;
+            font-size: 0.78rem;
+            font-weight: 720;
+        }
+
+        /* Forms */
+        .st-key-auth_panel {
+            padding-top: 0.15rem;
+        }
+
+        .st-key-auth_panel div[data-testid="stForm"] {
+            background: #FFFFFF;
+            border: 1px solid rgba(15, 39, 64, 0.08);
+            border-radius: 22px;
+            padding: 1.45rem 1.5rem;
+            box-shadow:
+                0 18px 44px rgba(15, 39, 64, 0.07),
+                0 2px 8px rgba(15, 39, 64, 0.03);
+        }
+
+        .st-key-auth_panel div[data-baseweb="tab-list"] {
+            margin-bottom: 0.55rem;
+            background: #F3F6F9;
+            border-radius: 14px;
+            padding: 0.26rem;
+        }
+
+        .st-key-auth_panel button[data-baseweb="tab"] {
+            min-height: 42px;
+            border-radius: 10px;
+            font-weight: 720;
+        }
+
+        .st-key-auth_panel div[data-testid="stTextInput"] {
+            margin-bottom: 0.18rem;
+        }
+
+        .st-key-auth_panel div[data-testid="stTextInput"] input {
+            min-height: 50px;
+            border-radius: 12px;
+            background: white;
+            border: 1px solid rgba(15, 39, 64, 0.15);
+            padding-left: 0.95rem;
+        }
+
+        .st-key-auth_panel div[data-testid="stTextInput"] input:focus {
+            border-color: #1E73BE;
+            box-shadow: 0 0 0 3px rgba(30, 115, 190, 0.10);
+        }
+
+        .st-key-auth_panel div[data-testid="stCheckbox"] {
+            margin-top: 0.2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .st-key-auth_panel div[data-testid="stFormSubmitButton"] button {
+            min-height: 50px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 0.94rem;
+            margin-top: 0.2rem;
+            box-shadow: 0 10px 22px rgba(21, 84, 140, 0.18);
+        }
+
+        .st-key-auth_panel .auth-card-title {
+            font-size: 2rem;
+            font-weight: 820;
+            letter-spacing: -0.04em;
+            margin-top: 0.25rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .st-key-auth_panel .auth-card-copy {
+            color: #64748B;
+            font-size: 0.86rem;
+            line-height: 1.5;
+            margin-bottom: 0.8rem;
+        }
+
+        /* Helper / recovery copy */
+        .st-key-auth_panel .stCaption {
+            color: #64748B;
+            font-size: 0.77rem;
+            margin-top: 0.55rem;
+        }
+
+        .helper-note {
+            margin-top: 1.15rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(15, 39, 64, 0.08);
+            text-align: center;
+            color: #718096;
+            font-size: 0.74rem;
+            line-height: 1.5;
+        }
+
+        /* Recovery radio buttons */
+        .st-key-auth_panel div[role="radiogroup"] {
+            background: #F7F9FB;
+            border-radius: 12px;
+            padding: 0.4rem 0.55rem;
+            margin-bottom: 0.75rem;
+        }
+
     </style>
     """,
     unsafe_allow_html=True,
@@ -617,6 +1039,30 @@ for key, value in defaults.items():
 def auth_headers():
     token = st.session_state.get("access_token")
     return {"Authorization": f"Bearer {token}"} if token else {}
+
+
+def api_register(
+    first_name,
+    last_name,
+    email,
+    username,
+    password,
+    confirm_password,
+):
+    response = requests.post(
+        f"{API_BASE_URL}/auth/register",
+        json={
+            "first_name": first_name,
+            "last_name": last_name,
+            "email": email,
+            "username": username,
+            "password": password,
+            "confirm_password": confirm_password,
+        },
+        timeout=20,
+    )
+    response.raise_for_status()
+    return response.json()
 
 
 def api_login(login_value, password, remember_me):
@@ -682,6 +1128,16 @@ def get_unusual_spending(month):
         f"{API_BASE_URL}/me/unusual/{month.isoformat()}",
         headers=auth_headers(),
         timeout=20,
+    )
+    response.raise_for_status()
+    return response.json()
+
+
+def get_proactive_insight(month):
+    response = requests.get(
+        f"{API_BASE_URL}/me/proactive-insight/{month.isoformat()}",
+        headers=auth_headers(),
+        timeout=120,
     )
     response.raise_for_status()
     return response.json()
@@ -805,6 +1261,7 @@ def clear_authenticated_state():
 
 def render_login():
     st.markdown('<div class="login-shell">', unsafe_allow_html=True)
+
     st.markdown(
         '<div class="login-brand">'
         '<div class="brand-mark">◆</div>'
@@ -813,46 +1270,314 @@ def render_login():
         unsafe_allow_html=True,
     )
 
-    left, right = st.columns([1.08, 0.92], gap="large")
+    left, right = st.columns([1.15, 0.85], gap="large")
 
     with left:
-        st.markdown(
-            """
+        if "login_preview_question" not in st.session_state:
+            st.session_state["login_preview_question"] = (
+                "Why did I spend more?"
+            )
+
+        preview_question = st.radio(
+            "Explore the AI",
+            [
+                "Why did I spend more?",
+                "What looks unusual?",
+                "How much is left in my target?",
+            ],
+            key="login_preview_question",
+            horizontal=True,
+            label_visibility="collapsed",
+        )
+
+        preview_data = {
+            "Why did I spend more?": {
+                "icon": "↗",
+                "headline": "+45.01%",
+                "subline": "MONTH-OVER-MONTH",
+                "metric_one": "+$992.85",
+                "metric_one_label": "CLOTHING",
+                "metric_two": "+$864.90",
+                "metric_two_label": "AIR TRAVEL",
+                "answer": (
+                    "Spending increased by $1,603.86. "
+                    "Clothing and Air Travel were the largest "
+                    "positive contributors."
+                ),
+            },
+            "What looks unusual?": {
+                "icon": "◈",
+                "headline": "$1,079.12",
+                "subline": "CLOTHING THIS MONTH",
+                "metric_one": "$139.70",
+                "metric_one_label": "RECENT AVERAGE",
+                "metric_two": "$458.29",
+                "metric_two_label": "DEPT. STORES",
+                "answer": (
+                    "Clothing and Department Stores are unusually "
+                    "high compared with recent spending patterns."
+                ),
+            },
+            "How much is left in my target?": {
+                "icon": "◎",
+                "headline": "$3,151.05",
+                "subline": "REMAINING",
+                "metric_one": "$5,167.03",
+                "metric_one_label": "SPENT",
+                "metric_two": "62.12%",
+                "metric_two_label": "TARGET USED",
+                "answer": (
+                    "You have $3,151.05 remaining before reaching "
+                    "your monthly spending target."
+                ),
+            },
+        }
+
+        preview = preview_data[preview_question]
+
+        st.html(
+            f"""
             <div class="login-hero">
-                <div class="login-kicker">Personal finance intelligence</div>
-                <div class="login-title">
-                    A clearer way to understand your spending.
-                </div>
-                <div class="login-copy">
-                    Review monthly activity, understand what changed,
-                    track your spending target, and ask questions in
-                    plain language from one secure account view.
-                </div>
-                <div class="login-points">
-                    <div class="login-point">
-                        ◆ Verified spending analytics
+                <div style="
+                    display:flex;
+                    align-items:center;
+                    justify-content:space-between;
+                    gap:1rem;
+                    margin-bottom:1.1rem;
+                ">
+                    <div style="
+                        font-size:0.70rem;
+                        font-weight:800;
+                        letter-spacing:0.14em;
+                        opacity:0.72;
+                    ">
+                        ✦ LIVE AI PREVIEW
                     </div>
-                    <div class="login-point">
-                        ◆ Category and unusual-spending insights
+
+                    <div style="
+                        display:flex;
+                        gap:0.4rem;
+                        flex-wrap:wrap;
+                        justify-content:flex-end;
+                    ">
+                        <span style="
+                            padding:0.34rem 0.58rem;
+                            border-radius:999px;
+                            background:rgba(91,220,160,0.14);
+                            border:1px solid rgba(91,220,160,0.22);
+                            font-size:0.62rem;
+                            font-weight:750;
+                        ">
+                            ✓ VERIFIED
+                        </span>
+
+                        <span style="
+                            padding:0.34rem 0.58rem;
+                            border-radius:999px;
+                            background:rgba(255,255,255,0.07);
+                            border:1px solid rgba(255,255,255,0.10);
+                            font-size:0.62rem;
+                            font-weight:750;
+                        ">
+                            ⚡ LOCAL AI
+                        </span>
+
+                        <span style="
+                            padding:0.34rem 0.58rem;
+                            border-radius:999px;
+                            background:rgba(255,255,255,0.07);
+                            border:1px solid rgba(255,255,255,0.10);
+                            font-size:0.62rem;
+                            font-weight:750;
+                        ">
+                            🔒 PRIVATE
+                        </span>
                     </div>
-                    <div class="login-point">
-                        ◆ Text and voice spending assistant
+                </div>
+
+                <div style="
+                    padding:1.35rem;
+                    border-radius:21px;
+                    background:rgba(255,255,255,0.085);
+                    border:1px solid rgba(255,255,255,0.13);
+                    margin-bottom:0.85rem;
+                ">
+                    <div style="
+                        display:flex;
+                        gap:1rem;
+                        align-items:center;
+                    ">
+                        <div style="
+                            width:58px;
+                            height:58px;
+                            min-width:58px;
+                            display:flex;
+                            align-items:center;
+                            justify-content:center;
+                            border-radius:18px;
+                            background:rgba(255,255,255,0.10);
+                            font-size:1.8rem;
+                        ">
+                            {preview["icon"]}
+                        </div>
+
+                        <div>
+                            <div style="
+                                font-size:2.45rem;
+                                line-height:1;
+                                font-weight:850;
+                                letter-spacing:-0.05em;
+                            ">
+                                {preview["headline"]}
+                            </div>
+
+                            <div style="
+                                margin-top:0.38rem;
+                                font-size:0.66rem;
+                                letter-spacing:0.08em;
+                                opacity:0.58;
+                                font-weight:750;
+                            ">
+                                {preview["subline"]}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="
+                    display:grid;
+                    grid-template-columns:1fr 1fr;
+                    gap:0.75rem;
+                    margin-bottom:0.85rem;
+                ">
+                    <div style="
+                        padding:0.95rem;
+                        border-radius:17px;
+                        background:rgba(255,255,255,0.06);
+                        border:1px solid rgba(255,255,255,0.10);
+                    ">
+                        <div style="
+                            font-size:1.02rem;
+                            font-weight:820;
+                        ">
+                            {preview["metric_one"]}
+                        </div>
+
+                        <div style="
+                            margin-top:0.32rem;
+                            font-size:0.63rem;
+                            opacity:0.56;
+                            letter-spacing:0.06em;
+                            font-weight:700;
+                        ">
+                            {preview["metric_one_label"]}
+                        </div>
+                    </div>
+
+                    <div style="
+                        padding:0.95rem;
+                        border-radius:17px;
+                        background:rgba(255,255,255,0.06);
+                        border:1px solid rgba(255,255,255,0.10);
+                    ">
+                        <div style="
+                            font-size:1.02rem;
+                            font-weight:820;
+                        ">
+                            {preview["metric_two"]}
+                        </div>
+
+                        <div style="
+                            margin-top:0.32rem;
+                            font-size:0.63rem;
+                            opacity:0.56;
+                            letter-spacing:0.06em;
+                            font-weight:700;
+                        ">
+                            {preview["metric_two_label"]}
+                        </div>
+                    </div>
+                </div>
+
+                <div style="
+                    padding:1rem 1.05rem;
+                    border-radius:18px;
+                    background:rgba(4,17,29,0.26);
+                    border:1px solid rgba(255,255,255,0.09);
+                ">
+                    <div style="
+                        display:flex;
+                        align-items:center;
+                        gap:0.55rem;
+                        margin-bottom:0.7rem;
+                    ">
+                        <span style="
+                            padding:0.28rem 0.48rem;
+                            border-radius:999px;
+                            background:rgba(255,255,255,0.10);
+                            font-size:0.58rem;
+                            font-weight:800;
+                        ">
+                            YOU
+                        </span>
+
+                        <span style="
+                            font-size:0.77rem;
+                            opacity:0.72;
+                        ">
+                            {preview_question}
+                        </span>
+                    </div>
+
+                    <div style="
+                        height:1px;
+                        background:rgba(255,255,255,0.08);
+                        margin-bottom:0.7rem;
+                    "></div>
+
+                    <div style="
+                        display:flex;
+                        align-items:flex-start;
+                        gap:0.55rem;
+                    ">
+                        <span style="
+                            padding:0.28rem 0.48rem;
+                            border-radius:999px;
+                            background:rgba(80,210,150,0.14);
+                            font-size:0.58rem;
+                            font-weight:800;
+                        ">
+                            AI
+                        </span>
+
+                        <span style="
+                            font-size:0.77rem;
+                            line-height:1.55;
+                            opacity:0.90;
+                        ">
+                            {preview["answer"]}
+                        </span>
                     </div>
                 </div>
             </div>
-            """,
-            unsafe_allow_html=True,
+            """
         )
 
     with right:
-        sign_in_tab, recovery_tab = st.tabs(
-            ["Sign in", "Recover access"]
-        )
+        auth_panel = st.container(key="auth_panel")
+
+        with auth_panel:
+            sign_in_tab, create_tab, recovery_tab = st.tabs(
+                ["Sign in", "Create account", "Recover access"]
+            )
 
         with sign_in_tab:
-            st.subheader("Welcome back")
-            st.caption(
-                "Sign in with your username or email."
+            st.markdown(
+                '<div class="auth-card-title">Welcome back</div>'
+                '<div class="auth-card-copy">'
+                'Sign in using your username or email to access your spending dashboard.'
+                '</div>',
+                unsafe_allow_html=True,
             )
 
             with st.form("login_form"):
@@ -860,23 +1585,30 @@ def render_login():
                     "Username or email",
                     placeholder="Enter username or email",
                 )
+
                 password = st.text_input(
                     "Password",
                     type="password",
                     placeholder="Enter password",
                 )
+
                 remember_me = st.checkbox(
                     "Keep this session active longer",
                     help=(
-                        "Extends the backend session lifetime. "
-                        "Your password is not stored by the frontend."
+                        "Extends session duration without storing "
+                        "your password in the frontend."
                     ),
                 )
+
                 submitted = st.form_submit_button(
                     "Sign in",
                     type="primary",
                     width="stretch",
                 )
+
+            st.caption(
+                "Forgot password? Use the Recover access tab."
+            )
 
             if submitted:
                 if not login_value.strip() or not password:
@@ -890,10 +1622,13 @@ def render_login():
                             password,
                             remember_me,
                         )
+
                         st.session_state["access_token"] = (
                             result["access_token"]
                         )
+
                         st.session_state["user"] = result["user"]
+
                         api_me()
                         st.rerun()
 
@@ -905,6 +1640,7 @@ def render_login():
 
                     except requests.exceptions.HTTPError as exc:
                         detail = "Unable to sign in."
+
                         try:
                             detail = (
                                 exc.response.json()
@@ -912,12 +1648,125 @@ def render_login():
                             )
                         except Exception:
                             pass
+
+                        st.error(detail)
+
+        with create_tab:
+            st.markdown(
+                '<div class="auth-card-title">'
+                'Create your account'
+                '</div>'
+                '<div class="auth-card-copy">'
+                'Open a secure account to access personalized spending insights.'
+                '</div>',
+                unsafe_allow_html=True,
+            )
+
+            with st.form("register_form"):
+                first_name = st.text_input(
+                    "First name",
+                    placeholder="First name",
+                )
+
+                last_name = st.text_input(
+                    "Last name",
+                    placeholder="Last name",
+                )
+
+                email = st.text_input(
+                    "Email",
+                    placeholder="name@example.com",
+                )
+
+                username = st.text_input(
+                    "Username",
+                    placeholder="Choose a username",
+                )
+
+                new_password = st.text_input(
+                    "Password",
+                    type="password",
+                    placeholder="At least 8 characters",
+                )
+
+                confirm_password = st.text_input(
+                    "Confirm password",
+                    type="password",
+                    placeholder="Re-enter password",
+                )
+
+                create_account = st.form_submit_button(
+                    "Create account",
+                    type="primary",
+                    width="stretch",
+                )
+
+            if create_account:
+                if not all([
+                    first_name.strip(),
+                    last_name.strip(),
+                    email.strip(),
+                    username.strip(),
+                    new_password,
+                    confirm_password,
+                ]):
+                    st.error("Complete all fields.")
+
+                elif new_password != confirm_password:
+                    st.error("Passwords do not match.")
+
+                elif len(new_password) < 8:
+                    st.error(
+                        "Password must be at least 8 characters."
+                    )
+
+                else:
+                    try:
+                        result = api_register(
+                            first_name.strip(),
+                            last_name.strip(),
+                            email.strip(),
+                            username.strip(),
+                            new_password,
+                            confirm_password,
+                        )
+
+                        st.success(
+                            result.get(
+                                "message",
+                                "Account created successfully. "
+                                "You can now sign in.",
+                            )
+                        )
+
+                    except requests.exceptions.ConnectionError:
+                        st.error(
+                            "The banking service is unavailable. "
+                            "Start the FastAPI backend and try again."
+                        )
+
+                    except requests.exceptions.HTTPError as exc:
+                        detail = "Unable to create account."
+
+                        try:
+                            detail = (
+                                exc.response.json()
+                                .get("detail", detail)
+                            )
+                        except Exception:
+                            pass
+
                         st.error(detail)
 
         with recovery_tab:
-            st.subheader("Recover access")
-            st.caption(
-                "Submit a secure account recovery request."
+            st.markdown(
+                '<div class="auth-card-title">'
+                'Recover access'
+                '</div>'
+                '<div class="auth-card-copy">'
+                'Request a recovery flow for your username or password.'
+                '</div>',
+                unsafe_allow_html=True,
             )
 
             recovery_type = st.radio(
@@ -931,6 +1780,7 @@ def render_login():
                     "Account email",
                     placeholder="name@example.com",
                 )
+
                 recover = st.form_submit_button(
                     "Request recovery",
                     width="stretch",
@@ -945,33 +1795,36 @@ def render_login():
                         if recovery_type == "Forgot password"
                         else "forgot-username"
                     )
+
                     try:
                         result = api_recovery(
                             endpoint,
                             recovery_email.strip(),
                         )
+
                         st.success(
                             result.get(
                                 "message",
                                 "Recovery request received.",
                             )
                         )
+
                     except requests.RequestException:
                         st.error(
-                            "Recovery request could not be submitted."
+                            "Unable to submit recovery request right now."
                         )
 
-            st.info(
-                "Recovery requests are recorded. "
-                "Email delivery is not connected yet."
-            )
+        st.markdown(
+            '<div class="helper-note">'
+            'Protected account access • Private session • Secure recovery'
+            '</div>',
+            unsafe_allow_html=True,
+        )
 
-    st.markdown("</div>", unsafe_allow_html=True)
+        st.markdown('</div>', unsafe_allow_html=True)
 
+    st.markdown('</div>', unsafe_allow_html=True)
 
-# ============================================================
-# Authentication gate
-# ============================================================
 
 if not st.session_state.get("access_token"):
     render_login()
@@ -1119,6 +1972,100 @@ st.markdown(
 )
 
 
+def format_evidence_value(item):
+    value = item.get("value")
+    value_format = item.get("format")
+
+    if value is None:
+        return "N/A"
+
+    if value_format == "currency":
+        return f"${float(value):,.2f}"
+
+    if value_format == "currency_signed":
+        value = float(value)
+
+        if value > 0:
+            return f"+${value:,.2f}"
+
+        if value < 0:
+            return f"-${abs(value):,.2f}"
+
+        return "$0.00"
+
+    if value_format == "percent":
+        return f"{float(value):,.2f}%"
+
+    if value_format == "percent_signed":
+        value = float(value)
+
+        if value > 0:
+            return f"+{value:,.2f}%"
+
+        return f"{value:,.2f}%"
+
+    if value_format == "integer":
+        return f"{int(value):,}"
+
+    return str(value)
+
+
+# ============================================================
+# Proactive AI spending insight
+# ============================================================
+
+try:
+    proactive_insight = get_proactive_insight(month)
+
+    st.markdown(
+        """
+        <div class="assistant-shell">
+            <div class="assistant-kicker">Proactive AI insight</div>
+            <div class="assistant-title">What deserves your attention</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    st.markdown(
+        safe_markdown(
+            proactive_insight.get("answer", "")
+        )
+    )
+
+    proactive_evidence = proactive_insight.get(
+        "evidence_summary",
+        {},
+    )
+
+    proactive_items = proactive_evidence.get("items", [])
+
+    if proactive_items:
+        with st.expander("View evidence", expanded=False):
+            for item in proactive_items:
+                col_label, col_value = st.columns([2.2, 1])
+
+                with col_label:
+                    st.markdown(
+                        f"**{item.get('label', 'Evidence')}**"
+                    )
+
+                with col_value:
+                    st.markdown(
+                        format_evidence_value(item)
+                    )
+
+            verification_label = proactive_evidence.get(
+                "verification_label",
+                "Verified from your spending data",
+            )
+
+            st.caption(f"✓ {verification_label}")
+
+except Exception as exc:
+    st.error(f"Proactive insight error: {exc}")
+
+
 # ============================================================
 # Assistant first
 # ============================================================
@@ -1138,6 +2085,7 @@ st.markdown(
 )
 
 
+
 def submit_question(question):
     result = ask_spending_question(
         month,
@@ -1155,6 +2103,22 @@ def submit_question(question):
         {
             "role": "assistant",
             "content": result["answer"],
+            "evidence_summary": result.get(
+                "evidence_summary",
+                {},
+            ),
+            "evidence": result.get(
+                "evidence",
+                {},
+            ),
+            "selected_tools": result.get(
+                "selected_tools",
+                [],
+            ),
+            "routing_mode": result.get(
+                "routing_mode",
+                "unknown",
+            ),
         }
     )
 
@@ -1269,6 +2233,134 @@ with assistant_panel:
                     message["role"]
                     == "assistant"
                 ):
+                    evidence_summary = (
+                        message.get(
+                            "evidence_summary",
+                            {},
+                        )
+                    )
+
+                    evidence_items = (
+                        evidence_summary.get(
+                            "items",
+                            []
+                        )
+                    )
+
+                    if evidence_items:
+                        with st.expander(
+                            "View evidence",
+                            expanded=False,
+                        ):
+                            for item in evidence_items:
+                                col_label, col_value = (
+                                    st.columns(
+                                        [2.2, 1]
+                                    )
+                                )
+
+                                with col_label:
+                                    st.markdown(
+                                        f"**{item.get('label', 'Evidence')}**"
+                                    )
+
+                                with col_value:
+                                    st.markdown(
+                                        format_evidence_value(
+                                            item
+                                        )
+                                    )
+
+                            verification_label = (
+                                evidence_summary.get(
+                                    "verification_label"
+                                )
+                            )
+
+                            if verification_label:
+                                st.caption(
+                                    "✓ "
+                                    + verification_label
+                                )
+
+                            raw_evidence = message.get(
+                                "evidence",
+                                {},
+                            )
+
+                            transactions = raw_evidence.get(
+                                "transactions",
+                                [],
+                            )
+
+                            if transactions:
+                                st.divider()
+                                st.markdown(
+                                    "**Transaction details**"
+                                )
+
+                                for tx in transactions:
+                                    timestamp = str(
+                                        tx.get(
+                                            "timestamp",
+                                            "",
+                                        )
+                                    )
+
+                                    display_date = (
+                                        timestamp[:10]
+                                        if timestamp
+                                        else "Unknown date"
+                                    )
+
+                                    merchant = tx.get(
+                                        "merchant",
+                                        "Unknown merchant",
+                                    )
+
+                                    category = tx.get(
+                                        "category",
+                                        "Uncategorized",
+                                    )
+
+                                    amount = float(
+                                        tx.get(
+                                            "amount_usd",
+                                            0,
+                                        )
+                                    )
+
+                                    channel = str(
+                                        tx.get(
+                                            "channel",
+                                            "",
+                                        )
+                                    ).replace(
+                                        "_",
+                                        " ",
+                                    ).title()
+
+                                    detail_col, amount_col = (
+                                        st.columns(
+                                            [3, 1]
+                                        )
+                                    )
+
+                                    with detail_col:
+                                        st.markdown(
+                                            f"**{merchant}**"
+                                        )
+                                        st.caption(
+                                            f"{display_date} • "
+                                            f"{category} • "
+                                            f"{channel}"
+                                        )
+
+                                    with amount_col:
+                                        st.markdown(
+                                            f"**${amount:,.2f}**"
+                                        )
+
                     if st.button(
                         "🔊 Listen",
                         key=(

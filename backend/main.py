@@ -10,7 +10,10 @@ import httpx
 import psycopg
 from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel
-from backend.financial_agent import answer_financial_question
+from backend.financial_agent import (
+    answer_financial_question,
+    generate_proactive_insight,
+)
 
 
 # ============================================================
@@ -48,6 +51,15 @@ def get_connection():
 class QuestionRequest(BaseModel):
     month: date
     question: str
+
+
+class RegisterRequest(BaseModel):
+    first_name: str
+    last_name: str
+    email: str
+    username: str
+    password: str
+    confirm_password: str
 
 
 class LoginRequest(BaseModel):
@@ -503,6 +515,166 @@ def health():
 # Authentication Endpoints
 # ============================================================
 
+@app.post("/auth/register")
+def register(request: RegisterRequest):
+    first_name = request.first_name.strip()
+    last_name = request.last_name.strip()
+    email = request.email.strip().lower()
+    username = request.username.strip().lower()
+    password = request.password
+    confirm_password = request.confirm_password
+
+    if not all([
+        first_name,
+        last_name,
+        email,
+        username,
+        password,
+        confirm_password,
+    ]):
+        raise HTTPException(
+            status_code=400,
+            detail="All fields are required.",
+        )
+
+    if password != confirm_password:
+        raise HTTPException(
+            status_code=400,
+            detail="Passwords do not match.",
+        )
+
+    if len(password) < 8:
+        raise HTTPException(
+            status_code=400,
+            detail="Password must be at least 8 characters.",
+        )
+
+    if "@" not in email or "." not in email.split("@")[-1]:
+        raise HTTPException(
+            status_code=400,
+            detail="Enter a valid email address.",
+        )
+
+    if len(username) < 3:
+        raise HTTPException(
+            status_code=400,
+            detail="Username must be at least 3 characters.",
+        )
+
+    password_hash = bcrypt.hashpw(
+        password.encode("utf-8"),
+        bcrypt.gensalt(),
+    ).decode("utf-8")
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+            # Check username/email before creating the account.
+            cur.execute(
+                """
+                SELECT username, email
+                FROM users
+                WHERE LOWER(username) = %s
+                   OR LOWER(email) = %s
+                LIMIT 1;
+                """,
+                (username, email),
+            )
+
+            existing = cur.fetchone()
+
+            if existing is not None:
+                existing_username, existing_email = existing
+
+                if existing_username.lower() == username:
+                    raise HTTPException(
+                        status_code=409,
+                        detail="That username is already in use.",
+                    )
+
+                if existing_email.lower() == email:
+                    raise HTTPException(
+                        status_code=409,
+                        detail="An account already exists for that email.",
+                    )
+
+            # Pick one synthetic customer that is not already
+            # connected to an application user.
+            cur.execute(
+                """
+                SELECT c.customer_id
+                FROM customers c
+                LEFT JOIN users u
+                    ON u.customer_id = c.customer_id
+                WHERE u.user_id IS NULL
+                ORDER BY c.customer_id
+                LIMIT 1
+                FOR UPDATE OF c SKIP LOCKED;
+                """
+            )
+
+            customer = cur.fetchone()
+
+            if customer is None:
+                raise HTTPException(
+                    status_code=503,
+                    detail="No demo customer profiles are currently available.",
+                )
+
+            customer_id = customer[0]
+
+            cur.execute(
+                """
+                INSERT INTO users (
+                    customer_id,
+                    username,
+                    email,
+                    password_hash,
+                    first_name,
+                    last_name,
+                    is_active,
+                    email_verified
+                )
+                VALUES (%s, %s, %s, %s, %s, %s, TRUE, FALSE)
+                RETURNING
+                    user_id,
+                    username,
+                    email,
+                    first_name,
+                    last_name,
+                    created_at;
+                """,
+                (
+                    customer_id,
+                    username,
+                    email,
+                    password_hash,
+                    first_name,
+                    last_name,
+                ),
+            )
+
+            (
+                user_id,
+                created_username,
+                created_email,
+                created_first_name,
+                created_last_name,
+                created_at,
+            ) = cur.fetchone()
+
+    return {
+        "message": "Account created successfully. You can now sign in.",
+        "user": {
+            "user_id": user_id,
+            "username": created_username,
+            "email": created_email,
+            "first_name": created_first_name,
+            "last_name": created_last_name,
+            "created_at": created_at,
+        },
+    }
+
+
 @app.post("/auth/login")
 def login(request: LoginRequest):
     login_value = request.login.strip().lower()
@@ -751,6 +923,19 @@ def my_unusual_spending(
     )
 
 
+@app.get("/me/proactive-insight/{month}")
+def my_proactive_insight(
+    month: date,
+    authorization: Optional[str] = Header(default=None),
+):
+    user = get_authenticated_user(authorization)
+
+    return generate_proactive_insight(
+        user["customer_id"],
+        month,
+    )
+
+
 @app.get("/me/transactions")
 def my_category_transactions(
     month: date,
@@ -958,6 +1143,18 @@ def ask_customer_question(
             "evidence": result.get(
                 "evidence",
                 {},
+            ),
+            "evidence_summary": result.get(
+                "evidence_summary",
+                {},
+            ),
+            "selected_tools": result.get(
+                "selected_tools",
+                [],
+            ),
+            "routing_mode": result.get(
+                "routing_mode",
+                "unknown",
             ),
         }
 
